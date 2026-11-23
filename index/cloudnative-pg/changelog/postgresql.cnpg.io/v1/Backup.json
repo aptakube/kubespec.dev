@@ -1,5 +1,16 @@
 {
   "versions": {
+    "v1.30.2": {
+      "added": {
+        "status.s3Credentials.sseCustomerKey": "object"
+      },
+      "descriptions": {
+        "status.s3Credentials.sseCustomerKey": [
+          null,
+          0
+        ]
+      }
+    },
     "v1.29.0": {
       "added": {
         "status.reconciliationStartedAt": "string",
@@ -12,19 +23,19 @@
       "descriptions": {
         "status.reconciliationStartedAt": [
           null,
-          0
+          1
         ],
         "status.reconciliationTerminatedAt": [
           null,
-          1
+          2
         ],
         "status.startedAt": [
-          2,
-          3
+          3,
+          4
         ],
         "status.stoppedAt": [
-          4,
-          5
+          5,
+          6
         ]
       }
     },
@@ -36,11 +47,11 @@
       "descriptions": {
         "status.azureCredentials.useDefaultAzureCredentials": [
           null,
-          6
+          7
         ],
         "status.instanceID.sessionID": [
           null,
-          7
+          8
         ]
       }
     },
@@ -51,11 +62,11 @@
       },
       "descriptions": {
         "status.azureCredentials.useDefaultAzureCredentials": [
-          6,
+          7,
           null
         ],
         "status.instanceID.sessionID": [
-          7,
+          8,
           null
         ]
       }
@@ -68,11 +79,11 @@
       "descriptions": {
         "status.azureCredentials.useDefaultAzureCredentials": [
           null,
-          6
+          7
         ],
         "status.instanceID.sessionID": [
           null,
-          7
+          8
         ]
       }
     },
@@ -83,7 +94,7 @@
       "descriptions": {
         "status.majorVersion": [
           null,
-          8
+          9
         ]
       }
     },
@@ -93,7 +104,7 @@
       },
       "descriptions": {
         "status.majorVersion": [
-          8,
+          9,
           null
         ]
       }
@@ -105,7 +116,7 @@
       "descriptions": {
         "status.majorVersion": [
           null,
-          8
+          9
         ]
       }
     },
@@ -113,8 +124,8 @@
       "description": true,
       "descriptions": {
         "": [
-          9,
-          10
+          10,
+          11
         ]
       }
     },
@@ -126,11 +137,11 @@
       "descriptions": {
         "status.pluginMetadata": [
           null,
-          11
+          12
         ],
         "": [
-          10,
-          9
+          11,
+          10
         ]
       }
     },
@@ -138,8 +149,8 @@
       "description": true,
       "descriptions": {
         "": [
-          9,
-          10
+          10,
+          11
         ]
       }
     },
@@ -152,12 +163,12 @@
       },
       "descriptions": {
         "spec.method": [
-          12,
-          13
+          13,
+          14
         ],
         "spec.pluginConfiguration": [
           null,
-          14
+          15
         ]
       }
     },
@@ -184,76 +195,76 @@
       ],
       "descriptions": {
         "apiVersion": [
-          15,
-          16
+          16,
+          17
         ],
         "kind": [
-          17,
-          18
+          18,
+          19
         ],
         "spec": [
-          19,
-          20
+          20,
+          21
         ],
         "spec.method": [
-          21,
-          12
+          22,
+          13
         ],
         "spec.online": [
-          22,
-          23
+          23,
+          24
         ],
         "spec.onlineConfiguration": [
-          24,
-          25
+          25,
+          26
         ],
         "spec.onlineConfiguration.immediateCheckpoint": [
-          26,
-          27
+          27,
+          28
         ],
         "spec.onlineConfiguration.waitForArchive": [
-          28,
-          29
+          29,
+          30
         ],
         "spec.target": [
-          30,
-          31
+          31,
+          32
         ],
         "status": [
-          32,
-          33
+          33,
+          34
         ],
         "status.azureCredentials.storageKey": [
-          34,
-          35
+          35,
+          36
         ],
         "status.azureCredentials.storageSasToken": [
-          36,
-          37
+          37,
+          38
         ],
         "status.destinationPath": [
-          38,
-          39
+          39,
+          40
         ],
         "status.endpointCA": [
-          40,
-          41
+          41,
+          42
         ],
         "status.endpointURL": [
-          42,
-          43
+          43,
+          44
         ],
         "status.googleCredentials.gkeEnvironment": [
-          44,
-          45
+          45,
+          46
         ],
         "status.serverName": [
-          46,
-          47
+          47,
+          48
         ],
         "status.snapshotBackupStatus.elements.tablespaceName": [
-          48,
-          49
+          49,
+          50
         ]
       }
     },
@@ -283,80 +294,80 @@
       },
       "descriptions": {
         "apiVersion": [
-          16,
-          15
+          17,
+          16
         ],
         "kind": [
-          18,
-          17
+          19,
+          18
         ],
         "spec": [
-          20,
-          19
+          21,
+          20
         ],
         "spec.method": [
-          12,
-          21
-        ],
-        "spec.online": [
-          23,
+          13,
           22
         ],
+        "spec.online": [
+          24,
+          23
+        ],
         "spec.onlineConfiguration": [
-          25,
-          24
+          26,
+          25
         ],
         "spec.onlineConfiguration.immediateCheckpoint": [
-          27,
-          26
+          28,
+          27
         ],
         "spec.onlineConfiguration.waitForArchive": [
-          29,
-          28
+          30,
+          29
         ],
         "spec.target": [
-          31,
-          30
+          32,
+          31
         ],
         "status": [
-          33,
-          32
+          34,
+          33
         ],
         "status.azureCredentials.storageKey": [
-          35,
-          34
+          36,
+          35
         ],
         "status.azureCredentials.storageSasToken": [
-          37,
-          36
+          38,
+          37
         ],
         "status.destinationPath": [
-          39,
-          38
+          40,
+          39
         ],
         "status.endpointCA": [
-          41,
-          40
+          42,
+          41
         ],
         "status.endpointURL": [
-          43,
-          42
+          44,
+          43
         ],
         "status.googleCredentials.gkeEnvironment": [
-          45,
-          44
+          46,
+          45
         ],
         "status.serverName": [
-          47,
-          46
+          48,
+          47
         ],
         "status.snapshotBackupStatus.elements.tablespaceName": [
           null,
-          48
+          49
         ],
         "status.snapshotBackupStatus.elements.type": [
-          50,
-          51
+          51,
+          52
         ]
       }
     },
@@ -382,72 +393,72 @@
       ],
       "descriptions": {
         "apiVersion": [
-          15,
-          16
+          16,
+          17
         ],
         "kind": [
-          17,
-          18
+          18,
+          19
         ],
         "spec": [
-          19,
-          20
+          20,
+          21
         ],
         "spec.method": [
-          21,
-          12
+          22,
+          13
         ],
         "spec.online": [
-          22,
-          23
+          23,
+          24
         ],
         "spec.onlineConfiguration": [
-          24,
-          25
+          25,
+          26
         ],
         "spec.onlineConfiguration.immediateCheckpoint": [
-          26,
-          27
+          27,
+          28
         ],
         "spec.onlineConfiguration.waitForArchive": [
-          28,
-          29
+          29,
+          30
         ],
         "spec.target": [
-          30,
-          31
+          31,
+          32
         ],
         "status": [
-          32,
-          33
+          33,
+          34
         ],
         "status.azureCredentials.storageKey": [
-          34,
-          35
+          35,
+          36
         ],
         "status.azureCredentials.storageSasToken": [
-          36,
-          37
+          37,
+          38
         ],
         "status.destinationPath": [
-          38,
-          39
+          39,
+          40
         ],
         "status.endpointCA": [
-          40,
-          41
+          41,
+          42
         ],
         "status.endpointURL": [
-          42,
-          43
+          43,
+          44
         ],
         "status.googleCredentials.gkeEnvironment": [
-          44,
-          45
+          45,
+          46
         ],
         "status.serverName": [
-          46,
-          47
+          47,
+          48
         ]
       }
     },
@@ -462,23 +473,23 @@
       "descriptions": {
         "spec.online": [
           null,
-          22
+          23
         ],
         "spec.onlineConfiguration": [
           null,
-          24
+          25
         ],
         "status.backupLabelFile": [
           null,
-          52
+          53
         ],
         "status.online": [
           null,
-          53
+          54
         ],
         "status.tablespaceMapFile": [
           null,
-          54
+          55
         ]
       }
     },
@@ -491,15 +502,15 @@
       "descriptions": {
         "spec.method": [
           null,
-          21
+          22
         ],
         "status.method": [
           null,
-          55
+          56
         ],
         "status.snapshotBackupStatus": [
           null,
-          56
+          57
         ]
       }
     },
@@ -512,11 +523,11 @@
       "descriptions": {
         "spec": [
           null,
-          19
+          20
         ],
         "spec.cluster": [
           null,
-          57
+          58
         ]
       }
     },
@@ -532,15 +543,15 @@
       "descriptions": {
         "spec": [
           null,
-          19
+          20
         ],
         "spec.cluster": [
           null,
-          57
+          58
         ],
         "spec.target": [
-          58,
-          30
+          59,
+          31
         ]
       }
     },
@@ -553,11 +564,11 @@
       "descriptions": {
         "spec": [
           null,
-          19
+          20
         ],
         "spec.cluster": [
           null,
-          57
+          58
         ]
       }
     },
@@ -575,15 +586,15 @@
       "descriptions": {
         "spec.target": [
           null,
-          58
+          59
         ],
         "status.backupName": [
           null,
-          59
+          60
         ],
         "status.destinationPath": [
-          60,
-          38
+          61,
+          39
         ]
       }
     },
@@ -599,11 +610,11 @@
       },
       "descriptions": {
         "status.destinationPath": [
-          38,
-          60
+          39,
+          61
         ],
         "status.backupName": [
-          59,
+          60,
           null
         ]
       }
@@ -621,11 +632,11 @@
       "descriptions": {
         "status.backupName": [
           null,
-          59
+          60
         ],
         "status.destinationPath": [
-          60,
-          38
+          61,
+          39
         ]
       }
     },
@@ -638,8 +649,8 @@
       ],
       "descriptions": {
         "status.destinationPath": [
-          38,
-          60
+          39,
+          61
         ]
       }
     },
@@ -652,8 +663,8 @@
       ],
       "descriptions": {
         "status.destinationPath": [
-          60,
-          38
+          61,
+          39
         ]
       }
     },
@@ -664,12 +675,12 @@
       ],
       "descriptions": {
         "status.azureCredentials": [
-          61,
-          62
+          62,
+          63
         ],
         "status.s3Credentials": [
-          63,
-          64
+          64,
+          65
         ]
       }
     },
@@ -681,16 +692,17 @@
       "descriptions": {
         "status.azureCredentials.inheritFromAzureAD": [
           null,
-          65
+          66
         ],
         "status.s3Credentials.region": [
           null,
-          66
+          67
         ]
       }
     }
   },
   "texts": [
+    "Reference to the secret holding the key for Server-Side Encryption with\nCustomer-provided keys (SSE-C): a base64-encoded 256-bit AES key.\nbarman-cloud uses it to encrypt the objects it uploads and to read them\nback. Meant for S3-compatible providers that only support SSE-C\n(e.g. Hetzner Object Storage). Cannot be combined with `encryption`.\nWorks with any authentication method. Changing the key makes the\nexisting objects unreadable: use a new `destinationPath` or `serverName`.",
     "When the backup process was started by the operator",
     "When the reconciliation was terminated by the operator (either successfully or not)",
     "When the backup was started",
