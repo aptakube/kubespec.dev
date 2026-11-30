@@ -1,5 +1,42 @@
 {
   "versions": {
+    "v1.8.0": {
+      "typeChanged": {
+        "spec.jobTemplate.metadata": [
+          "map[string]string",
+          "object"
+        ]
+      },
+      "added": {
+        "spec.jobTemplate.metadata.annotations": "map[string]string",
+        "spec.jobTemplate.metadata.finalizers": "string[]",
+        "spec.jobTemplate.metadata.labels": "map[string]string",
+        "spec.jobTemplate.metadata.name": "string",
+        "spec.jobTemplate.metadata.namespace": "string",
+        "spec.jobTemplate.spec": "object"
+      },
+      "removed": {
+        "spec.jobTemplate.activeDeadlineSeconds": "integer",
+        "spec.jobTemplate.backoffLimit": "integer",
+        "spec.jobTemplate.clusterSelector": "map[string]string",
+        "spec.jobTemplate.deletionStrategy": "object",
+        "spec.jobTemplate.entrypoint": "string",
+        "spec.jobTemplate.entrypointNumCpus": "number",
+        "spec.jobTemplate.entrypointNumGpus": "number",
+        "spec.jobTemplate.entrypointResources": "string",
+        "spec.jobTemplate.jobId": "string",
+        "spec.jobTemplate.managedBy": "string",
+        "spec.jobTemplate.preRunningDeadlineSeconds": "integer",
+        "spec.jobTemplate.rayClusterSpec": "object",
+        "spec.jobTemplate.runtimeEnvYAML": "string",
+        "spec.jobTemplate.shutdownAfterJobFinishes": "boolean",
+        "spec.jobTemplate.submissionMode": "string",
+        "spec.jobTemplate.submitterConfig": "object",
+        "spec.jobTemplate.submitterPodTemplate": "object",
+        "spec.jobTemplate.suspend": "boolean",
+        "spec.jobTemplate.ttlSecondsAfterFinished": "integer"
+      }
+    },
     "v1.7.0": {
       "added": {
         "spec.jobTemplate.rayClusterSpec.autoscalerOptions.args": "string[]",

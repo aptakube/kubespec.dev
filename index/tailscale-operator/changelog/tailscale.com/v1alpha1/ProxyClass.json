@@ -1,5 +1,43 @@
 {
   "versions": {
+    "v1.106.0": {
+      "descriptionChanged": [
+        "spec.metrics.serviceMonitor",
+        "spec.staticEndpoints.nodePort.selector"
+      ],
+      "added": {
+        "spec.statefulSet.pod.tailscaleContainer.livenessProbe": "object",
+        "spec.statefulSet.pod.tailscaleContainer.readinessProbe": "object",
+        "spec.statefulSet.pod.tailscaleInitContainer.livenessProbe": "object",
+        "spec.statefulSet.pod.tailscaleInitContainer.readinessProbe": "object"
+      },
+      "descriptions": {
+        "spec.metrics.serviceMonitor": [
+          0,
+          1
+        ],
+        "spec.statefulSet.pod.tailscaleContainer.livenessProbe": [
+          null,
+          2
+        ],
+        "spec.statefulSet.pod.tailscaleContainer.readinessProbe": [
+          null,
+          3
+        ],
+        "spec.statefulSet.pod.tailscaleInitContainer.livenessProbe": [
+          null,
+          2
+        ],
+        "spec.statefulSet.pod.tailscaleInitContainer.readinessProbe": [
+          null,
+          3
+        ],
+        "spec.staticEndpoints.nodePort.selector": [
+          4,
+          5
+        ]
+      }
+    },
     "v1.104.0": {
       "descriptionChanged": [
         "spec.statefulSet.pod.securityContext.seLinuxChangePolicy",
@@ -9,20 +47,20 @@
       ],
       "descriptions": {
         "spec.statefulSet.pod.securityContext.seLinuxChangePolicy": [
-          0,
-          1
+          6,
+          7
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.procMount": [
-          2,
-          3
+          8,
+          9
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.procMount": [
-          2,
-          3
+          8,
+          9
         ],
         "spec.statefulSet.pod.tolerations.operator": [
-          4,
-          5
+          10,
+          11
         ]
       }
     },
@@ -44,56 +82,56 @@
       ],
       "descriptions": {
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          6,
-          7
+          12,
+          13
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          8,
-          9
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          6,
-          7
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          8,
-          9
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          10,
-          11
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          6,
-          7
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          8,
-          9
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          6,
-          7
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          8,
-          9
-        ],
-        "spec.statefulSet.pod.tailscaleContainer.resources.claims": [
-          12,
-          13
-        ],
-        "spec.statefulSet.pod.tailscaleInitContainer.resources.claims": [
-          12,
-          13
-        ],
-        "spec.statefulSet.pod.topologySpreadConstraints.nodeAffinityPolicy": [
           14,
           15
         ],
-        "spec.statefulSet.pod.topologySpreadConstraints.nodeTaintsPolicy": [
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+          12,
+          13
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
+          14,
+          15
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           16,
           17
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
+          12,
+          13
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
+          14,
+          15
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+          12,
+          13
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
+          14,
+          15
+        ],
+        "spec.statefulSet.pod.tailscaleContainer.resources.claims": [
+          18,
+          19
+        ],
+        "spec.statefulSet.pod.tailscaleInitContainer.resources.claims": [
+          18,
+          19
+        ],
+        "spec.statefulSet.pod.topologySpreadConstraints.nodeAffinityPolicy": [
+          20,
+          21
+        ],
+        "spec.statefulSet.pod.topologySpreadConstraints.nodeTaintsPolicy": [
+          22,
+          23
         ]
       }
     },
@@ -105,11 +143,11 @@
       "descriptions": {
         "spec.statefulSet.pod.dnsConfig": [
           null,
-          18
+          24
         ],
         "spec.statefulSet.pod.dnsPolicy": [
           null,
-          19
+          25
         ]
       }
     },
@@ -120,7 +158,7 @@
       "descriptions": {
         "spec.statefulSet.pod.priorityClassName": [
           null,
-          20
+          26
         ]
       }
     },
@@ -135,20 +173,20 @@
       },
       "descriptions": {
         "spec.statefulSet.pod.tailscaleContainer.image": [
-          21,
-          22
+          27,
+          28
         ],
         "spec.statefulSet.pod.tailscaleInitContainer": [
-          23,
-          24
+          29,
+          30
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.image": [
-          21,
-          22
+          27,
+          28
         ],
         "spec.staticEndpoints": [
           null,
-          25
+          31
         ]
       }
     },
@@ -159,7 +197,7 @@
       "descriptions": {
         "spec.useLetsEncryptStagingEnvironment": [
           null,
-          26
+          32
         ]
       }
     },
@@ -187,67 +225,67 @@
       "descriptions": {
         "spec.metrics.serviceMonitor.labels": [
           null,
-          27
+          33
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          28,
-          6
+          34,
+          12
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          29,
-          8
+          35,
+          14
         ],
         "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          28,
-          6
+          34,
+          12
         ],
         "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          29,
-          8
+          35,
+          14
         ],
         "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          28,
-          6
+          34,
+          12
         ],
         "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          29,
-          8
+          35,
+          14
         ],
         "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          28,
-          6
+          34,
+          12
         ],
         "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          29,
-          8
+          35,
+          14
         ],
         "spec.statefulSet.pod.securityContext.seLinuxChangePolicy": [
           null,
-          0
+          6
         ],
         "spec.statefulSet.pod.securityContext.supplementalGroups": [
-          30,
-          31
+          36,
+          37
         ],
         "spec.statefulSet.pod.securityContext.supplementalGroupsPolicy": [
           null,
-          32
+          38
         ],
         "spec.statefulSet.pod.tailscaleContainer.resources.claims.request": [
           null,
-          33
+          39
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.procMount": [
-          34,
-          2
+          40,
+          8
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.resources.claims.request": [
           null,
-          33
+          39
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.procMount": [
-          34,
-          2
+          40,
+          8
         ]
       }
     },
@@ -265,32 +303,32 @@
       },
       "descriptions": {
         "spec.metrics.enable": [
-          35,
-          36
+          41,
+          42
         ],
         "spec.metrics.serviceMonitor": [
           null,
-          37
+          0
         ],
         "spec.statefulSet.pod.tailscaleContainer.debug": [
           null,
-          38
+          43
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext": [
-          39,
-          40
+          44,
+          45
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.debug": [
           null,
-          38
+          43
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext": [
-          39,
-          40
+          44,
+          45
         ],
         "spec.statefulSet.pod.topologySpreadConstraints": [
           null,
-          41
+          46
         ]
       }
     },
@@ -301,12 +339,12 @@
       "description": true,
       "descriptions": {
         "spec.tailscale.acceptRoutes": [
-          42,
-          43
+          47,
+          48
         ],
         "": [
-          44,
-          45
+          49,
+          50
         ]
       }
     },
@@ -489,672 +527,672 @@
       "description": true,
       "descriptions": {
         "apiVersion": [
-          46,
-          47
+          51,
+          52
         ],
         "kind": [
-          48,
-          49
+          53,
+          54
         ],
         "spec": [
-          50,
-          51
-        ],
-        "spec.metrics": [
-          52,
-          53
-        ],
-        "spec.metrics.enable": [
-          54,
-          35
-        ],
-        "spec.statefulSet": [
           55,
           56
         ],
-        "spec.statefulSet.annotations": [
+        "spec.metrics": [
           57,
           58
         ],
-        "spec.statefulSet.labels": [
+        "spec.metrics.enable": [
           59,
-          60
+          41
+        ],
+        "spec.statefulSet": [
+          60,
+          61
+        ],
+        "spec.statefulSet.annotations": [
+          62,
+          63
+        ],
+        "spec.statefulSet.labels": [
+          64,
+          65
         ],
         "spec.statefulSet.pod.affinity": [
-          61,
-          62
+          66,
+          67
         ],
         "spec.statefulSet.pod.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          63,
-          64
+          68,
+          69
         ],
         "spec.statefulSet.pod.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
-          65,
-          66
+          70,
+          71
         ],
         "spec.statefulSet.pod.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.values": [
-          67,
-          68
+          72,
+          73
         ],
         "spec.statefulSet.pod.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
-          65,
-          66
+          70,
+          71
         ],
         "spec.statefulSet.pod.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
-          67,
-          68
+          72,
+          73
         ],
         "spec.statefulSet.pod.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
-          69,
-          70
+          74,
+          75
         ],
         "spec.statefulSet.pod.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
-          65,
-          66
+          70,
+          71
         ],
         "spec.statefulSet.pod.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
-          67,
-          68
+          72,
+          73
         ],
         "spec.statefulSet.pod.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
-          65,
-          66
+          70,
+          71
         ],
         "spec.statefulSet.pod.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
-          67,
-          68
+          72,
+          73
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          71,
-          72
+          76,
+          77
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          73,
-          74
+          78,
+          79
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
-          75,
-          76
+          80,
+          81
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
-          77,
-          78
+          82,
+          83
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
-          79,
-          80
+          84,
+          85
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          81,
-          28
+          86,
+          34
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          82,
-          29
+          87,
+          35
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          83,
-          84
+          88,
+          89
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          75,
-          76
+          80,
+          81
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          77,
-          78
+          82,
+          83
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          79,
-          80
+          84,
+          85
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          85,
-          86
+          90,
+          91
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
-          87,
-          88
+          92,
+          93
         ],
         "spec.statefulSet.pod.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
-          89,
-          90
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
-          91,
-          92
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          73,
-          74
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          75,
-          76
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          77,
-          78
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          79,
-          80
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          81,
-          28
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          82,
-          29
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          83,
-          84
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          75,
-          76
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          77,
-          78
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          79,
-          80
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          85,
-          86
-        ],
-        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
-          87,
-          88
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          93,
-          10
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          73,
-          74
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
-          75,
-          76
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
-          77,
-          78
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
-          79,
-          80
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          81,
-          28
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          82,
-          29
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          83,
-          84
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          75,
-          76
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          77,
-          78
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          79,
-          80
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          85,
-          86
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
-          87,
-          88
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
-          89,
-          90
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           94,
           95
         ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          73,
-          74
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          75,
-          76
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          77,
-          78
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          79,
-          80
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          81,
-          28
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          82,
-          29
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          83,
-          84
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          75,
-          76
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          77,
-          78
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          79,
-          80
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          85,
-          86
-        ],
-        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
-          87,
-          88
-        ],
-        "spec.statefulSet.pod.annotations": [
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           96,
           97
         ],
-        "spec.statefulSet.pod.imagePullSecrets": [
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          78,
+          79
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          80,
+          81
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          82,
+          83
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          84,
+          85
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+          86,
+          34
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
+          87,
+          35
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          88,
+          89
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          80,
+          81
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          82,
+          83
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          84,
+          85
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          90,
+          91
+        ],
+        "spec.statefulSet.pod.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          92,
+          93
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           98,
-          99
+          16
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+          78,
+          79
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+          80,
+          81
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
+          82,
+          83
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
+          84,
+          85
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
+          86,
+          34
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
+          87,
+          35
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
+          88,
+          89
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
+          80,
+          81
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
+          82,
+          83
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
+          84,
+          85
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
+          90,
+          91
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+          92,
+          93
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+          94,
+          95
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+          99,
+          100
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          78,
+          79
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          80,
+          81
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          82,
+          83
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          84,
+          85
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+          86,
+          34
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
+          87,
+          35
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          88,
+          89
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          80,
+          81
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          82,
+          83
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          84,
+          85
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          90,
+          91
+        ],
+        "spec.statefulSet.pod.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          92,
+          93
+        ],
+        "spec.statefulSet.pod.annotations": [
+          101,
+          102
+        ],
+        "spec.statefulSet.pod.imagePullSecrets": [
+          103,
+          104
         ],
         "spec.statefulSet.pod.imagePullSecrets.name": [
-          100,
-          101
+          105,
+          106
         ],
         "spec.statefulSet.pod.labels": [
-          102,
-          103
+          107,
+          108
         ],
         "spec.statefulSet.pod.nodeName": [
-          104,
-          105
-        ],
-        "spec.statefulSet.pod.nodeSelector": [
-          106,
-          107
-        ],
-        "spec.statefulSet.pod.securityContext": [
-          108,
-          109
-        ],
-        "spec.statefulSet.pod.securityContext.appArmorProfile": [
-          null,
+          109,
           110
         ],
-        "spec.statefulSet.pod.securityContext.fsGroup": [
+        "spec.statefulSet.pod.nodeSelector": [
           111,
           112
         ],
-        "spec.statefulSet.pod.securityContext.fsGroupChangePolicy": [
+        "spec.statefulSet.pod.securityContext": [
           113,
           114
         ],
+        "spec.statefulSet.pod.securityContext.appArmorProfile": [
+          null,
+          115
+        ],
+        "spec.statefulSet.pod.securityContext.fsGroup": [
+          116,
+          117
+        ],
+        "spec.statefulSet.pod.securityContext.fsGroupChangePolicy": [
+          118,
+          119
+        ],
         "spec.statefulSet.pod.securityContext.runAsGroup": [
-          115,
-          116
+          120,
+          121
         ],
         "spec.statefulSet.pod.securityContext.runAsNonRoot": [
-          117,
-          118
+          122,
+          123
         ],
         "spec.statefulSet.pod.securityContext.runAsUser": [
-          119,
-          120
+          124,
+          125
         ],
         "spec.statefulSet.pod.securityContext.seLinuxOptions": [
-          121,
-          122
+          126,
+          127
         ],
         "spec.statefulSet.pod.securityContext.seccompProfile": [
-          123,
-          124
+          128,
+          129
         ],
         "spec.statefulSet.pod.securityContext.seccompProfile.localhostProfile": [
-          125,
-          126
-        ],
-        "spec.statefulSet.pod.securityContext.seccompProfile.type": [
-          127,
-          128
-        ],
-        "spec.statefulSet.pod.securityContext.supplementalGroups": [
-          129,
-          30
-        ],
-        "spec.statefulSet.pod.securityContext.sysctls": [
           130,
           131
         ],
-        "spec.statefulSet.pod.securityContext.windowsOptions": [
+        "spec.statefulSet.pod.securityContext.seccompProfile.type": [
           132,
           133
         ],
-        "spec.statefulSet.pod.securityContext.windowsOptions.gmsaCredentialSpec": [
+        "spec.statefulSet.pod.securityContext.supplementalGroups": [
           134,
-          135
+          36
+        ],
+        "spec.statefulSet.pod.securityContext.sysctls": [
+          135,
+          136
+        ],
+        "spec.statefulSet.pod.securityContext.windowsOptions": [
+          137,
+          138
+        ],
+        "spec.statefulSet.pod.securityContext.windowsOptions.gmsaCredentialSpec": [
+          139,
+          140
         ],
         "spec.statefulSet.pod.securityContext.windowsOptions.hostProcess": [
-          136,
-          137
+          141,
+          142
         ],
         "spec.statefulSet.pod.securityContext.windowsOptions.runAsUserName": [
-          138,
-          139
+          143,
+          144
         ],
         "spec.statefulSet.pod.tailscaleContainer.env": [
-          140,
-          141
-        ],
-        "spec.statefulSet.pod.tailscaleContainer.env.value": [
-          142,
-          143
-        ],
-        "spec.statefulSet.pod.tailscaleContainer.image": [
-          144,
-          21
-        ],
-        "spec.statefulSet.pod.tailscaleContainer.imagePullPolicy": [
           145,
           146
         ],
-        "spec.statefulSet.pod.tailscaleContainer.resources": [
+        "spec.statefulSet.pod.tailscaleContainer.env.value": [
           147,
           148
         ],
-        "spec.statefulSet.pod.tailscaleContainer.resources.claims": [
+        "spec.statefulSet.pod.tailscaleContainer.image": [
           149,
-          12
+          27
         ],
-        "spec.statefulSet.pod.tailscaleContainer.resources.claims.name": [
+        "spec.statefulSet.pod.tailscaleContainer.imagePullPolicy": [
           150,
           151
         ],
-        "spec.statefulSet.pod.tailscaleContainer.resources.limits": [
+        "spec.statefulSet.pod.tailscaleContainer.resources": [
           152,
           153
         ],
-        "spec.statefulSet.pod.tailscaleContainer.resources.requests": [
+        "spec.statefulSet.pod.tailscaleContainer.resources.claims": [
           154,
-          155
+          18
         ],
-        "spec.statefulSet.pod.tailscaleContainer.securityContext": [
-          156,
-          39
+        "spec.statefulSet.pod.tailscaleContainer.resources.claims.name": [
+          155,
+          156
         ],
-        "spec.statefulSet.pod.tailscaleContainer.securityContext.allowPrivilegeEscalation": [
+        "spec.statefulSet.pod.tailscaleContainer.resources.limits": [
           157,
           158
+        ],
+        "spec.statefulSet.pod.tailscaleContainer.resources.requests": [
+          159,
+          160
+        ],
+        "spec.statefulSet.pod.tailscaleContainer.securityContext": [
+          161,
+          44
+        ],
+        "spec.statefulSet.pod.tailscaleContainer.securityContext.allowPrivilegeEscalation": [
+          162,
+          163
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.appArmorProfile": [
           null,
-          159
+          164
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.capabilities": [
-          160,
-          161
-        ],
-        "spec.statefulSet.pod.tailscaleContainer.securityContext.privileged": [
-          162,
-          163
-        ],
-        "spec.statefulSet.pod.tailscaleContainer.securityContext.procMount": [
-          164,
-          34
-        ],
-        "spec.statefulSet.pod.tailscaleContainer.securityContext.readOnlyRootFilesystem": [
           165,
           166
         ],
-        "spec.statefulSet.pod.tailscaleContainer.securityContext.runAsGroup": [
+        "spec.statefulSet.pod.tailscaleContainer.securityContext.privileged": [
           167,
           168
         ],
-        "spec.statefulSet.pod.tailscaleContainer.securityContext.runAsNonRoot": [
+        "spec.statefulSet.pod.tailscaleContainer.securityContext.procMount": [
           169,
-          170
+          40
+        ],
+        "spec.statefulSet.pod.tailscaleContainer.securityContext.readOnlyRootFilesystem": [
+          170,
+          171
+        ],
+        "spec.statefulSet.pod.tailscaleContainer.securityContext.runAsGroup": [
+          172,
+          173
+        ],
+        "spec.statefulSet.pod.tailscaleContainer.securityContext.runAsNonRoot": [
+          174,
+          175
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.runAsUser": [
-          171,
-          172
+          176,
+          177
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.seLinuxOptions": [
-          173,
-          174
+          178,
+          179
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.seccompProfile": [
-          175,
-          176
+          180,
+          181
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.seccompProfile.localhostProfile": [
-          125,
-          126
+          130,
+          131
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.seccompProfile.type": [
-          127,
-          128
+          132,
+          133
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.windowsOptions": [
-          177,
-          178
+          182,
+          183
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.windowsOptions.gmsaCredentialSpec": [
-          134,
-          135
+          139,
+          140
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.windowsOptions.hostProcess": [
-          136,
-          137
+          141,
+          142
         ],
         "spec.statefulSet.pod.tailscaleContainer.securityContext.windowsOptions.runAsUserName": [
-          138,
-          139
+          143,
+          144
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.env": [
-          140,
-          141
-        ],
-        "spec.statefulSet.pod.tailscaleInitContainer.env.value": [
-          142,
-          143
-        ],
-        "spec.statefulSet.pod.tailscaleInitContainer.image": [
-          144,
-          21
-        ],
-        "spec.statefulSet.pod.tailscaleInitContainer.imagePullPolicy": [
           145,
           146
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.resources": [
+        "spec.statefulSet.pod.tailscaleInitContainer.env.value": [
           147,
           148
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.resources.claims": [
+        "spec.statefulSet.pod.tailscaleInitContainer.image": [
           149,
-          12
+          27
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.resources.claims.name": [
+        "spec.statefulSet.pod.tailscaleInitContainer.imagePullPolicy": [
           150,
           151
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.resources.limits": [
+        "spec.statefulSet.pod.tailscaleInitContainer.resources": [
           152,
           153
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.resources.requests": [
+        "spec.statefulSet.pod.tailscaleInitContainer.resources.claims": [
           154,
-          155
+          18
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.securityContext": [
-          156,
-          39
+        "spec.statefulSet.pod.tailscaleInitContainer.resources.claims.name": [
+          155,
+          156
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.allowPrivilegeEscalation": [
+        "spec.statefulSet.pod.tailscaleInitContainer.resources.limits": [
           157,
           158
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.appArmorProfile": [
-          null,
-          159
+        "spec.statefulSet.pod.tailscaleInitContainer.resources.requests": [
+          159,
+          160
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.capabilities": [
-          160,
-          161
+        "spec.statefulSet.pod.tailscaleInitContainer.securityContext": [
+          161,
+          44
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.privileged": [
+        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.allowPrivilegeEscalation": [
           162,
           163
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.procMount": [
-          164,
-          34
+        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.appArmorProfile": [
+          null,
+          164
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.readOnlyRootFilesystem": [
+        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.capabilities": [
           165,
           166
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.runAsGroup": [
+        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.privileged": [
           167,
           168
         ],
-        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.runAsNonRoot": [
+        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.procMount": [
           169,
-          170
+          40
+        ],
+        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.readOnlyRootFilesystem": [
+          170,
+          171
+        ],
+        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.runAsGroup": [
+          172,
+          173
+        ],
+        "spec.statefulSet.pod.tailscaleInitContainer.securityContext.runAsNonRoot": [
+          174,
+          175
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.runAsUser": [
-          171,
-          172
+          176,
+          177
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.seLinuxOptions": [
-          173,
-          174
+          178,
+          179
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.seccompProfile": [
-          175,
-          176
+          180,
+          181
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.seccompProfile.localhostProfile": [
-          125,
-          126
+          130,
+          131
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.seccompProfile.type": [
-          127,
-          128
+          132,
+          133
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.windowsOptions": [
-          177,
-          178
+          182,
+          183
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.windowsOptions.gmsaCredentialSpec": [
-          134,
-          135
+          139,
+          140
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.windowsOptions.hostProcess": [
-          136,
-          137
+          141,
+          142
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.securityContext.windowsOptions.runAsUserName": [
-          138,
-          139
+          143,
+          144
         ],
         "spec.statefulSet.pod.tolerations": [
-          179,
-          180
+          184,
+          185
         ],
         "spec.statefulSet.pod.tolerations.effect": [
-          181,
-          182
-        ],
-        "spec.statefulSet.pod.tolerations.key": [
-          183,
-          184
-        ],
-        "spec.statefulSet.pod.tolerations.operator": [
-          185,
-          4
-        ],
-        "spec.statefulSet.pod.tolerations.tolerationSeconds": [
           186,
           187
         ],
-        "spec.statefulSet.pod.tolerations.value": [
+        "spec.statefulSet.pod.tolerations.key": [
           188,
           189
         ],
-        "spec.tailscale": [
+        "spec.statefulSet.pod.tolerations.operator": [
           190,
-          191
+          10
         ],
-        "spec.tailscale.acceptRoutes": [
-          192,
-          42
+        "spec.statefulSet.pod.tolerations.tolerationSeconds": [
+          191,
+          192
         ],
-        "status": [
+        "spec.statefulSet.pod.tolerations.value": [
           193,
           194
         ],
-        "status.conditions": [
+        "spec.tailscale": [
           195,
           196
         ],
-        "status.conditions.lastTransitionTime": [
+        "spec.tailscale.acceptRoutes": [
           197,
-          198
+          47
+        ],
+        "status": [
+          198,
+          199
+        ],
+        "status.conditions": [
+          200,
+          201
+        ],
+        "status.conditions.lastTransitionTime": [
+          202,
+          203
         ],
         "status.conditions.message": [
-          199,
-          200
+          204,
+          205
         ],
         "status.conditions.observedGeneration": [
-          201,
-          202
+          206,
+          207
         ],
         "status.conditions.reason": [
-          203,
-          204
+          208,
+          209
         ],
         "status.conditions.status": [
-          205,
-          206
+          210,
+          211
         ],
         "status.conditions.type": [
-          207,
-          208
+          212,
+          213
         ],
         "": [
-          209,
-          44
+          214,
+          49
         ]
       }
     },
@@ -1169,23 +1207,23 @@
       "descriptions": {
         "spec.statefulSet.pod.tailscaleContainer.image": [
           null,
-          144
+          149
         ],
         "spec.statefulSet.pod.tailscaleContainer.imagePullPolicy": [
           null,
-          145
+          150
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.image": [
           null,
-          144
+          149
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.imagePullPolicy": [
           null,
-          145
+          150
         ],
         "spec.tailscale": [
           null,
-          190
+          195
         ]
       }
     },
@@ -1208,40 +1246,46 @@
       "descriptions": {
         "spec": [
           null,
-          50
+          55
         ],
         "spec.metrics": [
           null,
-          52
+          57
         ],
         "spec.statefulSet": [
-          210,
-          55
+          215,
+          60
         ],
         "spec.statefulSet.pod.affinity": [
           null,
-          61
+          66
         ],
         "spec.statefulSet.pod.tailscaleContainer.env": [
           null,
-          140
+          145
         ],
         "spec.statefulSet.pod.tailscaleInitContainer.env": [
           null,
-          140
+          145
         ],
         "status": [
           null,
-          193
+          198
         ],
         "": [
           null,
-          209
+          214
         ]
       }
     }
   },
   "texts": [
+    "Enable to create a Prometheus ServiceMonitor for scraping the proxy's Tailscale metrics.\nThe ServiceMonitor will select the metrics Service that gets created when metrics are enabled.\nThe ingested metrics for each Service monitor will have labels to identify the proxy:\nts_proxy_type: ingress_service|ingress_resource|connector|proxygroup\nts_proxy_parent_name: name of the parent resource (i.e name of the Connector, Tailscale Ingress, Tailscale Service or ProxyGroup)\nts_proxy_parent_namespace: namespace of the parent resource (if the parent resource is not cluster scoped)\njob: ts_<proxy type>_[<parent namespace>]_<parent_name>",
+    "Enable to create a Prometheus ServiceMonitor for scraping the proxy's Tailscale metrics.\nThe ServiceMonitor will select the metrics Service that gets created when metrics are enabled.\nThe ingested metrics for each Service monitor will have labels to identify the proxy:\nts_proxy_type: ingress_service|ingress_resource|connector|proxygroup|peerrelay\nts_proxy_parent_name: name of the parent resource (i.e name of the Connector, Tailscale Ingress, Tailscale Service, ProxyGroup or PeerRelay)\nts_proxy_parent_namespace: namespace of the parent resource (if the parent resource is not cluster scoped)\njob: ts_<proxy type>_[<parent namespace>]_<parent_name>",
+    "Liveness probe against the proxy's /livez endpoint, which fails only when\ntailscaled stops responding, not when the tailnet is unreachable. Off\nunless set; {} runs it with the default timing. Older proxy images don't\nserve /livez and fail the probe. Only used by ProxyGroups.",
+    "Readiness probe against the proxy's /readyz endpoint, which passes once\nthe proxy has a tailnet IP address and, for proxies that serve Tailscale\nServices, has applied its serve config and has a TLS cert for each\nHTTPS-only Tailscale Service. Off unless set; {} runs it with the default\ntiming. Older proxy images don't serve /readyz and fail the probe.\nOnly used by ProxyGroups. On kube-apiserver ProxyGroups it only waits\nfor the tailnet IP address.",
+    "A selector which will be used to select the node's that will have their `ExternalIP`'s advertised\nby the ProxyGroup as Static Endpoints.",
+    "A selector which will be used to select the node's that will have their `ExternalIP`'s advertised\nby the ProxyGroup or Connector as Static Endpoints.",
     "seLinuxChangePolicy defines how the container's SELinux label is applied to all volumes used by the Pod.\nIt has no effect on nodes that do not support SELinux or to volumes does not support SELinux.\nValid values are \"MountOption\" and \"Recursive\".\n\n\"Recursive\" means relabeling of all files on all Pod volumes by the container runtime.\nThis may be slow for large volumes, but allows mixing privileged and unprivileged Pods sharing the same volume on the same node.\n\n\"MountOption\" mounts all eligible Pod volumes with `-o context` mount option.\nThis requires all Pods that share the same volume to use the same SELinux label.\nIt is not possible to share the same volume among privileged and unprivileged Pods.\nEligible volumes are in-tree FibreChannel and iSCSI volumes, and all CSI volumes\nwhose CSI driver announces SELinux support by setting spec.seLinuxMount: true in their\nCSIDriver instance. Other volumes are always re-labelled recursively.\n\"MountOption\" value is allowed only when SELinuxMount feature gate is enabled.\n\nIf not specified and SELinuxMount feature gate is enabled, \"MountOption\" is used.\nIf not specified and SELinuxMount feature gate is disabled, \"MountOption\" is used for ReadWriteOncePod volumes\nand \"Recursive\" for all other volumes.\n\nThis field affects only Pods that have SELinux label set, either in PodSecurityContext or in SecurityContext of all containers.\n\nAll Pods that use the same volume should use the same seLinuxChangePolicy, otherwise some pods can get stuck in ContainerCreating state.\nNote that this field cannot be set when spec.os.name is windows.",
     "seLinuxChangePolicy defines how the container's SELinux label is applied to all volumes used by the Pod.\nIt has no effect on nodes that do not support SELinux or to volumes does not support SELinux.\nValid values are \"MountOption\" and \"Recursive\".\n\n\"Recursive\" means relabeling of all files on all Pod volumes by the container runtime.\nThis may be slow for large volumes, but allows mixing privileged and unprivileged Pods sharing the same volume on the same node.\n\n\"MountOption\" mounts all eligible Pod volumes with `-o context` mount option.\nThis requires all Pods that share the same volume to use the same SELinux label.\nIt is not possible to share the same volume among privileged and unprivileged Pods.\nEligible volumes are in-tree FibreChannel and iSCSI volumes, and all CSI volumes\nwhose CSI driver announces SELinux support by setting spec.seLinuxMount: true in their\nCSIDriver instance. Other volumes are always re-labelled recursively.\n\nIf not specified, \"MountOption\" is used.\n\nThis field affects only Pods that have SELinux label set, either in PodSecurityContext or in SecurityContext of all containers.\n\nAll Pods that use the same volume should use the same seLinuxChangePolicy, otherwise some pods can get stuck in ContainerCreating state.\nNote that this field cannot be set when spec.os.name is windows.",
     "procMount denotes the type of proc mount to use for the containers.\nThe default value is Default which uses the container runtime defaults for\nreadonly paths and masked paths.\nThis requires the ProcMountType feature flag to be enabled.\nNote that this field cannot be set when spec.os.name is windows.",
@@ -1279,7 +1323,6 @@
     "procMount denotes the type of proc mount to use for the containers.\nThe default is DefaultProcMount which uses the container runtime defaults for\nreadonly paths and masked paths.\nThis requires the ProcMountType feature flag to be enabled.\nNote that this field cannot be set when spec.os.name is windows.",
     "Setting enable to true will make the proxy serve Tailscale metrics\nat <pod-ip>:9001/debug/metrics.\nDefaults to false.",
     "Setting enable to true will make the proxy serve Tailscale metrics\nat <pod-ip>:9002/metrics.\nA metrics Service named <proxy-statefulset>-metrics will also be created in the operator's namespace and will\nserve the metrics at <service-ip>:9002/metrics.\n\nIn 1.78.x and 1.80.x, this field also serves as the default value for\n.spec.statefulSet.pod.tailscaleContainer.debug.enable. From 1.82.0, both\nfields will independently default to false.\n\nDefaults to false.",
-    "Enable to create a Prometheus ServiceMonitor for scraping the proxy's Tailscale metrics.\nThe ServiceMonitor will select the metrics Service that gets created when metrics are enabled.\nThe ingested metrics for each Service monitor will have labels to identify the proxy:\nts_proxy_type: ingress_service|ingress_resource|connector|proxygroup\nts_proxy_parent_name: name of the parent resource (i.e name of the Connector, Tailscale Ingress, Tailscale Service or ProxyGroup)\nts_proxy_parent_namespace: namespace of the parent resource (if the parent resource is not cluster scoped)\njob: ts_<proxy type>_[<parent namespace>]_<parent_name>",
     "Configuration for enabling extra debug information in the container.\nNot recommended for production use.",
     "Container security context.\nSecurity context specified here will override the security context by the operator.\nBy default the operator:\n- sets 'privileged: true' for the init container\n- set NET_ADMIN capability for tailscale container for proxies that\nare created for Services or Connector.\nhttps://kubernetes.io/docs/reference/kubernetes-api/workload-resources/pod-v1/#security-context",
     "Container security context.\nSecurity context specified here will override the security context set by the operator.\nBy default the operator sets the Tailscale container and the Tailscale init container to privileged\nfor proxies created for Tailscale ingress and egress Service, Connector and ProxyGroup.\nYou can reduce the permissions of the Tailscale container to cap NET_ADMIN by\ninstalling device plugin in your cluster and configuring the proxies tun device to be created\nby the device plugin, see  https://github.com/tailscale/tailscale/issues/10814#issuecomment-2479977752\nhttps://kubernetes.io/docs/reference/kubernetes-api/workload-resources/pod-v1/#security-context",
