@@ -1,0 +1,155 @@
+{
+  "versions": {
+    "v3.8.0": {
+      "added": {
+        "spec.tls.peerCertSANs": "object[]"
+      },
+      "descriptionChanged": [
+        "spec.tls.peerCertURI"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.tls.peerCertSANs": [
+          null,
+          0
+        ],
+        "spec.tls.peerCertURI": [
+          1,
+          2
+        ],
+        "": [
+          3,
+          4
+        ]
+      }
+    },
+    "v3.7.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          5,
+          3
+        ]
+      }
+    },
+    "v3.6.8": {
+      "descriptionChanged": [
+        "spec.tls.rootCAsSecrets"
+      ],
+      "descriptions": {
+        "spec.tls.rootCAsSecrets": [
+          6,
+          7
+        ]
+      }
+    },
+    "v3.6.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          8,
+          5
+        ]
+      }
+    },
+    "v3.5.4": {
+      "description": true,
+      "descriptions": {
+        "": [
+          9,
+          8
+        ]
+      }
+    },
+    "v3.5.2": {
+      "added": {
+        "spec.proxyProtocol": "object"
+      },
+      "descriptions": {
+        "spec.proxyProtocol": [
+          null,
+          10
+        ]
+      }
+    },
+    "v3.5.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          11,
+          9
+        ]
+      }
+    },
+    "v3.4.0": {
+      "added": {
+        "spec.tls.rootCAs": "object[]"
+      },
+      "descriptionChanged": [
+        "spec.tls.rootCAsSecrets"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.tls.rootCAs": [
+          null,
+          12
+        ],
+        "spec.tls.rootCAsSecrets": [
+          13,
+          6
+        ],
+        "": [
+          14,
+          11
+        ]
+      }
+    },
+    "v3.3.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          15,
+          14
+        ]
+      }
+    },
+    "v3.2.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          16,
+          15
+        ]
+      }
+    },
+    "v3.1.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          17,
+          16
+        ]
+      }
+    }
+  },
+  "texts": [
+    "PeerCertSANs defines the peer cert Subject Alternative Names used to match against SAN during the peer certificate verification.",
+    "MaxIdleConnsPerHost controls the maximum idle (keep-alive) to keep per-host.\nPeerCertURI defines the peer cert URI used to match against SAN URI during the peer certificate verification.",
+    "PeerCertURI defines the peer cert URI used to match against SAN URI during the peer certificate verification.\n\nDeprecated: PeerCertURI is deprecated, please use the PeerCertSANs option instead.",
+    "ServersTransportTCP is the CRD implementation of a TCPServersTransport.\nIf no tcpServersTransport is specified, a default one named default@internal will be used.\nThe default@internal tcpServersTransport can be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/tcp/serverstransport/",
+    "ServersTransportTCP is the CRD implementation of a TCPServersTransport.\nIf no tcpServersTransport is specified, a default one named default@internal will be used.\nThe default@internal tcpServersTransport can be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/tcp/serverstransport/",
+    "ServersTransportTCP is the CRD implementation of a TCPServersTransport.\nIf no tcpServersTransport is specified, a default one named default@internal will be used.\nThe default@internal tcpServersTransport can be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/tcp/serverstransport/",
+    "RootCAsSecrets defines a list of CA secret used to validate self-signed certificate.\nDeprecated: RootCAsSecrets is deprecated, please use the RootCAs option instead.",
+    "RootCAsSecrets defines a list of CA secret used to validate self-signed certificate.\n\nDeprecated: RootCAsSecrets is deprecated, please use the RootCAs option instead.",
+    "ServersTransportTCP is the CRD implementation of a TCPServersTransport.\nIf no tcpServersTransport is specified, a default one named default@internal will be used.\nThe default@internal tcpServersTransport can be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/tcp/serverstransport/",
+    "ServersTransportTCP is the CRD implementation of a TCPServersTransport.\nIf no tcpServersTransport is specified, a default one named default@internal will be used.\nThe default@internal tcpServersTransport can be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.5/routing/services/#serverstransport_3",
+    "ProxyProtocol holds the PROXY Protocol configuration.",
+    "ServersTransportTCP is the CRD implementation of a TCPServersTransport.\nIf no tcpServersTransport is specified, a default one named default@internal will be used.\nThe default@internal tcpServersTransport can be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.4/routing/services/#serverstransport_3",
+    "RootCAs defines a list of CA certificate Secrets or ConfigMaps used to validate server certificates.",
+    "RootCAsSecrets defines a list of CA secret used to validate self-signed certificates.",
+    "ServersTransportTCP is the CRD implementation of a TCPServersTransport.\nIf no tcpServersTransport is specified, a default one named default@internal will be used.\nThe default@internal tcpServersTransport can be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.3/routing/services/#serverstransport_3",
+    "ServersTransportTCP is the CRD implementation of a TCPServersTransport.\nIf no tcpServersTransport is specified, a default one named default@internal will be used.\nThe default@internal tcpServersTransport can be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.2/routing/services/#serverstransport_3",
+    "ServersTransportTCP is the CRD implementation of a TCPServersTransport.\nIf no tcpServersTransport is specified, a default one named default@internal will be used.\nThe default@internal tcpServersTransport can be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.1/routing/services/#serverstransport_3",
+    "ServersTransportTCP is the CRD implementation of a TCPServersTransport.\nIf no tcpServersTransport is specified, a default one named default@internal will be used.\nThe default@internal tcpServersTransport can be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.0/routing/services/#serverstransport_3"
+  ]
+}
