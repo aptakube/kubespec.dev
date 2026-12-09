@@ -1,0 +1,97 @@
+{
+  "versions": {
+    "v2.11.36": {
+      "descriptionChanged": [
+        "spec.ipWhiteList"
+      ],
+      "descriptions": {
+        "spec.ipWhiteList": [
+          0,
+          1
+        ]
+      }
+    },
+    "v2.11.0": {
+      "descriptionChanged": [
+        "apiVersion",
+        "kind",
+        "spec.inFlightConn.amount",
+        "spec.ipWhiteList"
+      ],
+      "added": {
+        "spec.ipAllowList": "object"
+      },
+      "description": true,
+      "descriptions": {
+        "apiVersion": [
+          2,
+          3
+        ],
+        "kind": [
+          4,
+          5
+        ],
+        "spec.inFlightConn.amount": [
+          6,
+          7
+        ],
+        "spec.ipAllowList": [
+          null,
+          8
+        ],
+        "spec.ipWhiteList": [
+          9,
+          0
+        ],
+        "": [
+          10,
+          11
+        ]
+      }
+    },
+    "v2.10.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          12,
+          10
+        ]
+      }
+    },
+    "v2.9.1": {
+      "description": true,
+      "descriptions": {
+        "": [
+          13,
+          12
+        ]
+      }
+    },
+    "v2.8.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          14,
+          13
+        ]
+      }
+    }
+  },
+  "texts": [
+    "IPWhiteList defines the IPWhiteList middleware configuration.\nThis middleware accepts/refuses connections based on the client IP.\nDeprecated: please use IPAllowList instead.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/tcp/ipwhitelist/",
+    "IPWhiteList defines the IPWhiteList middleware configuration.\nThis middleware accepts/refuses connections based on the client IP.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/tcp/ipwhitelist/\n\nDeprecated: please use IPAllowList instead.",
+    "APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "APIVersion defines the versioned schema of this representation of an object.\nServers should convert recognized schemas to the latest internal value, and\nmay reject unrecognized values.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "Kind is a string value representing the REST resource this object represents.\nServers may infer this from the endpoint the client submits requests to.\nCannot be updated.\nIn CamelCase.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "Amount defines the maximum amount of allowed simultaneous connections. The middleware closes the connection if there are already amount connections opened.",
+    "Amount defines the maximum amount of allowed simultaneous connections.\nThe middleware closes the connection if there are already amount connections opened.",
+    "IPAllowList defines the IPAllowList middleware configuration.\nThis middleware accepts/refuses connections based on the client IP.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/tcp/ipallowlist/",
+    "IPWhiteList defines the IPWhiteList middleware configuration.",
+    "MiddlewareTCP is the CRD implementation of a Traefik TCP middleware. More info: https://doc.traefik.io/traefik/v2.10/middlewares/overview/",
+    "MiddlewareTCP is the CRD implementation of a Traefik TCP middleware.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/overview/",
+    "MiddlewareTCP is the CRD implementation of a Traefik TCP middleware. More info: https://doc.traefik.io/traefik/v2.9/middlewares/overview/",
+    "MiddlewareTCP is the CRD implementation of a Traefik TCP middleware. More info: https://doc.traefik.io/traefik/v2.8/middlewares/overview/",
+    "MiddlewareTCP is the CRD implementation of a Traefik TCP middleware. More info: https://doc.traefik.io/traefik/v2.7/middlewares/overview/"
+  ]
+}
