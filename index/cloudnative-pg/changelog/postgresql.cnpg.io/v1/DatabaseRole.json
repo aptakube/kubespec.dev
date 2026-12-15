@@ -1,0 +1,45 @@
+{
+  "versions": {
+    "v1.31.0": {
+      "added": {
+        "spec.clientCertificate.duration": "string",
+        "spec.clientCertificate.renewBefore": "string",
+        "spec.password": "object",
+        "status.password": "object"
+      },
+      "descriptionChanged": [
+        "spec.validUntil"
+      ],
+      "descriptions": {
+        "spec.clientCertificate.duration": [
+          null,
+          0
+        ],
+        "spec.clientCertificate.renewBefore": [
+          null,
+          1
+        ],
+        "spec.password": [
+          null,
+          2
+        ],
+        "spec.validUntil": [
+          3,
+          4
+        ],
+        "status.password": [
+          null,
+          5
+        ]
+      }
+    }
+  },
+  "texts": [
+    "Duration is the lifetime of the generated client certificate, at least one\nminute. Expressed in Go duration units, so a day has to be written as\nhours: 90 days is `2160h`. Defaults to the operator's\n`CERTIFICATE_DURATION` setting (90 days).",
+    "RenewBefore is how long before expiry the certificate is renewed, in Go\nduration units, at most half of `duration` and only accepted together with\nit. Defaults to the operator's `EXPIRING_CHECK_THRESHOLD` setting (7 days),\ncapped at half the lifetime. Renewal generates a new private key along with\nthe new certificate.",
+    "Password configures how the operator manages the password of this role,\ninstead of requiring a pre-existing Secret through `passwordSecret` or\ndisabling it through `disablePassword`. Mutually exclusive with both.",
+    "Date and time after which the role's password is no longer valid.\nWhen omitted, the password will never expire (default).",
+    "Date and time after which the role's password is no longer valid.\nWhen omitted, the password will never expire (default).\nOn a `DatabaseRole` whose password the operator generates with a\n`password.duration`, this is controlled by the operator instead: the role\nis valid until the generated password expires, and setting `validUntil`\nexplicitly is rejected.",
+    "Password holds the observed state of the generated password, when password\ngeneration is enabled."
+  ]
+}

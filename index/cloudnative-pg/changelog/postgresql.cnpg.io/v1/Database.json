@@ -1,5 +1,53 @@
 {
   "versions": {
+    "v1.31.0": {
+      "descriptionChanged": [
+        "spec.fdws.usage.name",
+        "spec.fdws.usage.type",
+        "spec.schemas.owner",
+        "spec.servers.usage.name",
+        "spec.servers.usage.type"
+      ],
+      "added": {
+        "spec.permissions": "object",
+        "spec.schemas.permissions": "object",
+        "status.permissions": "object[]"
+      },
+      "descriptions": {
+        "spec.fdws.usage.name": [
+          0,
+          1
+        ],
+        "spec.fdws.usage.type": [
+          2,
+          3
+        ],
+        "spec.permissions": [
+          null,
+          4
+        ],
+        "spec.schemas.owner": [
+          5,
+          6
+        ],
+        "spec.schemas.permissions": [
+          null,
+          7
+        ],
+        "spec.servers.usage.name": [
+          0,
+          1
+        ],
+        "spec.servers.usage.type": [
+          2,
+          3
+        ],
+        "status.permissions": [
+          null,
+          8
+        ]
+      }
+    },
     "v1.28.0": {
       "descriptionChanged": [
         "spec.extensions.ensure",
@@ -15,36 +63,36 @@
       },
       "descriptions": {
         "spec.extensions.ensure": [
-          0,
-          1
+          9,
+          10
         ],
         "spec.extensions.name": [
-          2,
-          3
+          11,
+          12
         ],
         "spec.fdws": [
           null,
-          4
+          13
         ],
         "spec.schemas.ensure": [
-          0,
-          1
+          9,
+          10
         ],
         "spec.schemas.name": [
-          2,
-          3
+          11,
+          12
         ],
         "spec.servers": [
           null,
-          5
+          14
         ],
         "status.fdws": [
           null,
-          6
+          15
         ],
         "status.servers": [
           null,
-          7
+          16
         ]
       }
     },
@@ -58,24 +106,33 @@
       "descriptions": {
         "spec.extensions": [
           null,
-          8
+          17
         ],
         "spec.schemas": [
           null,
-          9
+          18
         ],
         "status.extensions": [
           null,
-          10
+          19
         ],
         "status.schemas": [
           null,
-          11
+          20
         ]
       }
     }
   },
   "texts": [
+    "Name of the usage",
+    "Name of the role, or `public` to target all roles",
+    "The type of usage",
+    "Whether the privilege is granted to or revoked from the role",
+    "Permissions defines the privileges to grant or revoke on the database\nitself, keyed by privilege. Each entry carries a role name and a type of\n`grant` (default) or `revoke`, mirroring the existing usage model.",
+    "The role name of the user who owns the schema inside PostgreSQL.\nIt maps to the `AUTHORIZATION` parameter of `CREATE SCHEMA` and the\n`OWNER TO` command of `ALTER SCHEMA`.",
+    "The role name of the user who owns the schema inside PostgreSQL.\nIt maps to the `AUTHORIZATION` parameter of `CREATE SCHEMA` and the\n`OWNER TO` command of `ALTER SCHEMA`. If left empty, the schema is\nowned by `postgres`, the role CloudNativePG uses to connect to the\ndatabase.",
+    "Permissions defines the privileges to grant or revoke on the schema,\nkeyed by privilege. Each entry carries a role name and a type of\n`grant` (default) or `revoke`, mirroring the existing usage model.",
+    "Permissions is the status of the managed database permissions, with\none entry per privilege and role (`all` is reported expanded)",
     "Specifies whether an extension/schema should be present or absent in\nthe database. If set to `present`, the extension/schema will be\ncreated if it does not exist. If set to `absent`, the\nextension/schema will be removed if it exists.",
     "Specifies whether an object (e.g schema) should be present or absent\nin the database. If set to `present`, the object will be created if\nit does not exist. If set to `absent`, the extension/schema will be\nremoved if it exists.",
     "Name of the extension/schema",
