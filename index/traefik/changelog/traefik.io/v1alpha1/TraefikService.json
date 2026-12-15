@@ -1,0 +1,866 @@
+{
+  "versions": {
+    "v3.8.0": {
+      "descriptionChanged": [
+        "spec.failover.fallback.sticky",
+        "spec.failover.service.sticky",
+        "spec.highestRandomWeight.services.sticky",
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.sticky",
+        "spec.weighted.services.sticky",
+        "spec.weighted.sticky"
+      ],
+      "added": {
+        "spec.mirroring.streamBody": "boolean"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.failover.fallback.sticky": [
+          0,
+          1
+        ],
+        "spec.failover.service.sticky": [
+          0,
+          1
+        ],
+        "spec.highestRandomWeight.services.sticky": [
+          0,
+          1
+        ],
+        "spec.mirroring.mirrors.sticky": [
+          0,
+          1
+        ],
+        "spec.mirroring.sticky": [
+          0,
+          1
+        ],
+        "spec.mirroring.streamBody": [
+          null,
+          2
+        ],
+        "spec.weighted.services.sticky": [
+          0,
+          1
+        ],
+        "spec.weighted.sticky": [
+          3,
+          4
+        ],
+        "": [
+          5,
+          6
+        ]
+      }
+    },
+    "v3.7.0": {
+      "added": {
+        "spec.failover": "object",
+        "spec.highestRandomWeight.services.middlewares": "object[]",
+        "spec.mirroring.middlewares": "object[]",
+        "spec.mirroring.mirrors.middlewares": "object[]",
+        "spec.weighted.services.middlewares": "object[]"
+      },
+      "descriptionChanged": [
+        "spec.highestRandomWeight.services.sticky",
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.sticky",
+        "spec.weighted.services.sticky",
+        "spec.weighted.sticky"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.failover": [
+          null,
+          7
+        ],
+        "spec.highestRandomWeight.services.middlewares": [
+          null,
+          8
+        ],
+        "spec.highestRandomWeight.services.sticky": [
+          9,
+          0
+        ],
+        "spec.mirroring.middlewares": [
+          null,
+          8
+        ],
+        "spec.mirroring.mirrors.middlewares": [
+          null,
+          8
+        ],
+        "spec.mirroring.mirrors.sticky": [
+          9,
+          0
+        ],
+        "spec.mirroring.sticky": [
+          9,
+          0
+        ],
+        "spec.weighted.services.middlewares": [
+          null,
+          8
+        ],
+        "spec.weighted.services.sticky": [
+          9,
+          0
+        ],
+        "spec.weighted.sticky": [
+          10,
+          3
+        ],
+        "": [
+          11,
+          5
+        ]
+      }
+    },
+    "v3.6.0": {
+      "added": {
+        "spec.highestRandomWeight": "object",
+        "spec.mirroring.mirrors.passiveHealthCheck": "object",
+        "spec.mirroring.passiveHealthCheck": "object",
+        "spec.weighted.services.passiveHealthCheck": "object"
+      },
+      "descriptionChanged": [
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.mirrors.strategy",
+        "spec.mirroring.sticky",
+        "spec.mirroring.strategy",
+        "spec.weighted.services.sticky",
+        "spec.weighted.services.strategy",
+        "spec.weighted.sticky"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.highestRandomWeight": [
+          null,
+          12
+        ],
+        "spec.mirroring.mirrors.passiveHealthCheck": [
+          null,
+          13
+        ],
+        "spec.mirroring.mirrors.sticky": [
+          14,
+          9
+        ],
+        "spec.mirroring.mirrors.strategy": [
+          15,
+          16
+        ],
+        "spec.mirroring.passiveHealthCheck": [
+          null,
+          13
+        ],
+        "spec.mirroring.sticky": [
+          14,
+          9
+        ],
+        "spec.mirroring.strategy": [
+          15,
+          16
+        ],
+        "spec.weighted.services.passiveHealthCheck": [
+          null,
+          13
+        ],
+        "spec.weighted.services.sticky": [
+          14,
+          9
+        ],
+        "spec.weighted.services.strategy": [
+          15,
+          16
+        ],
+        "spec.weighted.sticky": [
+          17,
+          10
+        ],
+        "": [
+          18,
+          11
+        ]
+      }
+    },
+    "v3.5.4": {
+      "descriptionChanged": [
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.sticky",
+        "spec.weighted.services.sticky",
+        "spec.weighted.sticky"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.mirroring.mirrors.sticky": [
+          19,
+          14
+        ],
+        "spec.mirroring.sticky": [
+          19,
+          14
+        ],
+        "spec.weighted.services.sticky": [
+          19,
+          14
+        ],
+        "spec.weighted.sticky": [
+          20,
+          17
+        ],
+        "": [
+          21,
+          18
+        ]
+      }
+    },
+    "v3.5.0": {
+      "descriptionChanged": [
+        "spec.mirroring.healthCheck.interval",
+        "spec.mirroring.mirrors.healthCheck.interval",
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.sticky",
+        "spec.weighted.services.healthCheck.interval",
+        "spec.weighted.services.sticky",
+        "spec.weighted.sticky"
+      ],
+      "added": {
+        "spec.mirroring.healthCheck.unhealthyInterval": "int | string",
+        "spec.mirroring.mirrors.healthCheck.unhealthyInterval": "int | string",
+        "spec.weighted.services.healthCheck.unhealthyInterval": "int | string"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.mirroring.healthCheck.interval": [
+          22,
+          23
+        ],
+        "spec.mirroring.healthCheck.unhealthyInterval": [
+          null,
+          24
+        ],
+        "spec.mirroring.mirrors.healthCheck.interval": [
+          22,
+          23
+        ],
+        "spec.mirroring.mirrors.healthCheck.unhealthyInterval": [
+          null,
+          24
+        ],
+        "spec.mirroring.mirrors.sticky": [
+          25,
+          19
+        ],
+        "spec.mirroring.sticky": [
+          25,
+          19
+        ],
+        "spec.weighted.services.healthCheck.interval": [
+          22,
+          23
+        ],
+        "spec.weighted.services.healthCheck.unhealthyInterval": [
+          null,
+          24
+        ],
+        "spec.weighted.services.sticky": [
+          25,
+          19
+        ],
+        "spec.weighted.sticky": [
+          26,
+          20
+        ],
+        "": [
+          27,
+          21
+        ]
+      }
+    },
+    "v3.4.0": {
+      "descriptionChanged": [
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.mirrors.strategy",
+        "spec.mirroring.sticky",
+        "spec.mirroring.strategy",
+        "spec.weighted.services.sticky",
+        "spec.weighted.services.strategy",
+        "spec.weighted.sticky"
+      ],
+      "added": {
+        "spec.mirroring.mirrors.sticky.cookie.domain": "string",
+        "spec.mirroring.sticky.cookie.domain": "string",
+        "spec.weighted.services.sticky.cookie.domain": "string",
+        "spec.weighted.sticky.cookie.domain": "string"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.mirroring.mirrors.sticky": [
+          28,
+          25
+        ],
+        "spec.mirroring.mirrors.sticky.cookie.domain": [
+          null,
+          29
+        ],
+        "spec.mirroring.mirrors.strategy": [
+          30,
+          15
+        ],
+        "spec.mirroring.sticky": [
+          28,
+          25
+        ],
+        "spec.mirroring.sticky.cookie.domain": [
+          null,
+          29
+        ],
+        "spec.mirroring.strategy": [
+          30,
+          15
+        ],
+        "spec.weighted.services.sticky": [
+          28,
+          25
+        ],
+        "spec.weighted.services.sticky.cookie.domain": [
+          null,
+          29
+        ],
+        "spec.weighted.services.strategy": [
+          30,
+          15
+        ],
+        "spec.weighted.sticky": [
+          31,
+          26
+        ],
+        "spec.weighted.sticky.cookie.domain": [
+          null,
+          29
+        ],
+        "": [
+          32,
+          27
+        ]
+      }
+    },
+    "v3.3.0": {
+      "descriptionChanged": [
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.mirrors.sticky.cookie.maxAge",
+        "spec.mirroring.sticky",
+        "spec.mirroring.sticky.cookie.maxAge",
+        "spec.weighted.services.sticky",
+        "spec.weighted.services.sticky.cookie.maxAge",
+        "spec.weighted.sticky",
+        "spec.weighted.sticky.cookie.maxAge"
+      ],
+      "added": {
+        "spec.mirroring.mirrors.sticky.cookie.path": "string",
+        "spec.mirroring.sticky.cookie.path": "string",
+        "spec.weighted.services.sticky.cookie.path": "string",
+        "spec.weighted.sticky.cookie.path": "string"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.mirroring.mirrors.sticky": [
+          33,
+          28
+        ],
+        "spec.mirroring.mirrors.sticky.cookie.maxAge": [
+          34,
+          35
+        ],
+        "spec.mirroring.mirrors.sticky.cookie.path": [
+          null,
+          36
+        ],
+        "spec.mirroring.sticky": [
+          33,
+          28
+        ],
+        "spec.mirroring.sticky.cookie.maxAge": [
+          34,
+          35
+        ],
+        "spec.mirroring.sticky.cookie.path": [
+          null,
+          36
+        ],
+        "spec.weighted.services.sticky": [
+          33,
+          28
+        ],
+        "spec.weighted.services.sticky.cookie.maxAge": [
+          34,
+          35
+        ],
+        "spec.weighted.services.sticky.cookie.path": [
+          null,
+          36
+        ],
+        "spec.weighted.sticky": [
+          37,
+          31
+        ],
+        "spec.weighted.sticky.cookie.maxAge": [
+          34,
+          35
+        ],
+        "spec.weighted.sticky.cookie.path": [
+          null,
+          36
+        ],
+        "": [
+          38,
+          32
+        ]
+      }
+    },
+    "v3.2.0": {
+      "added": {
+        "spec.mirroring.mirrorBody": "boolean"
+      },
+      "descriptionChanged": [
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.sticky",
+        "spec.weighted.services.sticky",
+        "spec.weighted.sticky"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.mirroring.mirrorBody": [
+          null,
+          39
+        ],
+        "spec.mirroring.mirrors.sticky": [
+          40,
+          33
+        ],
+        "spec.mirroring.sticky": [
+          40,
+          33
+        ],
+        "spec.weighted.services.sticky": [
+          40,
+          33
+        ],
+        "spec.weighted.sticky": [
+          41,
+          37
+        ],
+        "": [
+          42,
+          38
+        ]
+      }
+    },
+    "v3.1.0": {
+      "added": {
+        "spec.mirroring.healthCheck": "object",
+        "spec.mirroring.mirrors.healthCheck": "object",
+        "spec.mirroring.mirrors.nodePortLB": "boolean",
+        "spec.mirroring.nodePortLB": "boolean",
+        "spec.weighted.services.healthCheck": "object",
+        "spec.weighted.services.nodePortLB": "boolean"
+      },
+      "descriptionChanged": [
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.sticky",
+        "spec.weighted.services.sticky",
+        "spec.weighted.sticky"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.mirroring.healthCheck": [
+          null,
+          43
+        ],
+        "spec.mirroring.mirrors.healthCheck": [
+          null,
+          43
+        ],
+        "spec.mirroring.mirrors.nodePortLB": [
+          null,
+          44
+        ],
+        "spec.mirroring.mirrors.sticky": [
+          45,
+          40
+        ],
+        "spec.mirroring.nodePortLB": [
+          null,
+          44
+        ],
+        "spec.mirroring.sticky": [
+          45,
+          40
+        ],
+        "spec.weighted.services.healthCheck": [
+          null,
+          43
+        ],
+        "spec.weighted.services.nodePortLB": [
+          null,
+          44
+        ],
+        "spec.weighted.services.sticky": [
+          45,
+          40
+        ],
+        "spec.weighted.sticky": [
+          46,
+          41
+        ],
+        "": [
+          47,
+          42
+        ]
+      }
+    },
+    "v3.0.0": {
+      "descriptionChanged": [
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.sticky",
+        "spec.weighted.services.sticky",
+        "spec.weighted.sticky"
+      ],
+      "added": {
+        "spec.mirroring.mirrors.sticky.cookie.maxAge": "integer",
+        "spec.mirroring.sticky.cookie.maxAge": "integer",
+        "spec.weighted.services.sticky.cookie.maxAge": "integer",
+        "spec.weighted.sticky.cookie.maxAge": "integer"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.mirroring.mirrors.sticky": [
+          48,
+          45
+        ],
+        "spec.mirroring.mirrors.sticky.cookie.maxAge": [
+          null,
+          34
+        ],
+        "spec.mirroring.sticky": [
+          48,
+          45
+        ],
+        "spec.mirroring.sticky.cookie.maxAge": [
+          null,
+          34
+        ],
+        "spec.weighted.services.sticky": [
+          48,
+          45
+        ],
+        "spec.weighted.services.sticky.cookie.maxAge": [
+          null,
+          34
+        ],
+        "spec.weighted.sticky": [
+          49,
+          46
+        ],
+        "spec.weighted.sticky.cookie.maxAge": [
+          null,
+          34
+        ],
+        "": [
+          50,
+          47
+        ]
+      }
+    },
+    "v2.11.0": {
+      "descriptionChanged": [
+        "apiVersion",
+        "kind",
+        "spec.mirroring.maxBodySize",
+        "spec.mirroring.mirrors.name",
+        "spec.mirroring.mirrors.nativeLB",
+        "spec.mirroring.mirrors.passHostHeader",
+        "spec.mirroring.mirrors.percent",
+        "spec.mirroring.mirrors.port",
+        "spec.mirroring.mirrors.responseForwarding.flushInterval",
+        "spec.mirroring.mirrors.scheme",
+        "spec.mirroring.mirrors.serversTransport",
+        "spec.mirroring.mirrors.sticky",
+        "spec.mirroring.mirrors.sticky.cookie.sameSite",
+        "spec.mirroring.mirrors.strategy",
+        "spec.mirroring.mirrors.weight",
+        "spec.mirroring.name",
+        "spec.mirroring.nativeLB",
+        "spec.mirroring.passHostHeader",
+        "spec.mirroring.port",
+        "spec.mirroring.responseForwarding.flushInterval",
+        "spec.mirroring.scheme",
+        "spec.mirroring.serversTransport",
+        "spec.mirroring.sticky",
+        "spec.mirroring.sticky.cookie.sameSite",
+        "spec.mirroring.strategy",
+        "spec.mirroring.weight",
+        "spec.weighted.services.name",
+        "spec.weighted.services.nativeLB",
+        "spec.weighted.services.passHostHeader",
+        "spec.weighted.services.port",
+        "spec.weighted.services.responseForwarding.flushInterval",
+        "spec.weighted.services.scheme",
+        "spec.weighted.services.serversTransport",
+        "spec.weighted.services.sticky",
+        "spec.weighted.services.sticky.cookie.sameSite",
+        "spec.weighted.services.strategy",
+        "spec.weighted.services.weight",
+        "spec.weighted.sticky",
+        "spec.weighted.sticky.cookie.sameSite"
+      ],
+      "description": true,
+      "descriptions": {
+        "apiVersion": [
+          51,
+          52
+        ],
+        "kind": [
+          53,
+          54
+        ],
+        "spec.mirroring.maxBodySize": [
+          55,
+          56
+        ],
+        "spec.mirroring.mirrors.name": [
+          57,
+          58
+        ],
+        "spec.mirroring.mirrors.nativeLB": [
+          59,
+          60
+        ],
+        "spec.mirroring.mirrors.passHostHeader": [
+          61,
+          62
+        ],
+        "spec.mirroring.mirrors.percent": [
+          63,
+          64
+        ],
+        "spec.mirroring.mirrors.port": [
+          65,
+          66
+        ],
+        "spec.mirroring.mirrors.responseForwarding.flushInterval": [
+          67,
+          68
+        ],
+        "spec.mirroring.mirrors.scheme": [
+          69,
+          70
+        ],
+        "spec.mirroring.mirrors.serversTransport": [
+          71,
+          72
+        ],
+        "spec.mirroring.mirrors.sticky": [
+          73,
+          48
+        ],
+        "spec.mirroring.mirrors.sticky.cookie.sameSite": [
+          74,
+          75
+        ],
+        "spec.mirroring.mirrors.strategy": [
+          76,
+          30
+        ],
+        "spec.mirroring.mirrors.weight": [
+          77,
+          78
+        ],
+        "spec.mirroring.name": [
+          57,
+          58
+        ],
+        "spec.mirroring.nativeLB": [
+          59,
+          60
+        ],
+        "spec.mirroring.passHostHeader": [
+          61,
+          62
+        ],
+        "spec.mirroring.port": [
+          65,
+          66
+        ],
+        "spec.mirroring.responseForwarding.flushInterval": [
+          67,
+          68
+        ],
+        "spec.mirroring.scheme": [
+          69,
+          70
+        ],
+        "spec.mirroring.serversTransport": [
+          71,
+          72
+        ],
+        "spec.mirroring.sticky": [
+          73,
+          48
+        ],
+        "spec.mirroring.sticky.cookie.sameSite": [
+          74,
+          75
+        ],
+        "spec.mirroring.strategy": [
+          76,
+          30
+        ],
+        "spec.mirroring.weight": [
+          77,
+          78
+        ],
+        "spec.weighted.services.name": [
+          57,
+          58
+        ],
+        "spec.weighted.services.nativeLB": [
+          59,
+          60
+        ],
+        "spec.weighted.services.passHostHeader": [
+          61,
+          62
+        ],
+        "spec.weighted.services.port": [
+          65,
+          66
+        ],
+        "spec.weighted.services.responseForwarding.flushInterval": [
+          67,
+          68
+        ],
+        "spec.weighted.services.scheme": [
+          69,
+          70
+        ],
+        "spec.weighted.services.serversTransport": [
+          71,
+          72
+        ],
+        "spec.weighted.services.sticky": [
+          73,
+          48
+        ],
+        "spec.weighted.services.sticky.cookie.sameSite": [
+          74,
+          75
+        ],
+        "spec.weighted.services.strategy": [
+          76,
+          30
+        ],
+        "spec.weighted.services.weight": [
+          77,
+          78
+        ],
+        "spec.weighted.sticky": [
+          79,
+          49
+        ],
+        "spec.weighted.sticky.cookie.sameSite": [
+          74,
+          75
+        ],
+        "": [
+          80,
+          50
+        ]
+      }
+    }
+  },
+  "texts": [
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/load-balancing/service/#sticky-sessions",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/load-balancing/service/#sticky-sessions",
+    "StreamBody defines whether the request body is streamed to the mirrors while the main service reads it,\ninstead of being buffered in memory before reaching the main service.\nA mirror reading the body too slowly is aborted, so that it never slows the main request down.\nIt has no effect when MirrorBody is false, and cannot be used with MaxBodySize.\nDefault value is false.",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/kubernetes/crd/http/traefikservice/#stickiness-and-load-balancing",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/kubernetes/crd/http/traefikservice/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/kubernetes/crd/http/traefikservice/",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/kubernetes/crd/http/traefikservice/",
+    "Failover defines the Failover service configuration.",
+    "Middlewares defines the list of references to Middleware resources to apply to the service.",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/load-balancing/service/#sticky-sessions",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/kubernetes/crd/http/traefikservice/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/kubernetes/crd/http/traefikservice/",
+    "HighestRandomWeight defines the highest random weight service configuration.",
+    "PassiveHealthCheck defines passive health checks for ExternalName services.",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/load-balancing/service/#sticky-sessions",
+    "Strategy defines the load balancing strategy between the servers.\nSupported values are: wrr (Weighed round-robin) and p2c (Power of two choices).\nRoundRobin value is deprecated and supported for backward compatibility.",
+    "Strategy defines the load balancing strategy between the servers.\nSupported values are: wrr (Weighed round-robin), p2c (Power of two choices), hrw (Highest Random Weight), and leasttime (Least-Time).\nRoundRobin value is deprecated and supported for backward compatibility.",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/kubernetes/crd/http/traefikservice/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/kubernetes/crd/http/traefikservice/",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.5/routing/services/#sticky-sessions",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v3.5/routing/providers/kubernetes-crd/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v3.5/routing/providers/kubernetes-crd/#kind-traefikservice",
+    "Interval defines the frequency of the health check calls.\nDefault: 30s",
+    "Interval defines the frequency of the health check calls for healthy targets.\nDefault: 30s",
+    "UnhealthyInterval defines the frequency of the health check calls for unhealthy targets.\nWhen UnhealthyInterval is not defined, it defaults to the Interval value.\nDefault: 30s",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.4/routing/services/#sticky-sessions",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v3.4/routing/providers/kubernetes-crd/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v3.4/routing/providers/kubernetes-crd/#kind-traefikservice",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.3/routing/services/#sticky-sessions",
+    "Domain defines the host to which the cookie will be sent.\nMore info: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie#domaindomain-value",
+    "Strategy defines the load balancing strategy between the servers.\nRoundRobin is the only supported value at the moment.",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v3.3/routing/providers/kubernetes-crd/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v3.3/routing/providers/kubernetes-crd/#kind-traefikservice",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.2/routing/services/#sticky-sessions",
+    "MaxAge indicates the number of seconds until the cookie expires.\nWhen set to a negative number, the cookie expires immediately.\nWhen set to zero, the cookie never expires.",
+    "MaxAge defines the number of seconds until the cookie expires.\nWhen set to a negative number, the cookie expires immediately.\nWhen set to zero, the cookie never expires.",
+    "Path defines the path that must exist in the requested URL for the browser to send the Cookie header.\nWhen not provided the cookie will be sent on every request to the domain.\nMore info: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie#pathpath-value",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v3.2/routing/providers/kubernetes-crd/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v3.2/routing/providers/kubernetes-crd/#kind-traefikservice",
+    "MirrorBody defines whether the body of the request should be mirrored.\nDefault value is true.",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.1/routing/services/#sticky-sessions",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v3.1/routing/providers/kubernetes-crd/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v3.1/routing/providers/kubernetes-crd/#kind-traefikservice",
+    "Healthcheck defines health checks for ExternalName services.",
+    "NodePortLB controls, when creating the load-balancer,\nwhether the LB's children are directly the nodes internal IPs using the nodePort when the service type is NodePort.\nIt allows services to be reachable when Traefik runs externally from the Kubernetes cluster but within the same network of the nodes.\nBy default, NodePortLB is false.",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.0/routing/services/#sticky-sessions",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v3.0/routing/providers/kubernetes-crd/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v3.0/routing/providers/kubernetes-crd/#kind-traefikservice",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/services/#sticky-sessions",
+    "Sticky defines whether sticky sessions are enabled.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/providers/kubernetes-crd/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service.\nTraefikService object allows to:\n- Apply weight to Services on load-balancing\n- Mirror traffic on services\nMore info: https://doc.traefik.io/traefik/v2.11/routing/providers/kubernetes-crd/#kind-traefikservice",
+    "APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "APIVersion defines the versioned schema of this representation of an object.\nServers should convert recognized schemas to the latest internal value, and\nmay reject unrecognized values.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "Kind is a string value representing the REST resource this object represents.\nServers may infer this from the endpoint the client submits requests to.\nCannot be updated.\nIn CamelCase.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "MaxBodySize defines the maximum size allowed for the body of the request. If the body is larger, the request is not mirrored. Default value is -1, which means unlimited size.",
+    "MaxBodySize defines the maximum size allowed for the body of the request.\nIf the body is larger, the request is not mirrored.\nDefault value is -1, which means unlimited size.",
+    "Name defines the name of the referenced Kubernetes Service or TraefikService. The differentiation between the two is specified in the Kind field.",
+    "Name defines the name of the referenced Kubernetes Service or TraefikService.\nThe differentiation between the two is specified in the Kind field.",
+    "NativeLB controls, when creating the load-balancer, whether the LB's children are directly the pods IPs or if the only child is the Kubernetes Service clusterIP. The Kubernetes Service itself does load-balance to the pods. By default, NativeLB is false.",
+    "NativeLB controls, when creating the load-balancer,\nwhether the LB's children are directly the pods IPs or if the only child is the Kubernetes Service clusterIP.\nThe Kubernetes Service itself does load-balance to the pods.\nBy default, NativeLB is false.",
+    "PassHostHeader defines whether the client Host header is forwarded to the upstream Kubernetes Service. By default, passHostHeader is true.",
+    "PassHostHeader defines whether the client Host header is forwarded to the upstream Kubernetes Service.\nBy default, passHostHeader is true.",
+    "Percent defines the part of the traffic to mirror. Supported values: 0 to 100.",
+    "Percent defines the part of the traffic to mirror.\nSupported values: 0 to 100.",
+    "Port defines the port of a Kubernetes Service. This can be a reference to a named port.",
+    "Port defines the port of a Kubernetes Service.\nThis can be a reference to a named port.",
+    "FlushInterval defines the interval, in milliseconds, in between flushes to the client while copying the response body. A negative value means to flush immediately after each write to the client. This configuration is ignored when ReverseProxy recognizes a response as a streaming response; for such responses, writes are flushed to the client immediately. Default: 100ms",
+    "FlushInterval defines the interval, in milliseconds, in between flushes to the client while copying the response body.\nA negative value means to flush immediately after each write to the client.\nThis configuration is ignored when ReverseProxy recognizes a response as a streaming response;\nfor such responses, writes are flushed to the client immediately.\nDefault: 100ms",
+    "Scheme defines the scheme to use for the request to the upstream Kubernetes Service. It defaults to https when Kubernetes Service port is 443, http otherwise.",
+    "Scheme defines the scheme to use for the request to the upstream Kubernetes Service.\nIt defaults to https when Kubernetes Service port is 443, http otherwise.",
+    "ServersTransport defines the name of ServersTransport resource to use. It allows to configure the transport between Traefik and your servers. Can only be used on a Kubernetes Service.",
+    "ServersTransport defines the name of ServersTransport resource to use.\nIt allows to configure the transport between Traefik and your servers.\nCan only be used on a Kubernetes Service.",
+    "Sticky defines the sticky sessions configuration. More info: https://doc.traefik.io/traefik/v2.10/routing/services/#sticky-sessions",
+    "SameSite defines the same site policy. More info: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite",
+    "SameSite defines the same site policy.\nMore info: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite",
+    "Strategy defines the load balancing strategy between the servers. RoundRobin is the only supported value at the moment.",
+    "Weight defines the weight and should only be specified when Name references a TraefikService object (and to be precise, one that embeds a Weighted Round Robin).",
+    "Weight defines the weight and should only be specified when Name references a TraefikService object\n(and to be precise, one that embeds a Weighted Round Robin).",
+    "Sticky defines whether sticky sessions are enabled. More info: https://doc.traefik.io/traefik/v2.10/routing/providers/kubernetes-crd/#stickiness-and-load-balancing",
+    "TraefikService is the CRD implementation of a Traefik Service. TraefikService object allows to: - Apply weight to Services on load-balancing - Mirror traffic on services More info: https://doc.traefik.io/traefik/v2.10/routing/providers/kubernetes-crd/#kind-traefikservice"
+  ]
+}

@@ -241,4 +241,12 @@ export const projects: ProjectDef[] = [
     pathToManifests: ["deploy/helm/grafana-operator/files/crds"],
     filterTag: vSemver,
   },
+  {
+    name: "Traefik",
+    slug: "traefik",
+    logo: "https://avatars.githubusercontent.com/u/14280338?v=4",
+    repo: "traefik/traefik",
+    pathToManifests: ["docs/content/reference/dynamic-configuration/kubernetes-crd-definition-v1.yml"],
+    filterTag: vSemver,
+  },
 ];

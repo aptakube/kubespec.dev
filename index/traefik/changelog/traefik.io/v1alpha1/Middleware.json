@@ -1,0 +1,2967 @@
+{
+  "versions": {
+    "v3.8.0": {
+      "descriptionChanged": [
+        "spec.addPrefix",
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.buffering",
+        "spec.buffering.retryExpression",
+        "spec.chain",
+        "spec.compress",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.errors",
+        "spec.errors.service",
+        "spec.errors.service.sticky",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.forwardAuth.headerField",
+        "spec.headers",
+        "spec.inFlightReq",
+        "spec.inFlightReq.sourceCriterion",
+        "spec.inFlightReq.sourceCriterion.ipStrategy",
+        "spec.ipAllowList",
+        "spec.ipAllowList.ipStrategy",
+        "spec.ipWhiteList.ipStrategy",
+        "spec.passTLSClientCert",
+        "spec.plugin",
+        "spec.rateLimit",
+        "spec.rateLimit.sourceCriterion.ipStrategy",
+        "spec.redirectRegex",
+        "spec.redirectScheme",
+        "spec.replacePath",
+        "spec.replacePathRegex",
+        "spec.retry",
+        "spec.stripPrefix",
+        "spec.stripPrefixRegex"
+      ],
+      "added": {
+        "spec.buffering.disableRequestBuffer": "boolean",
+        "spec.buffering.disableResponseBuffer": "boolean",
+        "spec.tap": "object"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.addPrefix": [
+          0,
+          1
+        ],
+        "spec.basicAuth": [
+          2,
+          3
+        ],
+        "spec.basicAuth.headerField": [
+          4,
+          5
+        ],
+        "spec.buffering": [
+          6,
+          7
+        ],
+        "spec.buffering.disableRequestBuffer": [
+          null,
+          8
+        ],
+        "spec.buffering.disableResponseBuffer": [
+          null,
+          9
+        ],
+        "spec.buffering.retryExpression": [
+          10,
+          11
+        ],
+        "spec.chain": [
+          12,
+          13
+        ],
+        "spec.compress": [
+          14,
+          15
+        ],
+        "spec.digestAuth": [
+          16,
+          17
+        ],
+        "spec.digestAuth.headerField": [
+          18,
+          19
+        ],
+        "spec.errors": [
+          20,
+          21
+        ],
+        "spec.errors.service": [
+          22,
+          23
+        ],
+        "spec.errors.service.sticky": [
+          24,
+          25
+        ],
+        "spec.forwardAuth": [
+          26,
+          27
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          28,
+          29
+        ],
+        "spec.forwardAuth.headerField": [
+          30,
+          31
+        ],
+        "spec.headers": [
+          32,
+          33
+        ],
+        "spec.inFlightReq": [
+          34,
+          35
+        ],
+        "spec.inFlightReq.sourceCriterion": [
+          36,
+          37
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy": [
+          38,
+          39
+        ],
+        "spec.ipAllowList": [
+          40,
+          41
+        ],
+        "spec.ipAllowList.ipStrategy": [
+          38,
+          39
+        ],
+        "spec.ipWhiteList.ipStrategy": [
+          38,
+          39
+        ],
+        "spec.passTLSClientCert": [
+          42,
+          43
+        ],
+        "spec.plugin": [
+          44,
+          45
+        ],
+        "spec.rateLimit": [
+          46,
+          47
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy": [
+          38,
+          39
+        ],
+        "spec.redirectRegex": [
+          48,
+          49
+        ],
+        "spec.redirectScheme": [
+          50,
+          51
+        ],
+        "spec.replacePath": [
+          52,
+          53
+        ],
+        "spec.replacePathRegex": [
+          54,
+          55
+        ],
+        "spec.retry": [
+          56,
+          57
+        ],
+        "spec.stripPrefix": [
+          58,
+          59
+        ],
+        "spec.stripPrefixRegex": [
+          60,
+          61
+        ],
+        "spec.tap": [
+          null,
+          62
+        ],
+        "": [
+          63,
+          64
+        ]
+      }
+    },
+    "v3.7.8": {
+      "added": {
+        "spec.errors.errorRequestHeaders": "string[]"
+      },
+      "descriptions": {
+        "spec.errors.errorRequestHeaders": [
+          null,
+          65
+        ]
+      }
+    },
+    "v3.7.0": {
+      "descriptionChanged": [
+        "spec.addPrefix",
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.buffering",
+        "spec.buffering.retryExpression",
+        "spec.chain",
+        "spec.compress",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.errors",
+        "spec.errors.service",
+        "spec.errors.service.sticky",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.forwardAuth.headerField",
+        "spec.headers",
+        "spec.inFlightReq",
+        "spec.inFlightReq.sourceCriterion",
+        "spec.inFlightReq.sourceCriterion.ipStrategy",
+        "spec.ipAllowList",
+        "spec.ipAllowList.ipStrategy",
+        "spec.ipWhiteList.ipStrategy",
+        "spec.passTLSClientCert",
+        "spec.plugin",
+        "spec.rateLimit",
+        "spec.rateLimit.sourceCriterion.ipStrategy",
+        "spec.redirectRegex",
+        "spec.redirectScheme",
+        "spec.replacePath",
+        "spec.replacePathRegex",
+        "spec.retry",
+        "spec.stripPrefix",
+        "spec.stripPrefixRegex"
+      ],
+      "added": {
+        "spec.encodedCharacters": "object",
+        "spec.errors.service.middlewares": "object[]",
+        "spec.forwardAuth.authSigninURL": "string",
+        "spec.retry.disableRetryOnNetworkError": "boolean",
+        "spec.retry.maxRequestBodyBytes": "integer",
+        "spec.retry.retryNonIdempotentMethod": "boolean",
+        "spec.retry.status": "string[]",
+        "spec.retry.timeout": "int | string"
+      },
+      "removed": {
+        "spec.errors.errorRequestHeaders": "string[]"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.addPrefix": [
+          66,
+          0
+        ],
+        "spec.basicAuth": [
+          67,
+          2
+        ],
+        "spec.basicAuth.headerField": [
+          68,
+          4
+        ],
+        "spec.buffering": [
+          69,
+          6
+        ],
+        "spec.buffering.retryExpression": [
+          70,
+          10
+        ],
+        "spec.chain": [
+          71,
+          12
+        ],
+        "spec.compress": [
+          72,
+          14
+        ],
+        "spec.digestAuth": [
+          73,
+          16
+        ],
+        "spec.digestAuth.headerField": [
+          74,
+          18
+        ],
+        "spec.encodedCharacters": [
+          null,
+          75
+        ],
+        "spec.errors": [
+          76,
+          20
+        ],
+        "spec.errors.service": [
+          77,
+          22
+        ],
+        "spec.errors.service.middlewares": [
+          null,
+          78
+        ],
+        "spec.errors.service.sticky": [
+          79,
+          24
+        ],
+        "spec.forwardAuth": [
+          80,
+          26
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          81,
+          28
+        ],
+        "spec.forwardAuth.authSigninURL": [
+          null,
+          82
+        ],
+        "spec.forwardAuth.headerField": [
+          83,
+          30
+        ],
+        "spec.headers": [
+          84,
+          32
+        ],
+        "spec.inFlightReq": [
+          85,
+          34
+        ],
+        "spec.inFlightReq.sourceCriterion": [
+          86,
+          36
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy": [
+          87,
+          38
+        ],
+        "spec.ipAllowList": [
+          88,
+          40
+        ],
+        "spec.ipAllowList.ipStrategy": [
+          87,
+          38
+        ],
+        "spec.ipWhiteList.ipStrategy": [
+          87,
+          38
+        ],
+        "spec.passTLSClientCert": [
+          89,
+          42
+        ],
+        "spec.plugin": [
+          90,
+          44
+        ],
+        "spec.rateLimit": [
+          91,
+          46
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy": [
+          87,
+          38
+        ],
+        "spec.redirectRegex": [
+          92,
+          48
+        ],
+        "spec.redirectScheme": [
+          93,
+          50
+        ],
+        "spec.replacePath": [
+          94,
+          52
+        ],
+        "spec.replacePathRegex": [
+          95,
+          54
+        ],
+        "spec.retry": [
+          96,
+          56
+        ],
+        "spec.retry.disableRetryOnNetworkError": [
+          null,
+          97
+        ],
+        "spec.retry.maxRequestBodyBytes": [
+          null,
+          98
+        ],
+        "spec.retry.retryNonIdempotentMethod": [
+          null,
+          99
+        ],
+        "spec.retry.status": [
+          null,
+          100
+        ],
+        "spec.retry.timeout": [
+          null,
+          101
+        ],
+        "spec.stripPrefix": [
+          102,
+          58
+        ],
+        "spec.stripPrefixRegex": [
+          103,
+          60
+        ],
+        "spec.errors.errorRequestHeaders": [
+          65,
+          null
+        ],
+        "": [
+          104,
+          63
+        ]
+      }
+    },
+    "v3.6.24": {
+      "added": {
+        "spec.errors.errorRequestHeaders": "string[]"
+      },
+      "descriptions": {
+        "spec.errors.errorRequestHeaders": [
+          null,
+          65
+        ]
+      }
+    },
+    "v3.6.14": {
+      "descriptionChanged": [
+        "spec.forwardAuth.trustForwardHeader"
+      ],
+      "descriptions": {
+        "spec.forwardAuth.trustForwardHeader": [
+          105,
+          106
+        ]
+      }
+    },
+    "v3.6.9": {
+      "added": {
+        "spec.forwardAuth.maxResponseBodySize": "integer"
+      },
+      "descriptions": {
+        "spec.forwardAuth.maxResponseBodySize": [
+          null,
+          107
+        ]
+      }
+    },
+    "v3.6.8": {
+      "descriptionChanged": [
+        "spec.contentType.autoDetect"
+      ],
+      "descriptions": {
+        "spec.contentType.autoDetect": [
+          108,
+          109
+        ]
+      }
+    },
+    "v3.6.3": {
+      "descriptionChanged": [
+        "spec.redirectScheme.permanent"
+      ],
+      "descriptions": {
+        "spec.redirectScheme.permanent": [
+          110,
+          111
+        ]
+      }
+    },
+    "v3.6.0": {
+      "descriptionChanged": [
+        "spec.addPrefix",
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.buffering",
+        "spec.buffering.retryExpression",
+        "spec.chain",
+        "spec.compress",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.errors",
+        "spec.errors.service",
+        "spec.errors.service.sticky",
+        "spec.errors.service.strategy",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.forwardAuth.headerField",
+        "spec.headers",
+        "spec.inFlightReq",
+        "spec.inFlightReq.sourceCriterion",
+        "spec.inFlightReq.sourceCriterion.ipStrategy",
+        "spec.ipAllowList",
+        "spec.ipAllowList.ipStrategy",
+        "spec.ipWhiteList.ipStrategy",
+        "spec.passTLSClientCert",
+        "spec.plugin",
+        "spec.rateLimit",
+        "spec.rateLimit.sourceCriterion.ipStrategy",
+        "spec.redirectRegex",
+        "spec.redirectScheme",
+        "spec.replacePath",
+        "spec.replacePathRegex",
+        "spec.retry",
+        "spec.stripPrefix",
+        "spec.stripPrefixRegex"
+      ],
+      "added": {
+        "spec.errors.service.passiveHealthCheck": "object"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.addPrefix": [
+          112,
+          66
+        ],
+        "spec.basicAuth": [
+          113,
+          67
+        ],
+        "spec.basicAuth.headerField": [
+          114,
+          68
+        ],
+        "spec.buffering": [
+          115,
+          69
+        ],
+        "spec.buffering.retryExpression": [
+          116,
+          70
+        ],
+        "spec.chain": [
+          117,
+          71
+        ],
+        "spec.compress": [
+          118,
+          72
+        ],
+        "spec.digestAuth": [
+          119,
+          73
+        ],
+        "spec.digestAuth.headerField": [
+          120,
+          74
+        ],
+        "spec.errors": [
+          121,
+          76
+        ],
+        "spec.errors.service": [
+          122,
+          77
+        ],
+        "spec.errors.service.passiveHealthCheck": [
+          null,
+          123
+        ],
+        "spec.errors.service.sticky": [
+          124,
+          79
+        ],
+        "spec.errors.service.strategy": [
+          125,
+          126
+        ],
+        "spec.forwardAuth": [
+          127,
+          80
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          128,
+          81
+        ],
+        "spec.forwardAuth.headerField": [
+          129,
+          83
+        ],
+        "spec.headers": [
+          130,
+          84
+        ],
+        "spec.inFlightReq": [
+          131,
+          85
+        ],
+        "spec.inFlightReq.sourceCriterion": [
+          132,
+          86
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy": [
+          133,
+          87
+        ],
+        "spec.ipAllowList": [
+          134,
+          88
+        ],
+        "spec.ipAllowList.ipStrategy": [
+          133,
+          87
+        ],
+        "spec.ipWhiteList.ipStrategy": [
+          133,
+          87
+        ],
+        "spec.passTLSClientCert": [
+          135,
+          89
+        ],
+        "spec.plugin": [
+          136,
+          90
+        ],
+        "spec.rateLimit": [
+          137,
+          91
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy": [
+          133,
+          87
+        ],
+        "spec.redirectRegex": [
+          138,
+          92
+        ],
+        "spec.redirectScheme": [
+          139,
+          93
+        ],
+        "spec.replacePath": [
+          140,
+          94
+        ],
+        "spec.replacePathRegex": [
+          141,
+          95
+        ],
+        "spec.retry": [
+          142,
+          96
+        ],
+        "spec.stripPrefix": [
+          143,
+          102
+        ],
+        "spec.stripPrefixRegex": [
+          144,
+          103
+        ],
+        "": [
+          145,
+          104
+        ]
+      }
+    },
+    "v3.5.4": {
+      "descriptionChanged": [
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.chain",
+        "spec.compress",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.errors",
+        "spec.errors.service",
+        "spec.errors.service.sticky",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.forwardAuth.headerField",
+        "spec.plugin",
+        "spec.rateLimit",
+        "spec.retry"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.basicAuth": [
+          146,
+          113
+        ],
+        "spec.basicAuth.headerField": [
+          147,
+          114
+        ],
+        "spec.chain": [
+          148,
+          117
+        ],
+        "spec.compress": [
+          149,
+          118
+        ],
+        "spec.digestAuth": [
+          150,
+          119
+        ],
+        "spec.digestAuth.headerField": [
+          147,
+          120
+        ],
+        "spec.errors": [
+          151,
+          121
+        ],
+        "spec.errors.service": [
+          152,
+          122
+        ],
+        "spec.errors.service.sticky": [
+          153,
+          124
+        ],
+        "spec.forwardAuth": [
+          154,
+          127
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          155,
+          128
+        ],
+        "spec.forwardAuth.headerField": [
+          156,
+          129
+        ],
+        "spec.plugin": [
+          157,
+          136
+        ],
+        "spec.rateLimit": [
+          158,
+          137
+        ],
+        "spec.retry": [
+          159,
+          142
+        ],
+        "": [
+          160,
+          145
+        ]
+      }
+    },
+    "v3.5.0": {
+      "descriptionChanged": [
+        "spec.addPrefix",
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.buffering",
+        "spec.buffering.retryExpression",
+        "spec.chain",
+        "spec.compress",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.errors",
+        "spec.errors.service",
+        "spec.errors.service.healthCheck.interval",
+        "spec.errors.service.sticky",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.forwardAuth.headerField",
+        "spec.headers",
+        "spec.inFlightReq",
+        "spec.inFlightReq.sourceCriterion",
+        "spec.inFlightReq.sourceCriterion.ipStrategy",
+        "spec.ipAllowList",
+        "spec.ipAllowList.ipStrategy",
+        "spec.ipWhiteList.ipStrategy",
+        "spec.passTLSClientCert",
+        "spec.rateLimit",
+        "spec.rateLimit.sourceCriterion.ipStrategy",
+        "spec.redirectRegex",
+        "spec.redirectScheme",
+        "spec.replacePath",
+        "spec.replacePathRegex",
+        "spec.retry",
+        "spec.stripPrefix",
+        "spec.stripPrefixRegex"
+      ],
+      "added": {
+        "spec.errors.service.healthCheck.unhealthyInterval": "int | string"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.addPrefix": [
+          161,
+          112
+        ],
+        "spec.basicAuth": [
+          162,
+          146
+        ],
+        "spec.basicAuth.headerField": [
+          163,
+          147
+        ],
+        "spec.buffering": [
+          164,
+          115
+        ],
+        "spec.buffering.retryExpression": [
+          165,
+          116
+        ],
+        "spec.chain": [
+          166,
+          148
+        ],
+        "spec.compress": [
+          167,
+          149
+        ],
+        "spec.digestAuth": [
+          168,
+          150
+        ],
+        "spec.digestAuth.headerField": [
+          163,
+          147
+        ],
+        "spec.errors": [
+          169,
+          151
+        ],
+        "spec.errors.service": [
+          170,
+          152
+        ],
+        "spec.errors.service.healthCheck.interval": [
+          171,
+          172
+        ],
+        "spec.errors.service.healthCheck.unhealthyInterval": [
+          null,
+          173
+        ],
+        "spec.errors.service.sticky": [
+          174,
+          153
+        ],
+        "spec.forwardAuth": [
+          175,
+          154
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          176,
+          155
+        ],
+        "spec.forwardAuth.headerField": [
+          177,
+          156
+        ],
+        "spec.headers": [
+          178,
+          130
+        ],
+        "spec.inFlightReq": [
+          179,
+          131
+        ],
+        "spec.inFlightReq.sourceCriterion": [
+          180,
+          132
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy": [
+          181,
+          133
+        ],
+        "spec.ipAllowList": [
+          182,
+          134
+        ],
+        "spec.ipAllowList.ipStrategy": [
+          181,
+          133
+        ],
+        "spec.ipWhiteList.ipStrategy": [
+          181,
+          133
+        ],
+        "spec.passTLSClientCert": [
+          183,
+          135
+        ],
+        "spec.rateLimit": [
+          184,
+          158
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy": [
+          181,
+          133
+        ],
+        "spec.redirectRegex": [
+          185,
+          138
+        ],
+        "spec.redirectScheme": [
+          186,
+          139
+        ],
+        "spec.replacePath": [
+          187,
+          140
+        ],
+        "spec.replacePathRegex": [
+          188,
+          141
+        ],
+        "spec.retry": [
+          189,
+          159
+        ],
+        "spec.stripPrefix": [
+          190,
+          143
+        ],
+        "spec.stripPrefixRegex": [
+          191,
+          144
+        ],
+        "": [
+          192,
+          160
+        ]
+      }
+    },
+    "v3.4.2": {
+      "descriptionChanged": [
+        "spec.redirectRegex.permanent",
+        "spec.redirectScheme.permanent"
+      ],
+      "descriptions": {
+        "spec.redirectRegex.permanent": [
+          193,
+          110
+        ],
+        "spec.redirectScheme.permanent": [
+          193,
+          110
+        ]
+      }
+    },
+    "v3.4.0": {
+      "descriptionChanged": [
+        "spec.addPrefix",
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.buffering",
+        "spec.buffering.retryExpression",
+        "spec.chain",
+        "spec.compress",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.errors",
+        "spec.errors.query",
+        "spec.errors.service",
+        "spec.errors.service.sticky",
+        "spec.errors.service.strategy",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.forwardAuth.headerField",
+        "spec.headers",
+        "spec.inFlightReq",
+        "spec.inFlightReq.sourceCriterion",
+        "spec.inFlightReq.sourceCriterion.ipStrategy",
+        "spec.ipAllowList",
+        "spec.ipAllowList.ipStrategy",
+        "spec.ipWhiteList.ipStrategy",
+        "spec.passTLSClientCert",
+        "spec.rateLimit",
+        "spec.rateLimit.sourceCriterion.ipStrategy",
+        "spec.redirectRegex",
+        "spec.redirectScheme",
+        "spec.replacePath",
+        "spec.replacePathRegex",
+        "spec.retry",
+        "spec.stripPrefix",
+        "spec.stripPrefixRegex"
+      ],
+      "added": {
+        "spec.errors.service.sticky.cookie.domain": "string",
+        "spec.errors.statusRewrites": "map[string]integer",
+        "spec.forwardAuth.preserveRequestMethod": "boolean",
+        "spec.rateLimit.redis": "object"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.addPrefix": [
+          194,
+          161
+        ],
+        "spec.basicAuth": [
+          195,
+          162
+        ],
+        "spec.basicAuth.headerField": [
+          196,
+          163
+        ],
+        "spec.buffering": [
+          197,
+          164
+        ],
+        "spec.buffering.retryExpression": [
+          198,
+          165
+        ],
+        "spec.chain": [
+          199,
+          166
+        ],
+        "spec.compress": [
+          200,
+          167
+        ],
+        "spec.digestAuth": [
+          201,
+          168
+        ],
+        "spec.digestAuth.headerField": [
+          196,
+          163
+        ],
+        "spec.errors": [
+          202,
+          169
+        ],
+        "spec.errors.query": [
+          203,
+          204
+        ],
+        "spec.errors.service": [
+          205,
+          170
+        ],
+        "spec.errors.service.sticky": [
+          206,
+          174
+        ],
+        "spec.errors.service.sticky.cookie.domain": [
+          null,
+          207
+        ],
+        "spec.errors.service.strategy": [
+          208,
+          125
+        ],
+        "spec.errors.statusRewrites": [
+          null,
+          209
+        ],
+        "spec.forwardAuth": [
+          210,
+          175
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          211,
+          176
+        ],
+        "spec.forwardAuth.headerField": [
+          212,
+          177
+        ],
+        "spec.forwardAuth.preserveRequestMethod": [
+          null,
+          213
+        ],
+        "spec.headers": [
+          214,
+          178
+        ],
+        "spec.inFlightReq": [
+          215,
+          179
+        ],
+        "spec.inFlightReq.sourceCriterion": [
+          216,
+          180
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy": [
+          217,
+          181
+        ],
+        "spec.ipAllowList": [
+          218,
+          182
+        ],
+        "spec.ipAllowList.ipStrategy": [
+          217,
+          181
+        ],
+        "spec.ipWhiteList.ipStrategy": [
+          217,
+          181
+        ],
+        "spec.passTLSClientCert": [
+          219,
+          183
+        ],
+        "spec.rateLimit": [
+          220,
+          184
+        ],
+        "spec.rateLimit.redis": [
+          null,
+          221
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy": [
+          217,
+          181
+        ],
+        "spec.redirectRegex": [
+          222,
+          185
+        ],
+        "spec.redirectScheme": [
+          223,
+          186
+        ],
+        "spec.replacePath": [
+          224,
+          187
+        ],
+        "spec.replacePathRegex": [
+          225,
+          188
+        ],
+        "spec.retry": [
+          226,
+          189
+        ],
+        "spec.stripPrefix": [
+          227,
+          190
+        ],
+        "spec.stripPrefixRegex": [
+          228,
+          191
+        ],
+        "": [
+          229,
+          192
+        ]
+      }
+    },
+    "v3.3.3": {
+      "added": {
+        "spec.forwardAuth.headerField": "string"
+      },
+      "descriptions": {
+        "spec.forwardAuth.headerField": [
+          null,
+          212
+        ]
+      }
+    },
+    "v3.3.0": {
+      "descriptionChanged": [
+        "spec.addPrefix",
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.buffering",
+        "spec.buffering.retryExpression",
+        "spec.chain",
+        "spec.compress",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.errors",
+        "spec.errors.service",
+        "spec.errors.service.sticky",
+        "spec.errors.service.sticky.cookie.maxAge",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.headers",
+        "spec.inFlightReq",
+        "spec.inFlightReq.sourceCriterion",
+        "spec.inFlightReq.sourceCriterion.ipStrategy",
+        "spec.ipAllowList",
+        "spec.ipAllowList.ipStrategy",
+        "spec.ipWhiteList.ipStrategy",
+        "spec.passTLSClientCert",
+        "spec.rateLimit",
+        "spec.rateLimit.sourceCriterion.ipStrategy",
+        "spec.redirectRegex",
+        "spec.redirectScheme",
+        "spec.replacePath",
+        "spec.replacePathRegex",
+        "spec.retry",
+        "spec.stripPrefix",
+        "spec.stripPrefixRegex"
+      ],
+      "added": {
+        "spec.errors.service.sticky.cookie.path": "string",
+        "spec.forwardAuth.forwardBody": "boolean",
+        "spec.forwardAuth.maxBodySize": "integer",
+        "spec.forwardAuth.preserveLocationHeader": "boolean"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.addPrefix": [
+          230,
+          194
+        ],
+        "spec.basicAuth": [
+          231,
+          195
+        ],
+        "spec.basicAuth.headerField": [
+          232,
+          196
+        ],
+        "spec.buffering": [
+          233,
+          197
+        ],
+        "spec.buffering.retryExpression": [
+          234,
+          198
+        ],
+        "spec.chain": [
+          235,
+          199
+        ],
+        "spec.compress": [
+          236,
+          200
+        ],
+        "spec.digestAuth": [
+          237,
+          201
+        ],
+        "spec.digestAuth.headerField": [
+          232,
+          196
+        ],
+        "spec.errors": [
+          238,
+          202
+        ],
+        "spec.errors.service": [
+          239,
+          205
+        ],
+        "spec.errors.service.sticky": [
+          240,
+          206
+        ],
+        "spec.errors.service.sticky.cookie.maxAge": [
+          241,
+          242
+        ],
+        "spec.errors.service.sticky.cookie.path": [
+          null,
+          243
+        ],
+        "spec.forwardAuth": [
+          244,
+          210
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          245,
+          211
+        ],
+        "spec.forwardAuth.forwardBody": [
+          null,
+          246
+        ],
+        "spec.forwardAuth.maxBodySize": [
+          null,
+          247
+        ],
+        "spec.forwardAuth.preserveLocationHeader": [
+          null,
+          248
+        ],
+        "spec.headers": [
+          249,
+          214
+        ],
+        "spec.inFlightReq": [
+          250,
+          215
+        ],
+        "spec.inFlightReq.sourceCriterion": [
+          251,
+          216
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy": [
+          252,
+          217
+        ],
+        "spec.ipAllowList": [
+          253,
+          218
+        ],
+        "spec.ipAllowList.ipStrategy": [
+          252,
+          217
+        ],
+        "spec.ipWhiteList.ipStrategy": [
+          252,
+          217
+        ],
+        "spec.passTLSClientCert": [
+          254,
+          219
+        ],
+        "spec.rateLimit": [
+          255,
+          220
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy": [
+          252,
+          217
+        ],
+        "spec.redirectRegex": [
+          256,
+          222
+        ],
+        "spec.redirectScheme": [
+          257,
+          223
+        ],
+        "spec.replacePath": [
+          258,
+          224
+        ],
+        "spec.replacePathRegex": [
+          259,
+          225
+        ],
+        "spec.retry": [
+          260,
+          226
+        ],
+        "spec.stripPrefix": [
+          261,
+          227
+        ],
+        "spec.stripPrefixRegex": [
+          262,
+          228
+        ],
+        "": [
+          263,
+          229
+        ]
+      }
+    },
+    "v3.2.0": {
+      "descriptionChanged": [
+        "spec.addPrefix",
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.buffering",
+        "spec.buffering.retryExpression",
+        "spec.chain",
+        "spec.compress",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.errors",
+        "spec.errors.service",
+        "spec.errors.service.sticky",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.headers",
+        "spec.inFlightReq",
+        "spec.inFlightReq.sourceCriterion",
+        "spec.inFlightReq.sourceCriterion.ipStrategy",
+        "spec.ipAllowList",
+        "spec.ipAllowList.ipStrategy",
+        "spec.ipWhiteList.ipStrategy",
+        "spec.passTLSClientCert",
+        "spec.rateLimit",
+        "spec.rateLimit.sourceCriterion.ipStrategy",
+        "spec.redirectRegex",
+        "spec.redirectScheme",
+        "spec.replacePath",
+        "spec.replacePathRegex",
+        "spec.retry",
+        "spec.stripPrefix",
+        "spec.stripPrefixRegex"
+      ],
+      "added": {
+        "spec.compress.encodings": "string[]",
+        "spec.inFlightReq.sourceCriterion.ipStrategy.ipv6Subnet": "integer",
+        "spec.ipAllowList.ipStrategy.ipv6Subnet": "integer",
+        "spec.ipWhiteList.ipStrategy.ipv6Subnet": "integer",
+        "spec.rateLimit.sourceCriterion.ipStrategy.ipv6Subnet": "integer"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.addPrefix": [
+          264,
+          230
+        ],
+        "spec.basicAuth": [
+          265,
+          231
+        ],
+        "spec.basicAuth.headerField": [
+          266,
+          232
+        ],
+        "spec.buffering": [
+          267,
+          233
+        ],
+        "spec.buffering.retryExpression": [
+          268,
+          234
+        ],
+        "spec.chain": [
+          269,
+          235
+        ],
+        "spec.compress": [
+          270,
+          236
+        ],
+        "spec.compress.encodings": [
+          null,
+          271
+        ],
+        "spec.digestAuth": [
+          272,
+          237
+        ],
+        "spec.digestAuth.headerField": [
+          266,
+          232
+        ],
+        "spec.errors": [
+          273,
+          238
+        ],
+        "spec.errors.service": [
+          274,
+          239
+        ],
+        "spec.errors.service.sticky": [
+          275,
+          240
+        ],
+        "spec.forwardAuth": [
+          276,
+          244
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          277,
+          245
+        ],
+        "spec.headers": [
+          278,
+          249
+        ],
+        "spec.inFlightReq": [
+          279,
+          250
+        ],
+        "spec.inFlightReq.sourceCriterion": [
+          280,
+          251
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy": [
+          281,
+          252
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy.ipv6Subnet": [
+          null,
+          282
+        ],
+        "spec.ipAllowList": [
+          283,
+          253
+        ],
+        "spec.ipAllowList.ipStrategy": [
+          281,
+          252
+        ],
+        "spec.ipAllowList.ipStrategy.ipv6Subnet": [
+          null,
+          282
+        ],
+        "spec.ipWhiteList.ipStrategy": [
+          281,
+          252
+        ],
+        "spec.ipWhiteList.ipStrategy.ipv6Subnet": [
+          null,
+          282
+        ],
+        "spec.passTLSClientCert": [
+          284,
+          254
+        ],
+        "spec.rateLimit": [
+          285,
+          255
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy": [
+          281,
+          252
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy.ipv6Subnet": [
+          null,
+          282
+        ],
+        "spec.redirectRegex": [
+          286,
+          256
+        ],
+        "spec.redirectScheme": [
+          287,
+          257
+        ],
+        "spec.replacePath": [
+          288,
+          258
+        ],
+        "spec.replacePathRegex": [
+          289,
+          259
+        ],
+        "spec.retry": [
+          290,
+          260
+        ],
+        "spec.stripPrefix": [
+          291,
+          261
+        ],
+        "spec.stripPrefixRegex": [
+          292,
+          262
+        ],
+        "": [
+          293,
+          263
+        ]
+      }
+    },
+    "v3.1.0": {
+      "descriptionChanged": [
+        "spec.addPrefix",
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.buffering",
+        "spec.buffering.retryExpression",
+        "spec.chain",
+        "spec.compress",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.errors",
+        "spec.errors.service",
+        "spec.errors.service.sticky",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.headers",
+        "spec.inFlightReq",
+        "spec.inFlightReq.sourceCriterion",
+        "spec.inFlightReq.sourceCriterion.ipStrategy",
+        "spec.ipAllowList",
+        "spec.ipAllowList.ipStrategy",
+        "spec.ipWhiteList.ipStrategy",
+        "spec.passTLSClientCert",
+        "spec.rateLimit",
+        "spec.rateLimit.sourceCriterion.ipStrategy",
+        "spec.redirectRegex",
+        "spec.redirectScheme",
+        "spec.replacePath",
+        "spec.replacePathRegex",
+        "spec.retry",
+        "spec.stripPrefix",
+        "spec.stripPrefixRegex"
+      ],
+      "added": {
+        "spec.errors.service.healthCheck": "object",
+        "spec.errors.service.nodePortLB": "boolean",
+        "spec.headers.contentSecurityPolicyReportOnly": "string"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.addPrefix": [
+          294,
+          264
+        ],
+        "spec.basicAuth": [
+          295,
+          265
+        ],
+        "spec.basicAuth.headerField": [
+          296,
+          266
+        ],
+        "spec.buffering": [
+          297,
+          267
+        ],
+        "spec.buffering.retryExpression": [
+          298,
+          268
+        ],
+        "spec.chain": [
+          299,
+          269
+        ],
+        "spec.compress": [
+          300,
+          270
+        ],
+        "spec.digestAuth": [
+          301,
+          272
+        ],
+        "spec.digestAuth.headerField": [
+          296,
+          266
+        ],
+        "spec.errors": [
+          302,
+          273
+        ],
+        "spec.errors.service": [
+          303,
+          274
+        ],
+        "spec.errors.service.healthCheck": [
+          null,
+          304
+        ],
+        "spec.errors.service.nodePortLB": [
+          null,
+          305
+        ],
+        "spec.errors.service.sticky": [
+          306,
+          275
+        ],
+        "spec.forwardAuth": [
+          307,
+          276
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          308,
+          277
+        ],
+        "spec.headers": [
+          309,
+          278
+        ],
+        "spec.headers.contentSecurityPolicyReportOnly": [
+          null,
+          310
+        ],
+        "spec.inFlightReq": [
+          311,
+          279
+        ],
+        "spec.inFlightReq.sourceCriterion": [
+          312,
+          280
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy": [
+          313,
+          281
+        ],
+        "spec.ipAllowList": [
+          314,
+          283
+        ],
+        "spec.ipAllowList.ipStrategy": [
+          313,
+          281
+        ],
+        "spec.ipWhiteList.ipStrategy": [
+          313,
+          281
+        ],
+        "spec.passTLSClientCert": [
+          315,
+          284
+        ],
+        "spec.rateLimit": [
+          316,
+          285
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy": [
+          313,
+          281
+        ],
+        "spec.redirectRegex": [
+          317,
+          286
+        ],
+        "spec.redirectScheme": [
+          318,
+          287
+        ],
+        "spec.replacePath": [
+          319,
+          288
+        ],
+        "spec.replacePathRegex": [
+          320,
+          289
+        ],
+        "spec.retry": [
+          321,
+          290
+        ],
+        "spec.stripPrefix": [
+          322,
+          291
+        ],
+        "spec.stripPrefixRegex": [
+          323,
+          292
+        ],
+        "": [
+          324,
+          293
+        ]
+      }
+    },
+    "v3.0.2": {
+      "added": {
+        "spec.compress.defaultEncoding": "string"
+      },
+      "descriptions": {
+        "spec.compress.defaultEncoding": [
+          null,
+          325
+        ]
+      }
+    },
+    "v3.0.0": {
+      "descriptionChanged": [
+        "spec.addPrefix",
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.buffering",
+        "spec.buffering.retryExpression",
+        "spec.chain",
+        "spec.compress",
+        "spec.compress.excludedContentTypes",
+        "spec.contentType.autoDetect",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.errors",
+        "spec.errors.service",
+        "spec.errors.service.sticky",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.forwardAuth.tls.caOptional",
+        "spec.headers",
+        "spec.headers.featurePolicy",
+        "spec.headers.sslForceHost",
+        "spec.headers.sslHost",
+        "spec.headers.sslRedirect",
+        "spec.headers.sslTemporaryRedirect",
+        "spec.inFlightReq",
+        "spec.inFlightReq.sourceCriterion",
+        "spec.inFlightReq.sourceCriterion.ipStrategy",
+        "spec.ipAllowList",
+        "spec.ipAllowList.ipStrategy",
+        "spec.ipWhiteList",
+        "spec.ipWhiteList.ipStrategy",
+        "spec.passTLSClientCert",
+        "spec.rateLimit",
+        "spec.rateLimit.sourceCriterion.ipStrategy",
+        "spec.redirectRegex",
+        "spec.redirectRegex.permanent",
+        "spec.redirectScheme",
+        "spec.redirectScheme.permanent",
+        "spec.replacePath",
+        "spec.replacePathRegex",
+        "spec.retry",
+        "spec.stripPrefix",
+        "spec.stripPrefix.forceSlash",
+        "spec.stripPrefixRegex"
+      ],
+      "added": {
+        "spec.circuitBreaker.responseCode": "integer",
+        "spec.compress.includedContentTypes": "string[]",
+        "spec.errors.service.sticky.cookie.maxAge": "integer",
+        "spec.forwardAuth.addAuthCookiesToResponse": "string[]",
+        "spec.grpcWeb": "object",
+        "spec.ipAllowList.rejectStatusCode": "integer"
+      },
+      "removed": {
+        "spec.errors.errorRequestHeaders": "string[]",
+        "spec.forwardAuth.maxResponseBodySize": "integer"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.addPrefix": [
+          326,
+          294
+        ],
+        "spec.basicAuth": [
+          327,
+          295
+        ],
+        "spec.basicAuth.headerField": [
+          328,
+          296
+        ],
+        "spec.buffering": [
+          329,
+          297
+        ],
+        "spec.buffering.retryExpression": [
+          330,
+          298
+        ],
+        "spec.chain": [
+          331,
+          299
+        ],
+        "spec.circuitBreaker.responseCode": [
+          null,
+          332
+        ],
+        "spec.compress": [
+          333,
+          300
+        ],
+        "spec.compress.excludedContentTypes": [
+          334,
+          335
+        ],
+        "spec.compress.includedContentTypes": [
+          null,
+          336
+        ],
+        "spec.contentType.autoDetect": [
+          337,
+          108
+        ],
+        "spec.digestAuth": [
+          338,
+          301
+        ],
+        "spec.digestAuth.headerField": [
+          328,
+          296
+        ],
+        "spec.errors": [
+          339,
+          302
+        ],
+        "spec.errors.service": [
+          340,
+          303
+        ],
+        "spec.errors.service.sticky": [
+          341,
+          306
+        ],
+        "spec.errors.service.sticky.cookie.maxAge": [
+          null,
+          241
+        ],
+        "spec.forwardAuth": [
+          342,
+          307
+        ],
+        "spec.forwardAuth.addAuthCookiesToResponse": [
+          null,
+          343
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          344,
+          308
+        ],
+        "spec.forwardAuth.tls.caOptional": [
+          null,
+          345
+        ],
+        "spec.grpcWeb": [
+          null,
+          346
+        ],
+        "spec.headers": [
+          347,
+          309
+        ],
+        "spec.headers.featurePolicy": [
+          348,
+          349
+        ],
+        "spec.headers.sslForceHost": [
+          350,
+          351
+        ],
+        "spec.headers.sslHost": [
+          350,
+          352
+        ],
+        "spec.headers.sslRedirect": [
+          353,
+          354
+        ],
+        "spec.headers.sslTemporaryRedirect": [
+          353,
+          355
+        ],
+        "spec.inFlightReq": [
+          356,
+          311
+        ],
+        "spec.inFlightReq.sourceCriterion": [
+          357,
+          312
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy": [
+          358,
+          313
+        ],
+        "spec.ipAllowList": [
+          359,
+          314
+        ],
+        "spec.ipAllowList.ipStrategy": [
+          358,
+          313
+        ],
+        "spec.ipAllowList.rejectStatusCode": [
+          null,
+          360
+        ],
+        "spec.ipWhiteList": [
+          361,
+          362
+        ],
+        "spec.ipWhiteList.ipStrategy": [
+          358,
+          313
+        ],
+        "spec.passTLSClientCert": [
+          363,
+          315
+        ],
+        "spec.rateLimit": [
+          364,
+          316
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy": [
+          358,
+          313
+        ],
+        "spec.redirectRegex": [
+          365,
+          317
+        ],
+        "spec.redirectRegex.permanent": [
+          110,
+          193
+        ],
+        "spec.redirectScheme": [
+          366,
+          318
+        ],
+        "spec.redirectScheme.permanent": [
+          110,
+          193
+        ],
+        "spec.replacePath": [
+          367,
+          319
+        ],
+        "spec.replacePathRegex": [
+          368,
+          320
+        ],
+        "spec.retry": [
+          369,
+          321
+        ],
+        "spec.stripPrefix": [
+          370,
+          322
+        ],
+        "spec.stripPrefix.forceSlash": [
+          371,
+          372
+        ],
+        "spec.stripPrefixRegex": [
+          373,
+          323
+        ],
+        "spec.errors.errorRequestHeaders": [
+          65,
+          null
+        ],
+        "spec.forwardAuth.maxResponseBodySize": [
+          107,
+          null
+        ],
+        "": [
+          374,
+          324
+        ]
+      }
+    },
+    "v2.11.53": {
+      "added": {
+        "spec.errors.errorRequestHeaders": "string[]"
+      },
+      "descriptions": {
+        "spec.errors.errorRequestHeaders": [
+          null,
+          65
+        ]
+      }
+    },
+    "v2.11.38": {
+      "added": {
+        "spec.forwardAuth.maxResponseBodySize": "integer"
+      },
+      "descriptions": {
+        "spec.forwardAuth.maxResponseBodySize": [
+          null,
+          107
+        ]
+      }
+    },
+    "v2.11.36": {
+      "descriptionChanged": [
+        "spec.ipWhiteList"
+      ],
+      "descriptions": {
+        "spec.ipWhiteList": [
+          375,
+          361
+        ]
+      }
+    },
+    "v2.11.26": {
+      "descriptionChanged": [
+        "spec.redirectRegex.permanent",
+        "spec.redirectScheme.permanent"
+      ],
+      "descriptions": {
+        "spec.redirectRegex.permanent": [
+          193,
+          110
+        ],
+        "spec.redirectScheme.permanent": [
+          193,
+          110
+        ]
+      }
+    },
+    "v2.11.1": {
+      "descriptionChanged": [
+        "spec.ipAllowList",
+        "spec.ipWhiteList",
+        "spec.ipWhiteList.sourceRange"
+      ],
+      "descriptions": {
+        "spec.ipAllowList": [
+          376,
+          359
+        ],
+        "spec.ipWhiteList": [
+          377,
+          375
+        ],
+        "spec.ipWhiteList.sourceRange": [
+          378,
+          379
+        ]
+      }
+    },
+    "v2.11.0": {
+      "descriptionChanged": [
+        "apiVersion",
+        "kind",
+        "spec.addPrefix",
+        "spec.addPrefix.prefix",
+        "spec.basicAuth",
+        "spec.basicAuth.headerField",
+        "spec.basicAuth.realm",
+        "spec.basicAuth.removeHeader",
+        "spec.buffering",
+        "spec.buffering.maxRequestBodyBytes",
+        "spec.buffering.maxResponseBodyBytes",
+        "spec.buffering.memRequestBodyBytes",
+        "spec.buffering.memResponseBodyBytes",
+        "spec.buffering.retryExpression",
+        "spec.chain",
+        "spec.compress",
+        "spec.compress.minResponseBodyBytes",
+        "spec.contentType",
+        "spec.contentType.autoDetect",
+        "spec.digestAuth",
+        "spec.digestAuth.headerField",
+        "spec.digestAuth.realm",
+        "spec.errors",
+        "spec.errors.query",
+        "spec.errors.service",
+        "spec.errors.service.name",
+        "spec.errors.service.nativeLB",
+        "spec.errors.service.passHostHeader",
+        "spec.errors.service.port",
+        "spec.errors.service.responseForwarding.flushInterval",
+        "spec.errors.service.scheme",
+        "spec.errors.service.serversTransport",
+        "spec.errors.service.sticky",
+        "spec.errors.service.sticky.cookie.sameSite",
+        "spec.errors.service.strategy",
+        "spec.errors.service.weight",
+        "spec.errors.status",
+        "spec.forwardAuth",
+        "spec.forwardAuth.authRequestHeaders",
+        "spec.forwardAuth.authResponseHeadersRegex",
+        "spec.forwardAuth.tls.caSecret",
+        "spec.forwardAuth.tls.certSecret",
+        "spec.headers",
+        "spec.headers.customBrowserXSSValue",
+        "spec.headers.customFrameOptionsValue",
+        "spec.headers.isDevelopment",
+        "spec.headers.permissionsPolicy",
+        "spec.headers.referrerPolicy",
+        "spec.headers.sslProxyHeaders",
+        "spec.headers.stsSeconds",
+        "spec.inFlightReq",
+        "spec.inFlightReq.amount",
+        "spec.inFlightReq.sourceCriterion",
+        "spec.inFlightReq.sourceCriterion.ipStrategy",
+        "spec.ipWhiteList",
+        "spec.ipWhiteList.ipStrategy",
+        "spec.passTLSClientCert",
+        "spec.plugin",
+        "spec.rateLimit",
+        "spec.rateLimit.average",
+        "spec.rateLimit.burst",
+        "spec.rateLimit.period",
+        "spec.rateLimit.sourceCriterion",
+        "spec.rateLimit.sourceCriterion.ipStrategy",
+        "spec.redirectRegex",
+        "spec.redirectScheme",
+        "spec.replacePath",
+        "spec.replacePathRegex",
+        "spec.retry",
+        "spec.retry.initialInterval",
+        "spec.stripPrefix",
+        "spec.stripPrefix.forceSlash",
+        "spec.stripPrefixRegex"
+      ],
+      "added": {
+        "spec.ipAllowList": "object"
+      },
+      "description": true,
+      "descriptions": {
+        "apiVersion": [
+          380,
+          381
+        ],
+        "kind": [
+          382,
+          383
+        ],
+        "spec.addPrefix": [
+          384,
+          326
+        ],
+        "spec.addPrefix.prefix": [
+          385,
+          386
+        ],
+        "spec.basicAuth": [
+          387,
+          327
+        ],
+        "spec.basicAuth.headerField": [
+          388,
+          328
+        ],
+        "spec.basicAuth.realm": [
+          389,
+          390
+        ],
+        "spec.basicAuth.removeHeader": [
+          391,
+          392
+        ],
+        "spec.buffering": [
+          393,
+          329
+        ],
+        "spec.buffering.maxRequestBodyBytes": [
+          394,
+          395
+        ],
+        "spec.buffering.maxResponseBodyBytes": [
+          396,
+          397
+        ],
+        "spec.buffering.memRequestBodyBytes": [
+          398,
+          399
+        ],
+        "spec.buffering.memResponseBodyBytes": [
+          400,
+          401
+        ],
+        "spec.buffering.retryExpression": [
+          402,
+          330
+        ],
+        "spec.chain": [
+          403,
+          331
+        ],
+        "spec.compress": [
+          404,
+          333
+        ],
+        "spec.compress.minResponseBodyBytes": [
+          405,
+          406
+        ],
+        "spec.contentType": [
+          407,
+          408
+        ],
+        "spec.contentType.autoDetect": [
+          409,
+          337
+        ],
+        "spec.digestAuth": [
+          410,
+          338
+        ],
+        "spec.digestAuth.headerField": [
+          388,
+          328
+        ],
+        "spec.digestAuth.realm": [
+          389,
+          390
+        ],
+        "spec.errors": [
+          411,
+          339
+        ],
+        "spec.errors.query": [
+          412,
+          203
+        ],
+        "spec.errors.service": [
+          413,
+          340
+        ],
+        "spec.errors.service.name": [
+          414,
+          415
+        ],
+        "spec.errors.service.nativeLB": [
+          416,
+          417
+        ],
+        "spec.errors.service.passHostHeader": [
+          418,
+          419
+        ],
+        "spec.errors.service.port": [
+          420,
+          421
+        ],
+        "spec.errors.service.responseForwarding.flushInterval": [
+          422,
+          423
+        ],
+        "spec.errors.service.scheme": [
+          424,
+          425
+        ],
+        "spec.errors.service.serversTransport": [
+          426,
+          427
+        ],
+        "spec.errors.service.sticky": [
+          428,
+          341
+        ],
+        "spec.errors.service.sticky.cookie.sameSite": [
+          429,
+          430
+        ],
+        "spec.errors.service.strategy": [
+          431,
+          208
+        ],
+        "spec.errors.service.weight": [
+          432,
+          433
+        ],
+        "spec.errors.status": [
+          434,
+          435
+        ],
+        "spec.forwardAuth": [
+          436,
+          342
+        ],
+        "spec.forwardAuth.authRequestHeaders": [
+          437,
+          438
+        ],
+        "spec.forwardAuth.authResponseHeadersRegex": [
+          439,
+          344
+        ],
+        "spec.forwardAuth.tls.caSecret": [
+          440,
+          441
+        ],
+        "spec.forwardAuth.tls.certSecret": [
+          442,
+          443
+        ],
+        "spec.headers": [
+          444,
+          347
+        ],
+        "spec.headers.customBrowserXSSValue": [
+          445,
+          446
+        ],
+        "spec.headers.customFrameOptionsValue": [
+          447,
+          448
+        ],
+        "spec.headers.isDevelopment": [
+          449,
+          450
+        ],
+        "spec.headers.permissionsPolicy": [
+          451,
+          452
+        ],
+        "spec.headers.referrerPolicy": [
+          453,
+          454
+        ],
+        "spec.headers.sslProxyHeaders": [
+          455,
+          456
+        ],
+        "spec.headers.stsSeconds": [
+          457,
+          458
+        ],
+        "spec.inFlightReq": [
+          459,
+          356
+        ],
+        "spec.inFlightReq.amount": [
+          460,
+          461
+        ],
+        "spec.inFlightReq.sourceCriterion": [
+          462,
+          357
+        ],
+        "spec.inFlightReq.sourceCriterion.ipStrategy": [
+          463,
+          358
+        ],
+        "spec.ipAllowList": [
+          null,
+          376
+        ],
+        "spec.ipWhiteList": [
+          464,
+          377
+        ],
+        "spec.ipWhiteList.ipStrategy": [
+          463,
+          358
+        ],
+        "spec.passTLSClientCert": [
+          465,
+          363
+        ],
+        "spec.plugin": [
+          466,
+          157
+        ],
+        "spec.rateLimit": [
+          467,
+          364
+        ],
+        "spec.rateLimit.average": [
+          468,
+          469
+        ],
+        "spec.rateLimit.burst": [
+          470,
+          471
+        ],
+        "spec.rateLimit.period": [
+          472,
+          473
+        ],
+        "spec.rateLimit.sourceCriterion": [
+          474,
+          475
+        ],
+        "spec.rateLimit.sourceCriterion.ipStrategy": [
+          463,
+          358
+        ],
+        "spec.redirectRegex": [
+          476,
+          365
+        ],
+        "spec.redirectScheme": [
+          477,
+          366
+        ],
+        "spec.replacePath": [
+          478,
+          367
+        ],
+        "spec.replacePathRegex": [
+          479,
+          368
+        ],
+        "spec.retry": [
+          480,
+          369
+        ],
+        "spec.retry.initialInterval": [
+          481,
+          482
+        ],
+        "spec.stripPrefix": [
+          483,
+          370
+        ],
+        "spec.stripPrefix.forceSlash": [
+          484,
+          371
+        ],
+        "spec.stripPrefixRegex": [
+          485,
+          373
+        ],
+        "": [
+          486,
+          374
+        ]
+      }
+    }
+  },
+  "texts": [
+    "AddPrefix holds the add prefix middleware configuration.\nThis middleware updates the path of a request before forwarding it.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/addprefix/",
+    "AddPrefix holds the add prefix middleware configuration.\nThis middleware updates the path of a request before forwarding it.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/addprefix/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/basicauth/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/basicauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/basicauth/#headerfield",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/basicauth/#headerfield",
+    "Buffering holds the buffering middleware configuration.\nThis middleware retries or limits the size of requests that can be forwarded to backends.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/buffering/#maxrequestbodybytes",
+    "Buffering holds the buffering middleware configuration.\nThis middleware retries or limits the size of requests that can be forwarded to backends.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/buffering/#maxrequestbodybytes",
+    "DisableRequestBuffer disables request body buffering, so the request body is streamed directly to the backend.\nWhen true, MaxRequestBodyBytes is not enforced.\nDefault: false.",
+    "DisableResponseBuffer disables response body buffering, so the response is streamed directly to the client.\nThis is required to forward streaming responses such as Server-Sent Events, gRPC streaming, or long-poll watch endpoints.\nWhen true, MaxResponseBodyBytes is not enforced.\nDefault: false.",
+    "RetryExpression defines the retry conditions.\nIt is a logical combination of functions with operators AND (&&) and OR (||).\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/buffering/#retryexpression",
+    "RetryExpression defines the retry conditions.\nIt is a logical combination of functions with operators AND (&&) and OR (||).\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/buffering/#retryexpression",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/chain/",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/chain/",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip, brotli, or zstd compression.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/compress/",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip, brotli, or zstd compression.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/compress/",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/digestauth/",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/digestauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/digestauth/#headerfield",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/digestauth/#headerfield",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/errorpages/",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/errorpages/",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/errorpages/#service",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/errorpages/#service",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/load-balancing/service/#sticky-sessions",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/load-balancing/service/#sticky-sessions",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/forwardauth/",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/forwardauth/",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/forwardauth/#authresponseheadersregex",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/forwardauth/#authresponseheadersregex",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/forwardauth/#headerfield",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/forwardauth/#headerfield",
+    "Headers holds the headers middleware configuration.\nThis middleware manages the requests and responses headers.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/headers/#customrequestheaders",
+    "Headers holds the headers middleware configuration.\nThis middleware manages the requests and responses headers.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/headers/#customrequestheaders",
+    "InFlightReq holds the in-flight request middleware configuration.\nThis middleware limits the number of requests being processed and served concurrently.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/inflightreq/",
+    "InFlightReq holds the in-flight request middleware configuration.\nThis middleware limits the number of requests being processed and served concurrently.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/inflightreq/",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the requestHost.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/inflightreq/#sourcecriterion",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the requestHost.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/inflightreq/#sourcecriterion",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/ipallowlist/#ipstrategy",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/ipallowlist/#ipstrategy",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/ipallowlist/",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/ipallowlist/",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration.\nThis middleware adds the selected data from the passed client TLS certificate to a header.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/passtlsclientcert/",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration.\nThis middleware adds the selected data from the passed client TLS certificate to a header.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/passtlsclientcert/",
+    "Plugin defines the middleware plugin configuration.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/overview/#community-middlewares",
+    "Plugin defines the middleware plugin configuration.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/overview/#community-middlewares",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/ratelimit/",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/ratelimit/",
+    "RedirectRegex holds the redirect regex middleware configuration.\nThis middleware redirects a request using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/redirectregex/#regex",
+    "RedirectRegex holds the redirect regex middleware configuration.\nThis middleware redirects a request using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/redirectregex/#regex",
+    "RedirectScheme holds the redirect scheme middleware configuration.\nThis middleware redirects requests from a scheme/port to another.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/redirectscheme/",
+    "RedirectScheme holds the redirect scheme middleware configuration.\nThis middleware redirects requests from a scheme/port to another.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/redirectscheme/",
+    "ReplacePath holds the replace path middleware configuration.\nThis middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/replacepath/",
+    "ReplacePath holds the replace path middleware configuration.\nThis middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/replacepath/",
+    "ReplacePathRegex holds the replace path regex middleware configuration.\nThis middleware replaces the path of a URL using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/replacepathregex/",
+    "ReplacePathRegex holds the replace path regex middleware configuration.\nThis middleware replaces the path of a URL using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/replacepathregex/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/retry/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/retry/",
+    "StripPrefix holds the strip prefix middleware configuration.\nThis middleware removes the specified prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/stripprefix/",
+    "StripPrefix holds the strip prefix middleware configuration.\nThis middleware removes the specified prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/stripprefix/",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration.\nThis middleware removes the matching prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.7/middlewares/http/stripprefixregex/",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration.\nThis middleware removes the matching prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.8/middlewares/http/stripprefixregex/",
+    "Tap holds the tap middleware configuration.\nThis middleware sends a copy of the requests and responses going through it to Kubernetes Services.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/tap/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/middlewares/overview/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/middlewares/overview/",
+    "ErrorRequestHeaders defines the list of request headers forwarded to the error page service.\nWhen nil (not set), all original request headers are forwarded.\nSet to an empty list to forward no headers, or list specific headers to forward only those.",
+    "AddPrefix holds the add prefix middleware configuration.\nThis middleware updates the path of a request before forwarding it.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/addprefix/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/basicauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/basicauth/#headerfield",
+    "Buffering holds the buffering middleware configuration.\nThis middleware retries or limits the size of requests that can be forwarded to backends.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/buffering/#maxrequestbodybytes",
+    "RetryExpression defines the retry conditions.\nIt is a logical combination of functions with operators AND (&&) and OR (||).\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/buffering/#retryexpression",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/chain/",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip, brotli, or zstd compression.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/compress/",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/digestauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/digestauth/#headerfield",
+    "EncodedCharacters configures which encoded characters are allowed in the request path.",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/errorpages/",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/errorpages/#service",
+    "Middlewares defines the list of references to Middleware resources to apply to the service.",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/load-balancing/service/#sticky-sessions",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/forwardauth/",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/forwardauth/#authresponseheadersregex",
+    "AuthSigninURL specifies the URL to redirect to when the authentication server returns 401 Unauthorized.",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/forwardauth/#headerfield",
+    "Headers holds the headers middleware configuration.\nThis middleware manages the requests and responses headers.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/headers/#customrequestheaders",
+    "InFlightReq holds the in-flight request middleware configuration.\nThis middleware limits the number of requests being processed and served concurrently.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/inflightreq/",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the requestHost.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/inflightreq/#sourcecriterion",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/ipallowlist/#ipstrategy",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/ipallowlist/",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration.\nThis middleware adds the selected data from the passed client TLS certificate to a header.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/passtlsclientcert/",
+    "Plugin defines the middleware plugin configuration.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/overview/#community-middlewares",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/ratelimit/",
+    "RedirectRegex holds the redirect regex middleware configuration.\nThis middleware redirects a request using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/redirectregex/#regex",
+    "RedirectScheme holds the redirect scheme middleware configuration.\nThis middleware redirects requests from a scheme/port to another.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/redirectscheme/",
+    "ReplacePath holds the replace path middleware configuration.\nThis middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/replacepath/",
+    "ReplacePathRegex holds the replace path regex middleware configuration.\nThis middleware replaces the path of a URL using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/replacepathregex/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/retry/",
+    "DisableRetryOnNetworkError defines whether to disable the retry if an error occurs when transmitting the request to the server.",
+    "MaxRequestBodyBytes defines the maximum size for the request body.\nDefault is `-1`, which means no limit.",
+    "RetryNonIdempotentMethod activates the retry for non-idempotent methods (POST, LOCK, PATCH)",
+    "Status defines the range of HTTP status codes to retry on.",
+    "Timeout defines how much time the middleware is allowed to retry the request.\nThe value of timeout should be provided in seconds or as a valid duration format,\nsee https://pkg.go.dev/time#ParseDuration.",
+    "StripPrefix holds the strip prefix middleware configuration.\nThis middleware removes the specified prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/stripprefix/",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration.\nThis middleware removes the matching prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.6/middlewares/http/stripprefixregex/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/middlewares/overview/",
+    "TrustForwardHeader defines whether to trust (ie: forward) all X-Forwarded-* headers.",
+    "TrustForwardHeader defines whether to trust (ie: forward) all X-Forwarded-* headers.\n\nDeprecated: Use forwardedHeaders.trustedIPs at the EntryPoint level instead, and set trustForwardHeader to true on this middleware.",
+    "MaxResponseBodySize defines the maximum body size in bytes allowed in the response from the authentication server.",
+    "AutoDetect specifies whether to let the `Content-Type` header, if it has not been set by the backend,\nbe automatically set to a value derived from the contents of the response.\nDeprecated: AutoDetect option is deprecated, Content-Type middleware is only meant to be used to enable the content-type detection, please remove any usage of this option.",
+    "AutoDetect specifies whether to let the `Content-Type` header, if it has not been set by the backend,\nbe automatically set to a value derived from the contents of the response.\n\nDeprecated: AutoDetect option is deprecated, Content-Type middleware is only meant to be used to enable the content-type detection, please remove any usage of this option.",
+    "Permanent defines whether the redirection is permanent (308).",
+    "Permanent defines whether the redirection is permanent.\nFor HTTP GET requests a 301 is returned, otherwise a 308 is returned.",
+    "AddPrefix holds the add prefix middleware configuration.\nThis middleware updates the path of a request before forwarding it.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/addprefix/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/basicauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/basicauth/#headerfield",
+    "Buffering holds the buffering middleware configuration.\nThis middleware retries or limits the size of requests that can be forwarded to backends.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/buffering/#maxrequestbodybytes",
+    "RetryExpression defines the retry conditions.\nIt is a logical combination of functions with operators AND (&&) and OR (||).\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/buffering/#retryexpression",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/chain/",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip, brotli, or zstd compression.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/compress/",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/digestauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/digestauth/#headerfield",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/errorpages/",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/errorpages/#service",
+    "PassiveHealthCheck defines passive health checks for ExternalName services.",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/load-balancing/service/#sticky-sessions",
+    "Strategy defines the load balancing strategy between the servers.\nSupported values are: wrr (Weighed round-robin) and p2c (Power of two choices).\nRoundRobin value is deprecated and supported for backward compatibility.",
+    "Strategy defines the load balancing strategy between the servers.\nSupported values are: wrr (Weighed round-robin), p2c (Power of two choices), hrw (Highest Random Weight), and leasttime (Least-Time).\nRoundRobin value is deprecated and supported for backward compatibility.",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/forwardauth/",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/forwardauth/#authresponseheadersregex",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/forwardauth/#headerfield",
+    "Headers holds the headers middleware configuration.\nThis middleware manages the requests and responses headers.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/headers/#customrequestheaders",
+    "InFlightReq holds the in-flight request middleware configuration.\nThis middleware limits the number of requests being processed and served concurrently.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/inflightreq/",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the requestHost.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/inflightreq/#sourcecriterion",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/ipallowlist/#ipstrategy",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/ipallowlist/",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration.\nThis middleware adds the selected data from the passed client TLS certificate to a header.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/passtlsclientcert/",
+    "Plugin defines the middleware plugin configuration.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/overview/#community-middlewares",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/ratelimit/",
+    "RedirectRegex holds the redirect regex middleware configuration.\nThis middleware redirects a request using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/redirectregex/#regex",
+    "RedirectScheme holds the redirect scheme middleware configuration.\nThis middleware redirects requests from a scheme/port to another.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/redirectscheme/",
+    "ReplacePath holds the replace path middleware configuration.\nThis middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/replacepath/",
+    "ReplacePathRegex holds the replace path regex middleware configuration.\nThis middleware replaces the path of a URL using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/replacepathregex/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/retry/",
+    "StripPrefix holds the strip prefix middleware configuration.\nThis middleware removes the specified prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/stripprefix/",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration.\nThis middleware removes the matching prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/stripprefixregex/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/middlewares/overview/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/basicauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/basicauth/#headerfield",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/chain/",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip, brotli, or zstd compression.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/compress/",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/digestauth/",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/errorpages/",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/errorpages/#service",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.5/routing/services/#sticky-sessions",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/forwardauth/",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/forwardauth/#authresponseheadersregex",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/forwardauth/#headerfield",
+    "Plugin defines the middleware plugin configuration.\nMore info: https://doc.traefik.io/traefik/plugins/",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/ratelimit/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/retry/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v3.5/middlewares/http/overview/",
+    "AddPrefix holds the add prefix middleware configuration.\nThis middleware updates the path of a request before forwarding it.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/addprefix/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/basicauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/basicauth/#headerfield",
+    "Buffering holds the buffering middleware configuration.\nThis middleware retries or limits the size of requests that can be forwarded to backends.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/buffering/#maxrequestbodybytes",
+    "RetryExpression defines the retry conditions.\nIt is a logical combination of functions with operators AND (&&) and OR (||).\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/buffering/#retryexpression",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/chain/",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip, brotli, or zstd compression.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/compress/",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/digestauth/",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/errorpages/",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/errorpages/#service",
+    "Interval defines the frequency of the health check calls.\nDefault: 30s",
+    "Interval defines the frequency of the health check calls for healthy targets.\nDefault: 30s",
+    "UnhealthyInterval defines the frequency of the health check calls for unhealthy targets.\nWhen UnhealthyInterval is not defined, it defaults to the Interval value.\nDefault: 30s",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.4/routing/services/#sticky-sessions",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/forwardauth/",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/forwardauth/#authresponseheadersregex",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/forwardauth/#headerfield",
+    "Headers holds the headers middleware configuration.\nThis middleware manages the requests and responses headers.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/headers/#customrequestheaders",
+    "InFlightReq holds the in-flight request middleware configuration.\nThis middleware limits the number of requests being processed and served concurrently.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/inflightreq/",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the requestHost.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/inflightreq/#sourcecriterion",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/ipallowlist/#ipstrategy",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/ipallowlist/",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration.\nThis middleware adds the selected data from the passed client TLS certificate to a header.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/passtlsclientcert/",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/ratelimit/",
+    "RedirectRegex holds the redirect regex middleware configuration.\nThis middleware redirects a request using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/redirectregex/#regex",
+    "RedirectScheme holds the redirect scheme middleware configuration.\nThis middleware redirects requests from a scheme/port to another.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/redirectscheme/",
+    "ReplacePath holds the replace path middleware configuration.\nThis middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/replacepath/",
+    "ReplacePathRegex holds the replace path regex middleware configuration.\nThis middleware replaces the path of a URL using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/replacepathregex/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/retry/",
+    "StripPrefix holds the strip prefix middleware configuration.\nThis middleware removes the specified prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/stripprefix/",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration.\nThis middleware removes the matching prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/stripprefixregex/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v3.4/middlewares/http/overview/",
+    "Permanent defines whether the redirection is permanent (301).",
+    "AddPrefix holds the add prefix middleware configuration.\nThis middleware updates the path of a request before forwarding it.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/addprefix/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/basicauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/basicauth/#headerfield",
+    "Buffering holds the buffering middleware configuration.\nThis middleware retries or limits the size of requests that can be forwarded to backends.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/buffering/#maxrequestbodybytes",
+    "RetryExpression defines the retry conditions.\nIt is a logical combination of functions with operators AND (&&) and OR (||).\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/buffering/#retryexpression",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/chain/",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip, brotli, or zstd compression.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/compress/",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/digestauth/",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/errorpages/",
+    "Query defines the URL for the error page (hosted by service).\nThe {status} variable can be used in order to insert the status code in the URL.",
+    "Query defines the URL for the error page (hosted by service).\nThe {status} variable can be used in order to insert the status code in the URL.\nThe {originalStatus} variable can be used in order to insert the upstream status code in the URL.\nThe {url} variable can be used in order to insert the escaped request URL.",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/errorpages/#service",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.3/routing/services/#sticky-sessions",
+    "Domain defines the host to which the cookie will be sent.\nMore info: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie#domaindomain-value",
+    "Strategy defines the load balancing strategy between the servers.\nRoundRobin is the only supported value at the moment.",
+    "StatusRewrites defines a mapping of status codes that should be returned instead of the original error status codes.\nFor example: \"418\": 404 or \"410-418\": 404",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/forwardauth/",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/forwardauth/#authresponseheadersregex",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/forwardauth/#headerfield",
+    "PreserveRequestMethod defines whether to preserve the original request method while forwarding the request to the authentication server.",
+    "Headers holds the headers middleware configuration.\nThis middleware manages the requests and responses headers.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/headers/#customrequestheaders",
+    "InFlightReq holds the in-flight request middleware configuration.\nThis middleware limits the number of requests being processed and served concurrently.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/inflightreq/",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the requestHost.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/inflightreq/#sourcecriterion",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/ipallowlist/#ipstrategy",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/ipallowlist/",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration.\nThis middleware adds the selected data from the passed client TLS certificate to a header.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/passtlsclientcert/",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/ratelimit/",
+    "Redis hold the configs of Redis as bucket in rate limiter.",
+    "RedirectRegex holds the redirect regex middleware configuration.\nThis middleware redirects a request using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/redirectregex/#regex",
+    "RedirectScheme holds the redirect scheme middleware configuration.\nThis middleware redirects requests from a scheme/port to another.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/redirectscheme/",
+    "ReplacePath holds the replace path middleware configuration.\nThis middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/replacepath/",
+    "ReplacePathRegex holds the replace path regex middleware configuration.\nThis middleware replaces the path of a URL using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/replacepathregex/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/retry/",
+    "StripPrefix holds the strip prefix middleware configuration.\nThis middleware removes the specified prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/stripprefix/",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration.\nThis middleware removes the matching prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/stripprefixregex/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v3.3/middlewares/http/overview/",
+    "AddPrefix holds the add prefix middleware configuration.\nThis middleware updates the path of a request before forwarding it.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/addprefix/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/basicauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/basicauth/#headerfield",
+    "Buffering holds the buffering middleware configuration.\nThis middleware retries or limits the size of requests that can be forwarded to backends.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/buffering/#maxrequestbodybytes",
+    "RetryExpression defines the retry conditions.\nIt is a logical combination of functions with operators AND (&&) and OR (||).\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/buffering/#retryexpression",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/chain/",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip, brotli, or zstd compression.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/compress/",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/digestauth/",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/errorpages/",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/errorpages/#service",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.2/routing/services/#sticky-sessions",
+    "MaxAge indicates the number of seconds until the cookie expires.\nWhen set to a negative number, the cookie expires immediately.\nWhen set to zero, the cookie never expires.",
+    "MaxAge defines the number of seconds until the cookie expires.\nWhen set to a negative number, the cookie expires immediately.\nWhen set to zero, the cookie never expires.",
+    "Path defines the path that must exist in the requested URL for the browser to send the Cookie header.\nWhen not provided the cookie will be sent on every request to the domain.\nMore info: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie#pathpath-value",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/forwardauth/",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/forwardauth/#authresponseheadersregex",
+    "ForwardBody defines whether to send the request body to the authentication server.",
+    "MaxBodySize defines the maximum body size in bytes allowed to be forwarded to the authentication server.",
+    "PreserveLocationHeader defines whether to forward the Location header to the client as is or prefix it with the domain name of the authentication server.",
+    "Headers holds the headers middleware configuration.\nThis middleware manages the requests and responses headers.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/headers/#customrequestheaders",
+    "InFlightReq holds the in-flight request middleware configuration.\nThis middleware limits the number of requests being processed and served concurrently.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/inflightreq/",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the requestHost.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/inflightreq/#sourcecriterion",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/ipallowlist/#ipstrategy",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/ipallowlist/",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration.\nThis middleware adds the selected data from the passed client TLS certificate to a header.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/passtlsclientcert/",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/ratelimit/",
+    "RedirectRegex holds the redirect regex middleware configuration.\nThis middleware redirects a request using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/redirectregex/#regex",
+    "RedirectScheme holds the redirect scheme middleware configuration.\nThis middleware redirects requests from a scheme/port to another.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/redirectscheme/",
+    "ReplacePath holds the replace path middleware configuration.\nThis middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/replacepath/",
+    "ReplacePathRegex holds the replace path regex middleware configuration.\nThis middleware replaces the path of a URL using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/replacepathregex/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/retry/",
+    "StripPrefix holds the strip prefix middleware configuration.\nThis middleware removes the specified prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/stripprefix/",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration.\nThis middleware removes the matching prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/stripprefixregex/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v3.2/middlewares/http/overview/",
+    "AddPrefix holds the add prefix middleware configuration.\nThis middleware updates the path of a request before forwarding it.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/addprefix/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/basicauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/basicauth/#headerfield",
+    "Buffering holds the buffering middleware configuration.\nThis middleware retries or limits the size of requests that can be forwarded to backends.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/buffering/#maxrequestbodybytes",
+    "RetryExpression defines the retry conditions.\nIt is a logical combination of functions with operators AND (&&) and OR (||).\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/buffering/#retryexpression",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/chain/",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip compression.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/compress/",
+    "Encodings defines the list of supported compression algorithms.",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/digestauth/",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/errorpages/",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/errorpages/#service",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.1/routing/services/#sticky-sessions",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/forwardauth/",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/forwardauth/#authresponseheadersregex",
+    "Headers holds the headers middleware configuration.\nThis middleware manages the requests and responses headers.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/headers/#customrequestheaders",
+    "InFlightReq holds the in-flight request middleware configuration.\nThis middleware limits the number of requests being processed and served concurrently.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/inflightreq/",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the requestHost.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/inflightreq/#sourcecriterion",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/ipallowlist/#ipstrategy",
+    "IPv6Subnet configures Traefik to consider all IPv6 addresses from the defined subnet as originating from the same IP. Applies to RemoteAddrStrategy and DepthStrategy.",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/ipallowlist/",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration.\nThis middleware adds the selected data from the passed client TLS certificate to a header.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/passtlsclientcert/",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/ratelimit/",
+    "RedirectRegex holds the redirect regex middleware configuration.\nThis middleware redirects a request using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/redirectregex/#regex",
+    "RedirectScheme holds the redirect scheme middleware configuration.\nThis middleware redirects requests from a scheme/port to another.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/redirectscheme/",
+    "ReplacePath holds the replace path middleware configuration.\nThis middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/replacepath/",
+    "ReplacePathRegex holds the replace path regex middleware configuration.\nThis middleware replaces the path of a URL using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/replacepathregex/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/retry/",
+    "StripPrefix holds the strip prefix middleware configuration.\nThis middleware removes the specified prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/stripprefix/",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration.\nThis middleware removes the matching prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/stripprefixregex/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v3.1/middlewares/http/overview/",
+    "AddPrefix holds the add prefix middleware configuration.\nThis middleware updates the path of a request before forwarding it.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/addprefix/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/basicauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/basicauth/#headerfield",
+    "Buffering holds the buffering middleware configuration.\nThis middleware retries or limits the size of requests that can be forwarded to backends.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/buffering/#maxrequestbodybytes",
+    "RetryExpression defines the retry conditions.\nIt is a logical combination of functions with operators AND (&&) and OR (||).\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/buffering/#retryexpression",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/chain/",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip compression.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/compress/",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/digestauth/",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/errorpages/",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/errorpages/#service",
+    "Healthcheck defines health checks for ExternalName services.",
+    "NodePortLB controls, when creating the load-balancer,\nwhether the LB's children are directly the nodes internal IPs using the nodePort when the service type is NodePort.\nIt allows services to be reachable when Traefik runs externally from the Kubernetes cluster but within the same network of the nodes.\nBy default, NodePortLB is false.",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v3.0/routing/services/#sticky-sessions",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/forwardauth/",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/forwardauth/#authresponseheadersregex",
+    "Headers holds the headers middleware configuration.\nThis middleware manages the requests and responses headers.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/headers/#customrequestheaders",
+    "ContentSecurityPolicyReportOnly defines the Content-Security-Policy-Report-Only header value.",
+    "InFlightReq holds the in-flight request middleware configuration.\nThis middleware limits the number of requests being processed and served concurrently.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/inflightreq/",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the requestHost.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/inflightreq/#sourcecriterion",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/ipallowlist/#ipstrategy",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/ipallowlist/",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration.\nThis middleware adds the selected data from the passed client TLS certificate to a header.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/passtlsclientcert/",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/ratelimit/",
+    "RedirectRegex holds the redirect regex middleware configuration.\nThis middleware redirects a request using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/redirectregex/#regex",
+    "RedirectScheme holds the redirect scheme middleware configuration.\nThis middleware redirects requests from a scheme/port to another.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/redirectscheme/",
+    "ReplacePath holds the replace path middleware configuration.\nThis middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/replacepath/",
+    "ReplacePathRegex holds the replace path regex middleware configuration.\nThis middleware replaces the path of a URL using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/replacepathregex/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/retry/",
+    "StripPrefix holds the strip prefix middleware configuration.\nThis middleware removes the specified prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/stripprefix/",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration.\nThis middleware removes the matching prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/stripprefixregex/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v3.0/middlewares/http/overview/",
+    "DefaultEncoding specifies the default encoding if the `Accept-Encoding` header is not in the request or contains a wildcard (`*`).",
+    "AddPrefix holds the add prefix middleware configuration.\nThis middleware updates the path of a request before forwarding it.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/addprefix/",
+    "BasicAuth holds the basic auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/basicauth/",
+    "HeaderField defines a header field to store the authenticated user.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/basicauth/#headerfield",
+    "Buffering holds the buffering middleware configuration.\nThis middleware retries or limits the size of requests that can be forwarded to backends.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/buffering/#maxrequestbodybytes",
+    "RetryExpression defines the retry conditions.\nIt is a logical combination of functions with operators AND (&&) and OR (||).\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/buffering/#retryexpression",
+    "Chain holds the configuration of the chain middleware.\nThis middleware enables to define reusable combinations of other pieces of middleware.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/chain/",
+    "ResponseCode is the status code that the circuit breaker will return while it is in the open state.",
+    "Compress holds the compress middleware configuration.\nThis middleware compresses responses before sending them to the client, using gzip compression.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/compress/",
+    "ExcludedContentTypes defines the list of content types to compare the Content-Type header of the incoming requests and responses before compressing.",
+    "ExcludedContentTypes defines the list of content types to compare the Content-Type header of the incoming requests and responses before compressing.\n`application/grpc` is always excluded.",
+    "IncludedContentTypes defines the list of content types to compare the Content-Type header of the responses before compressing.",
+    "AutoDetect specifies whether to let the `Content-Type` header, if it has not been set by the backend,\nbe automatically set to a value derived from the contents of the response.\nAs a proxy, the default behavior should be to leave the header alone, regardless of what the backend did with it.\nHowever, the historic default was to always auto-detect and set the header if it was nil,\nand it is going to be kept that way in order to support users currently relying on it.",
+    "DigestAuth holds the digest auth middleware configuration.\nThis middleware restricts access to your services to known users.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/digestauth/",
+    "ErrorPage holds the custom error middleware configuration.\nThis middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/errorpages/",
+    "Service defines the reference to a Kubernetes Service that will serve the error page.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/errorpages/#service",
+    "Sticky defines the sticky sessions configuration.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/services/#sticky-sessions",
+    "ForwardAuth holds the forward auth middleware configuration.\nThis middleware delegates the request authentication to a Service.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/forwardauth/",
+    "AddAuthCookiesToResponse defines the list of cookies to copy from the authentication server response to the response.",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/forwardauth/#authresponseheadersregex",
+    "Deprecated: TLS client authentication is a server side option (see https://github.com/golang/go/blob/740a490f71d026bb7d2d13cb8fa2d6d6e0572b70/src/crypto/tls/common.go#L634).",
+    "GrpcWeb holds the gRPC web middleware configuration.\nThis middleware converts a gRPC web request to an HTTP/2 gRPC request.",
+    "Headers holds the headers middleware configuration.\nThis middleware manages the requests and responses headers.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/headers/#customrequestheaders",
+    "Deprecated: use PermissionsPolicy instead.",
+    "Deprecated: FeaturePolicy option is deprecated, please use PermissionsPolicy instead.",
+    "Deprecated: use RedirectRegex instead.",
+    "Deprecated: SSLForceHost option is deprecated, please use RedirectRegex instead.",
+    "Deprecated: SSLHost option is deprecated, please use RedirectRegex instead.",
+    "Deprecated: use EntryPoint redirection or RedirectScheme instead.",
+    "Deprecated: SSLRedirect option is deprecated, please use EntryPoint redirection or RedirectScheme instead.",
+    "Deprecated: SSLTemporaryRedirect option is deprecated, please use EntryPoint redirection or RedirectScheme instead.",
+    "InFlightReq holds the in-flight request middleware configuration.\nThis middleware limits the number of requests being processed and served concurrently.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/inflightreq/",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the requestHost.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/inflightreq/#sourcecriterion",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/ipallowlist/#ipstrategy",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/ipallowlist/",
+    "RejectStatusCode defines the HTTP status code used for refused requests.\nIf not set, the default is 403 (Forbidden).",
+    "IPWhiteList holds the IP whitelist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/ipwhitelist/\n\nDeprecated: please use IPAllowList instead.",
+    "Deprecated: please use IPAllowList instead.",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration.\nThis middleware adds the selected data from the passed client TLS certificate to a header.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/passtlsclientcert/",
+    "RateLimit holds the rate limit configuration.\nThis middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/ratelimit/",
+    "RedirectRegex holds the redirect regex middleware configuration.\nThis middleware redirects a request using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/redirectregex/#regex",
+    "RedirectScheme holds the redirect scheme middleware configuration.\nThis middleware redirects requests from a scheme/port to another.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/redirectscheme/",
+    "ReplacePath holds the replace path middleware configuration.\nThis middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/replacepath/",
+    "ReplacePathRegex holds the replace path regex middleware configuration.\nThis middleware replaces the path of a URL using regex matching and replacement.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/replacepathregex/",
+    "Retry holds the retry middleware configuration.\nThis middleware reissues requests a given number of times to a backend server if that server does not reply.\nAs soon as the server answers, the middleware stops retrying, regardless of the response status.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/retry/",
+    "StripPrefix holds the strip prefix middleware configuration.\nThis middleware removes the specified prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/stripprefix/",
+    "ForceSlash ensures that the resulting stripped path is not the empty string, by replacing it with / when necessary.\nDefault: true.",
+    "Deprecated: ForceSlash option is deprecated, please remove any usage of this option.\nForceSlash ensures that the resulting stripped path is not the empty string, by replacing it with / when necessary.\nDefault: true.",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration.\nThis middleware removes the matching prefixes from the URL path.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/stripprefixregex/",
+    "Middleware is the CRD implementation of a Traefik Middleware.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/overview/",
+    "IPWhiteList holds the IP whitelist middleware configuration.\nThis middleware limits allowed requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/ipwhitelist/\nDeprecated: please use IPAllowList instead.",
+    "IPAllowList holds the IP allowlist middleware configuration.\nThis middleware accepts / refuses requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/ipallowlist/",
+    "IPWhiteList holds the IP whitelist middleware configuration.\nThis middleware accepts / refuses requests based on the client IP.\nMore info: https://doc.traefik.io/traefik/v2.11/middlewares/http/ipwhitelist/\nDeprecated: please use IPAllowList instead.",
+    "SourceRange defines the set of allowed IPs (or ranges of allowed IPs by using CIDR notation).",
+    "SourceRange defines the set of allowed IPs (or ranges of allowed IPs by using CIDR notation). Required.",
+    "APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "APIVersion defines the versioned schema of this representation of an object.\nServers should convert recognized schemas to the latest internal value, and\nmay reject unrecognized values.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "Kind is a string value representing the REST resource this object represents.\nServers may infer this from the endpoint the client submits requests to.\nCannot be updated.\nIn CamelCase.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "AddPrefix holds the add prefix middleware configuration. This middleware updates the path of a request before forwarding it. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/addprefix/",
+    "Prefix is the string to add before the current path in the requested URL. It should include a leading slash (/).",
+    "Prefix is the string to add before the current path in the requested URL.\nIt should include a leading slash (/).",
+    "BasicAuth holds the basic auth middleware configuration. This middleware restricts access to your services to known users. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/basicauth/",
+    "HeaderField defines a header field to store the authenticated user. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/basicauth/#headerfield",
+    "Realm allows the protected resources on a server to be partitioned into a set of protection spaces, each with its own authentication scheme. Default: traefik.",
+    "Realm allows the protected resources on a server to be partitioned into a set of protection spaces, each with its own authentication scheme.\nDefault: traefik.",
+    "RemoveHeader sets the removeHeader option to true to remove the authorization header before forwarding the request to your service. Default: false.",
+    "RemoveHeader sets the removeHeader option to true to remove the authorization header before forwarding the request to your service.\nDefault: false.",
+    "Buffering holds the buffering middleware configuration. This middleware retries or limits the size of requests that can be forwarded to backends. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/buffering/#maxrequestbodybytes",
+    "MaxRequestBodyBytes defines the maximum allowed body size for the request (in bytes). If the request exceeds the allowed size, it is not forwarded to the service, and the client gets a 413 (Request Entity Too Large) response. Default: 0 (no maximum).",
+    "MaxRequestBodyBytes defines the maximum allowed body size for the request (in bytes).\nIf the request exceeds the allowed size, it is not forwarded to the service, and the client gets a 413 (Request Entity Too Large) response.\nDefault: 0 (no maximum).",
+    "MaxResponseBodyBytes defines the maximum allowed response size from the service (in bytes). If the response exceeds the allowed size, it is not forwarded to the client. The client gets a 500 (Internal Server Error) response instead. Default: 0 (no maximum).",
+    "MaxResponseBodyBytes defines the maximum allowed response size from the service (in bytes).\nIf the response exceeds the allowed size, it is not forwarded to the client. The client gets a 500 (Internal Server Error) response instead.\nDefault: 0 (no maximum).",
+    "MemRequestBodyBytes defines the threshold (in bytes) from which the request will be buffered on disk instead of in memory. Default: 1048576 (1Mi).",
+    "MemRequestBodyBytes defines the threshold (in bytes) from which the request will be buffered on disk instead of in memory.\nDefault: 1048576 (1Mi).",
+    "MemResponseBodyBytes defines the threshold (in bytes) from which the response will be buffered on disk instead of in memory. Default: 1048576 (1Mi).",
+    "MemResponseBodyBytes defines the threshold (in bytes) from which the response will be buffered on disk instead of in memory.\nDefault: 1048576 (1Mi).",
+    "RetryExpression defines the retry conditions. It is a logical combination of functions with operators AND (&&) and OR (||). More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/buffering/#retryexpression",
+    "Chain holds the configuration of the chain middleware. This middleware enables to define reusable combinations of other pieces of middleware. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/chain/",
+    "Compress holds the compress middleware configuration. This middleware compresses responses before sending them to the client, using gzip compression. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/compress/",
+    "MinResponseBodyBytes defines the minimum amount of bytes a response body must have to be compressed. Default: 1024.",
+    "MinResponseBodyBytes defines the minimum amount of bytes a response body must have to be compressed.\nDefault: 1024.",
+    "ContentType holds the content-type middleware configuration. This middleware exists to enable the correct behavior until at least the default one can be changed in a future version.",
+    "ContentType holds the content-type middleware configuration.\nThis middleware exists to enable the correct behavior until at least the default one can be changed in a future version.",
+    "AutoDetect specifies whether to let the `Content-Type` header, if it has not been set by the backend, be automatically set to a value derived from the contents of the response. As a proxy, the default behavior should be to leave the header alone, regardless of what the backend did with it. However, the historic default was to always auto-detect and set the header if it was nil, and it is going to be kept that way in order to support users currently relying on it.",
+    "DigestAuth holds the digest auth middleware configuration. This middleware restricts access to your services to known users. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/digestauth/",
+    "ErrorPage holds the custom error middleware configuration. This middleware returns a custom page in lieu of the default, according to configured ranges of HTTP Status codes. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/errorpages/",
+    "Query defines the URL for the error page (hosted by service). The {status} variable can be used in order to insert the status code in the URL.",
+    "Service defines the reference to a Kubernetes Service that will serve the error page. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/errorpages/#service",
+    "Name defines the name of the referenced Kubernetes Service or TraefikService. The differentiation between the two is specified in the Kind field.",
+    "Name defines the name of the referenced Kubernetes Service or TraefikService.\nThe differentiation between the two is specified in the Kind field.",
+    "NativeLB controls, when creating the load-balancer, whether the LB's children are directly the pods IPs or if the only child is the Kubernetes Service clusterIP. The Kubernetes Service itself does load-balance to the pods. By default, NativeLB is false.",
+    "NativeLB controls, when creating the load-balancer,\nwhether the LB's children are directly the pods IPs or if the only child is the Kubernetes Service clusterIP.\nThe Kubernetes Service itself does load-balance to the pods.\nBy default, NativeLB is false.",
+    "PassHostHeader defines whether the client Host header is forwarded to the upstream Kubernetes Service. By default, passHostHeader is true.",
+    "PassHostHeader defines whether the client Host header is forwarded to the upstream Kubernetes Service.\nBy default, passHostHeader is true.",
+    "Port defines the port of a Kubernetes Service. This can be a reference to a named port.",
+    "Port defines the port of a Kubernetes Service.\nThis can be a reference to a named port.",
+    "FlushInterval defines the interval, in milliseconds, in between flushes to the client while copying the response body. A negative value means to flush immediately after each write to the client. This configuration is ignored when ReverseProxy recognizes a response as a streaming response; for such responses, writes are flushed to the client immediately. Default: 100ms",
+    "FlushInterval defines the interval, in milliseconds, in between flushes to the client while copying the response body.\nA negative value means to flush immediately after each write to the client.\nThis configuration is ignored when ReverseProxy recognizes a response as a streaming response;\nfor such responses, writes are flushed to the client immediately.\nDefault: 100ms",
+    "Scheme defines the scheme to use for the request to the upstream Kubernetes Service. It defaults to https when Kubernetes Service port is 443, http otherwise.",
+    "Scheme defines the scheme to use for the request to the upstream Kubernetes Service.\nIt defaults to https when Kubernetes Service port is 443, http otherwise.",
+    "ServersTransport defines the name of ServersTransport resource to use. It allows to configure the transport between Traefik and your servers. Can only be used on a Kubernetes Service.",
+    "ServersTransport defines the name of ServersTransport resource to use.\nIt allows to configure the transport between Traefik and your servers.\nCan only be used on a Kubernetes Service.",
+    "Sticky defines the sticky sessions configuration. More info: https://doc.traefik.io/traefik/v2.10/routing/services/#sticky-sessions",
+    "SameSite defines the same site policy. More info: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite",
+    "SameSite defines the same site policy.\nMore info: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie/SameSite",
+    "Strategy defines the load balancing strategy between the servers. RoundRobin is the only supported value at the moment.",
+    "Weight defines the weight and should only be specified when Name references a TraefikService object (and to be precise, one that embeds a Weighted Round Robin).",
+    "Weight defines the weight and should only be specified when Name references a TraefikService object\n(and to be precise, one that embeds a Weighted Round Robin).",
+    "Status defines which status or range of statuses should result in an error page. It can be either a status code as a number (500), as multiple comma-separated numbers (500,502), as ranges by separating two codes with a dash (500-599), or a combination of the two (404,418,500-599).",
+    "Status defines which status or range of statuses should result in an error page.\nIt can be either a status code as a number (500),\nas multiple comma-separated numbers (500,502),\nas ranges by separating two codes with a dash (500-599),\nor a combination of the two (404,418,500-599).",
+    "ForwardAuth holds the forward auth middleware configuration. This middleware delegates the request authentication to a Service. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/forwardauth/",
+    "AuthRequestHeaders defines the list of the headers to copy from the request to the authentication server. If not set or empty then all request headers are passed.",
+    "AuthRequestHeaders defines the list of the headers to copy from the request to the authentication server.\nIf not set or empty then all request headers are passed.",
+    "AuthResponseHeadersRegex defines the regex to match headers to copy from the authentication server response and set on forwarded request, after stripping all headers that match the regex. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/forwardauth/#authresponseheadersregex",
+    "CASecret is the name of the referenced Kubernetes Secret containing the CA to validate the server certificate. The CA certificate is extracted from key `tls.ca` or `ca.crt`.",
+    "CASecret is the name of the referenced Kubernetes Secret containing the CA to validate the server certificate.\nThe CA certificate is extracted from key `tls.ca` or `ca.crt`.",
+    "CertSecret is the name of the referenced Kubernetes Secret containing the client certificate. The client certificate is extracted from the keys `tls.crt` and `tls.key`.",
+    "CertSecret is the name of the referenced Kubernetes Secret containing the client certificate.\nThe client certificate is extracted from the keys `tls.crt` and `tls.key`.",
+    "Headers holds the headers middleware configuration. This middleware manages the requests and responses headers. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/headers/#customrequestheaders",
+    "CustomBrowserXSSValue defines the X-XSS-Protection header value. This overrides the BrowserXssFilter option.",
+    "CustomBrowserXSSValue defines the X-XSS-Protection header value.\nThis overrides the BrowserXssFilter option.",
+    "CustomFrameOptionsValue defines the X-Frame-Options header value. This overrides the FrameDeny option.",
+    "CustomFrameOptionsValue defines the X-Frame-Options header value.\nThis overrides the FrameDeny option.",
+    "IsDevelopment defines whether to mitigate the unwanted effects of the AllowedHosts, SSL, and STS options when developing. Usually testing takes place using HTTP, not HTTPS, and on localhost, not your production domain. If you would like your development environment to mimic production with complete Host blocking, SSL redirects, and STS headers, leave this as false.",
+    "IsDevelopment defines whether to mitigate the unwanted effects of the AllowedHosts, SSL, and STS options when developing.\nUsually testing takes place using HTTP, not HTTPS, and on localhost, not your production domain.\nIf you would like your development environment to mimic production with complete Host blocking, SSL redirects,\nand STS headers, leave this as false.",
+    "PermissionsPolicy defines the Permissions-Policy header value. This allows sites to control browser features.",
+    "PermissionsPolicy defines the Permissions-Policy header value.\nThis allows sites to control browser features.",
+    "ReferrerPolicy defines the Referrer-Policy header value. This allows sites to control whether browsers forward the Referer header to other sites.",
+    "ReferrerPolicy defines the Referrer-Policy header value.\nThis allows sites to control whether browsers forward the Referer header to other sites.",
+    "SSLProxyHeaders defines the header keys with associated values that would indicate a valid HTTPS request. It can be useful when using other proxies (example: \"X-Forwarded-Proto\": \"https\").",
+    "SSLProxyHeaders defines the header keys with associated values that would indicate a valid HTTPS request.\nIt can be useful when using other proxies (example: \"X-Forwarded-Proto\": \"https\").",
+    "STSSeconds defines the max-age of the Strict-Transport-Security header. If set to 0, the header is not set.",
+    "STSSeconds defines the max-age of the Strict-Transport-Security header.\nIf set to 0, the header is not set.",
+    "InFlightReq holds the in-flight request middleware configuration. This middleware limits the number of requests being processed and served concurrently. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/inflightreq/",
+    "Amount defines the maximum amount of allowed simultaneous in-flight request. The middleware responds with HTTP 429 Too Many Requests if there are already amount requests in progress (based on the same sourceCriterion strategy).",
+    "Amount defines the maximum amount of allowed simultaneous in-flight request.\nThe middleware responds with HTTP 429 Too Many Requests if there are already amount requests in progress (based on the same sourceCriterion strategy).",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source. If several strategies are defined at the same time, an error will be raised. If none are set, the default is to use the requestHost. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/inflightreq/#sourcecriterion",
+    "IPStrategy holds the IP strategy configuration used by Traefik to determine the client IP. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/ipwhitelist/#ipstrategy",
+    "IPWhiteList holds the IP whitelist middleware configuration. This middleware accepts / refuses requests based on the client IP. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/ipwhitelist/",
+    "PassTLSClientCert holds the pass TLS client cert middleware configuration. This middleware adds the selected data from the passed client TLS certificate to a header. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/passtlsclientcert/",
+    "Plugin defines the middleware plugin configuration. More info: https://doc.traefik.io/traefik/plugins/",
+    "RateLimit holds the rate limit configuration. This middleware ensures that services will receive a fair amount of requests, and allows one to define what fair is. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/ratelimit/",
+    "Average is the maximum rate, by default in requests/s, allowed for the given source. It defaults to 0, which means no rate limiting. The rate is actually defined by dividing Average by Period. So for a rate below 1req/s, one needs to define a Period larger than a second.",
+    "Average is the maximum rate, by default in requests/s, allowed for the given source.\nIt defaults to 0, which means no rate limiting.\nThe rate is actually defined by dividing Average by Period. So for a rate below 1req/s,\none needs to define a Period larger than a second.",
+    "Burst is the maximum number of requests allowed to arrive in the same arbitrarily small period of time. It defaults to 1.",
+    "Burst is the maximum number of requests allowed to arrive in the same arbitrarily small period of time.\nIt defaults to 1.",
+    "Period, in combination with Average, defines the actual maximum rate, such as: r = Average / Period. It defaults to a second.",
+    "Period, in combination with Average, defines the actual maximum rate, such as:\nr = Average / Period. It defaults to a second.",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source. If several strategies are defined at the same time, an error will be raised. If none are set, the default is to use the request's remote address field (as an ipStrategy).",
+    "SourceCriterion defines what criterion is used to group requests as originating from a common source.\nIf several strategies are defined at the same time, an error will be raised.\nIf none are set, the default is to use the request's remote address field (as an ipStrategy).",
+    "RedirectRegex holds the redirect regex middleware configuration. This middleware redirects a request using regex matching and replacement. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/redirectregex/#regex",
+    "RedirectScheme holds the redirect scheme middleware configuration. This middleware redirects requests from a scheme/port to another. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/redirectscheme/",
+    "ReplacePath holds the replace path middleware configuration. This middleware replaces the path of the request URL and store the original path in an X-Replaced-Path header. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/replacepath/",
+    "ReplacePathRegex holds the replace path regex middleware configuration. This middleware replaces the path of a URL using regex matching and replacement. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/replacepathregex/",
+    "Retry holds the retry middleware configuration. This middleware reissues requests a given number of times to a backend server if that server does not reply. As soon as the server answers, the middleware stops retrying, regardless of the response status. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/retry/",
+    "InitialInterval defines the first wait time in the exponential backoff series. The maximum interval is calculated as twice the initialInterval. If unspecified, requests will be retried immediately. The value of initialInterval should be provided in seconds or as a valid duration format, see https://pkg.go.dev/time#ParseDuration.",
+    "InitialInterval defines the first wait time in the exponential backoff series.\nThe maximum interval is calculated as twice the initialInterval.\nIf unspecified, requests will be retried immediately.\nThe value of initialInterval should be provided in seconds or as a valid duration format,\nsee https://pkg.go.dev/time#ParseDuration.",
+    "StripPrefix holds the strip prefix middleware configuration. This middleware removes the specified prefixes from the URL path. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/stripprefix/",
+    "ForceSlash ensures that the resulting stripped path is not the empty string, by replacing it with / when necessary. Default: true.",
+    "StripPrefixRegex holds the strip prefix regex middleware configuration. This middleware removes the matching prefixes from the URL path. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/stripprefixregex/",
+    "Middleware is the CRD implementation of a Traefik Middleware. More info: https://doc.traefik.io/traefik/v2.10/middlewares/http/overview/"
+  ]
+}

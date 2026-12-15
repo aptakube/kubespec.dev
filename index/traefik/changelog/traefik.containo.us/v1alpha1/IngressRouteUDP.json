@@ -1,0 +1,90 @@
+{
+  "versions": {
+    "v2.11.0": {
+      "descriptionChanged": [
+        "apiVersion",
+        "kind",
+        "spec.entryPoints",
+        "spec.routes.services.nativeLB",
+        "spec.routes.services.port"
+      ],
+      "descriptions": {
+        "apiVersion": [
+          0,
+          1
+        ],
+        "kind": [
+          2,
+          3
+        ],
+        "spec.entryPoints": [
+          4,
+          5
+        ],
+        "spec.routes.services.nativeLB": [
+          6,
+          7
+        ],
+        "spec.routes.services.port": [
+          8,
+          9
+        ]
+      }
+    },
+    "v2.10.0": {
+      "descriptionChanged": [
+        "spec.entryPoints"
+      ],
+      "added": {
+        "spec.routes.services.nativeLB": "boolean"
+      },
+      "descriptions": {
+        "spec.entryPoints": [
+          10,
+          4
+        ],
+        "spec.routes.services.nativeLB": [
+          null,
+          6
+        ]
+      }
+    },
+    "v2.9.1": {
+      "descriptionChanged": [
+        "spec.entryPoints"
+      ],
+      "descriptions": {
+        "spec.entryPoints": [
+          11,
+          10
+        ]
+      }
+    },
+    "v2.8.0": {
+      "descriptionChanged": [
+        "spec.entryPoints"
+      ],
+      "descriptions": {
+        "spec.entryPoints": [
+          12,
+          11
+        ]
+      }
+    }
+  },
+  "texts": [
+    "APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "APIVersion defines the versioned schema of this representation of an object.\nServers should convert recognized schemas to the latest internal value, and\nmay reject unrecognized values.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "Kind is a string value representing the REST resource this object represents.\nServers may infer this from the endpoint the client submits requests to.\nCannot be updated.\nIn CamelCase.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "EntryPoints defines the list of entry point names to bind to. Entry points have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.10/routing/entrypoints/ Default: all.",
+    "EntryPoints defines the list of entry point names to bind to.\nEntry points have to be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/entrypoints/\nDefault: all.",
+    "NativeLB controls, when creating the load-balancer, whether the LB's children are directly the pods IPs or if the only child is the Kubernetes Service clusterIP. The Kubernetes Service itself does load-balance to the pods. By default, NativeLB is false.",
+    "NativeLB controls, when creating the load-balancer,\nwhether the LB's children are directly the pods IPs or if the only child is the Kubernetes Service clusterIP.\nThe Kubernetes Service itself does load-balance to the pods.\nBy default, NativeLB is false.",
+    "Port defines the port of a Kubernetes Service. This can be a reference to a named port.",
+    "Port defines the port of a Kubernetes Service.\nThis can be a reference to a named port.",
+    "EntryPoints defines the list of entry point names to bind to. Entry points have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.9/routing/entrypoints/ Default: all.",
+    "EntryPoints defines the list of entry point names to bind to. Entry points have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.8/routing/entrypoints/ Default: all.",
+    "EntryPoints defines the list of entry point names to bind to. Entry points have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.7/routing/entrypoints/ Default: all."
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "versions": {
+    "v3.8.0": {
+      "added": {
+        "spec.forwardingTimeouts.readTimeout": "int | string",
+        "spec.forwardingTimeouts.writeTimeout": "int | string",
+        "spec.peerCertSANs": "object[]"
+      },
+      "descriptionChanged": [
+        "spec.peerCertURI"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.forwardingTimeouts.readTimeout": [
+          null,
+          0
+        ],
+        "spec.forwardingTimeouts.writeTimeout": [
+          null,
+          1
+        ],
+        "spec.peerCertSANs": [
+          null,
+          2
+        ],
+        "spec.peerCertURI": [
+          3,
+          4
+        ],
+        "": [
+          5,
+          6
+        ]
+      }
+    },
+    "v3.7.0": {
+      "added": {
+        "spec.cipherSuites": "string[]",
+        "spec.maxVersion": "string",
+        "spec.minVersion": "string"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.cipherSuites": [
+          null,
+          7
+        ],
+        "spec.maxVersion": [
+          null,
+          8
+        ],
+        "spec.minVersion": [
+          null,
+          9
+        ],
+        "": [
+          10,
+          5
+        ]
+      }
+    },
+    "v3.6.8": {
+      "descriptionChanged": [
+        "spec.rootCAsSecrets"
+      ],
+      "descriptions": {
+        "spec.rootCAsSecrets": [
+          11,
+          12
+        ]
+      }
+    },
+    "v3.6.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          13,
+          10
+        ]
+      }
+    },
+    "v3.5.4": {
+      "description": true,
+      "descriptions": {
+        "": [
+          14,
+          13
+        ]
+      }
+    },
+    "v3.5.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          15,
+          14
+        ]
+      }
+    },
+    "v3.4.0": {
+      "added": {
+        "spec.rootCAs": "object[]"
+      },
+      "descriptionChanged": [
+        "spec.rootCAsSecrets"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.rootCAs": [
+          null,
+          16
+        ],
+        "spec.rootCAsSecrets": [
+          17,
+          11
+        ],
+        "": [
+          18,
+          15
+        ]
+      }
+    },
+    "v3.3.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          19,
+          18
+        ]
+      }
+    },
+    "v3.2.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          20,
+          19
+        ]
+      }
+    },
+    "v3.1.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          21,
+          20
+        ]
+      }
+    },
+    "v3.0.0": {
+      "added": {
+        "spec.spiffe": "object"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.spiffe": [
+          null,
+          22
+        ],
+        "": [
+          23,
+          21
+        ]
+      }
+    },
+    "v2.11.0": {
+      "descriptionChanged": [
+        "apiVersion",
+        "kind"
+      ],
+      "description": true,
+      "descriptions": {
+        "apiVersion": [
+          24,
+          25
+        ],
+        "kind": [
+          26,
+          27
+        ],
+        "": [
+          28,
+          23
+        ]
+      }
+    }
+  },
+  "texts": [
+    "ReadTimeout is the timeout for reading a response from the proxied server. The timeout between two successive read operations. The connection is closed if nothing is transmitted within this time.",
+    "WriteTimeout is the timeout for transmitting a request to the proxied server. The timeout between two successive write operations. The connection is closed if nothing is transmitted within this time.",
+    "PeerCertSANs defines the peer cert Subject Alternative Names used to match against SAN during the peer certificate verification.",
+    "PeerCertURI defines the peer cert URI used to match against SAN URI during the peer certificate verification.",
+    "PeerCertURI defines the peer cert URI used to match against SAN URI during the peer certificate verification.\n\nDeprecated: PeerCertURI is deprecated, please use the PeerCertSANs option instead.",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.7/reference/routing-configuration/http/load-balancing/serverstransport/",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.8/reference/routing-configuration/http/load-balancing/serverstransport/",
+    "CipherSuites defines the cipher suites to use when contacting backend servers.",
+    "MaxVersion defines the maximum TLS version to use when contacting backend servers.",
+    "MinVersion defines the minimum TLS version to use when contacting backend servers.",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.6/reference/routing-configuration/http/load-balancing/serverstransport/",
+    "RootCAsSecrets defines a list of CA secret used to validate self-signed certificate.\nDeprecated: RootCAsSecrets is deprecated, please use the RootCAs option instead.",
+    "RootCAsSecrets defines a list of CA secret used to validate self-signed certificate.\n\nDeprecated: RootCAsSecrets is deprecated, please use the RootCAs option instead.",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.5/reference/routing-configuration/http/load-balancing/serverstransport/",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.5/routing/services/#serverstransport_1",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.4/routing/services/#serverstransport_1",
+    "RootCAs defines a list of CA certificate Secrets or ConfigMaps used to validate server certificates.",
+    "RootCAsSecrets defines a list of CA secret used to validate self-signed certificate.",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.3/routing/services/#serverstransport_1",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.2/routing/services/#serverstransport_1",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.1/routing/services/#serverstransport_1",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v3.0/routing/services/#serverstransport_1",
+    "Spiffe defines the SPIFFE configuration.",
+    "ServersTransport is the CRD implementation of a ServersTransport.\nIf no serversTransport is specified, the default@internal will be used.\nThe default@internal serversTransport is created from the static configuration.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/services/#serverstransport_1",
+    "APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "APIVersion defines the versioned schema of this representation of an object.\nServers should convert recognized schemas to the latest internal value, and\nmay reject unrecognized values.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "Kind is a string value representing the REST resource this object represents.\nServers may infer this from the endpoint the client submits requests to.\nCannot be updated.\nIn CamelCase.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "ServersTransport is the CRD implementation of a ServersTransport. If no serversTransport is specified, the default@internal will be used. The default@internal serversTransport is created from the static configuration. More info: https://doc.traefik.io/traefik/v2.10/routing/services/#serverstransport_1"
+  ]
+}
