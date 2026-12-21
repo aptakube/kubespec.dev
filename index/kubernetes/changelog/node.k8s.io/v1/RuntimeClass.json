@@ -1,13 +1,44 @@
 {
   "versions": {
+    "v1.38.0": {
+      "descriptionChanged": [
+        "scheduling.tolerations.effect",
+        "scheduling.tolerations.key",
+        "scheduling.tolerations.operator",
+        "scheduling.tolerations.tolerationSeconds",
+        "scheduling.tolerations.value"
+      ],
+      "descriptions": {
+        "scheduling.tolerations.effect": [
+          0,
+          1
+        ],
+        "scheduling.tolerations.key": [
+          2,
+          3
+        ],
+        "scheduling.tolerations.operator": [
+          4,
+          5
+        ],
+        "scheduling.tolerations.tolerationSeconds": [
+          6,
+          7
+        ],
+        "scheduling.tolerations.value": [
+          8,
+          9
+        ]
+      }
+    },
     "v1.37.0": {
       "descriptionChanged": [
         "metadata"
       ],
       "descriptions": {
         "metadata": [
-          0,
-          1
+          10,
+          11
         ]
       }
     },
@@ -17,8 +48,8 @@
       ],
       "descriptions": {
         "scheduling.tolerations.operator": [
-          2,
-          3
+          12,
+          4
         ]
       }
     },
@@ -40,56 +71,56 @@
       ],
       "descriptions": {
         "handler": [
-          4,
-          5
+          13,
+          14
         ],
         "metadata.annotations": [
-          6,
-          7
+          15,
+          16
         ],
         "metadata.labels": [
-          8,
-          9
+          17,
+          18
         ],
         "metadata.name": [
-          10,
-          11
+          19,
+          20
         ],
         "metadata.namespace": [
-          12,
-          13
+          21,
+          22
         ],
         "metadata.ownerReferences.name": [
-          14,
-          15
+          23,
+          24
         ],
         "metadata.ownerReferences.uid": [
-          16,
-          17
+          25,
+          26
         ],
         "metadata.uid": [
-          18,
-          19
+          27,
+          28
         ],
         "overhead": [
-          20,
-          21
+          29,
+          30
         ],
         "overhead.podFixed": [
-          22,
-          23
+          31,
+          32
         ],
         "scheduling": [
-          24,
-          25
+          33,
+          34
         ],
         "scheduling.tolerations.effect": [
-          26,
-          27
+          35,
+          0
         ],
         "scheduling.tolerations.operator": [
-          28,
-          2
+          36,
+          12
         ]
       }
     },
@@ -99,7 +130,7 @@
       },
       "descriptions": {
         "metadata.clusterName": [
-          29,
+          37,
           null
         ]
       }
@@ -117,36 +148,36 @@
       ],
       "descriptions": {
         "metadata.clusterName": [
-          30,
-          29
+          38,
+          37
         ],
         "metadata.generateName": [
-          31,
-          32
+          39,
+          40
         ],
         "metadata.managedFields.time": [
-          33,
-          34
+          41,
+          42
         ],
         "metadata.ownerReferences.blockOwnerDeletion": [
-          35,
-          36
+          43,
+          44
         ],
         "metadata.selfLink": [
-          37,
-          38
+          45,
+          46
         ],
         "overhead": [
-          39,
-          20
+          47,
+          29
         ],
         "scheduling.tolerations.effect": [
-          40,
-          26
+          48,
+          35
         ],
         "scheduling.tolerations.operator": [
-          41,
-          28
+          49,
+          36
         ]
       }
     },
@@ -157,12 +188,12 @@
       ],
       "descriptions": {
         "scheduling.tolerations.effect": [
-          27,
-          40
+          0,
+          48
         ],
         "scheduling.tolerations.operator": [
-          2,
-          41
+          12,
+          49
         ]
       }
     },
@@ -173,16 +204,25 @@
       "descriptions": {
         "metadata.managedFields.subresource": [
           null,
-          42
+          50
         ]
       }
     }
   },
   "texts": [
+    "Effect indicates the taint effect to match. Empty means match all taint effects. When specified, allowed values are NoSchedule, PreferNoSchedule and NoExecute.",
+    "effect indicates the taint effect to match. Empty means match all taint effects. When specified, allowed values are NoSchedule, PreferNoSchedule and NoExecute.",
+    "Key is the taint key that the toleration applies to. Empty means match all taint keys. If the key is empty, operator must be Exists; this combination means to match all values and all keys.",
+    "key is the taint key that the toleration applies to. Empty means match all taint keys. If the key is empty, operator must be Exists; this combination means to match all values and all keys.",
+    "Operator represents a key's relationship to the value. Valid operators are Exists, Equal, Lt, and Gt. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category. Lt and Gt perform numeric comparisons (requires feature gate TaintTolerationComparisonOperators).",
+    "operator represents a key's relationship to the value. Valid operators are Exists, Equal, Lt, and Gt. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category. Lt and Gt perform numeric comparisons (requires feature gate TaintTolerationComparisonOperators).",
+    "TolerationSeconds represents the period of time the toleration (which must be of effect NoExecute, otherwise this field is ignored) tolerates the taint. By default, it is not set, which means tolerate the taint forever (do not evict). Zero and negative values will be treated as 0 (evict immediately) by the system.",
+    "tolerationSeconds represents the period of time the toleration (which must be of effect NoExecute, otherwise this field is ignored) tolerates the taint. By default, it is not set, which means tolerate the taint forever (do not evict). Zero and negative values will be treated as 0 (evict immediately) by the system.",
+    "Value is the taint value the toleration matches to. If the operator is Exists, the value should be empty, otherwise just a regular string.",
+    "value is the taint value the toleration matches to. If the operator is Exists, the value should be empty, otherwise just a regular string.",
     "More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "metadata is the standard object metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "Operator represents a key's relationship to the value. Valid operators are Exists and Equal. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category.",
-    "Operator represents a key's relationship to the value. Valid operators are Exists, Equal, Lt, and Gt. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category. Lt and Gt perform numeric comparisons (requires feature gate TaintTolerationComparisonOperators).",
     "Handler specifies the underlying runtime and configuration that the CRI implementation will use to handle pods of this class. The possible values are specific to the node & CRI configuration.  It is assumed that all handlers are available on every node, and handlers of the same name are equivalent on every node. For example, a handler called \"runc\" might specify that the runc OCI runtime (using native Linux containers) will be used to run the containers in a pod. The Handler must be lowercase, conform to the DNS Label (RFC 1123) requirements, and is immutable.",
     "handler specifies the underlying runtime and configuration that the CRI implementation will use to handle pods of this class. The possible values are specific to the node & CRI configuration.  It is assumed that all handlers are available on every node, and handlers of the same name are equivalent on every node. For example, a handler called \"runc\" might specify that the runc OCI runtime (using native Linux containers) will be used to run the containers in a pod. The Handler must be lowercase, conform to the DNS Label (RFC 1123) requirements, and is immutable.",
     "Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects. More info: http://kubernetes.io/docs/user-guide/annotations",
@@ -206,7 +246,6 @@
     "Scheduling holds the scheduling constraints to ensure that pods running with this RuntimeClass are scheduled to nodes that support it. If scheduling is nil, this RuntimeClass is assumed to be supported by all nodes.",
     "scheduling holds the scheduling constraints to ensure that pods running with this RuntimeClass are scheduled to nodes that support it. If scheduling is nil, this RuntimeClass is assumed to be supported by all nodes.",
     "Effect indicates the taint effect to match. Empty means match all taint effects. When specified, allowed values are NoSchedule, PreferNoSchedule and NoExecute.\n\n",
-    "Effect indicates the taint effect to match. Empty means match all taint effects. When specified, allowed values are NoSchedule, PreferNoSchedule and NoExecute.",
     "Operator represents a key's relationship to the value. Valid operators are Exists and Equal. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category.\n\n",
     "Deprecated: ClusterName is a legacy field that was always cleared by the system and never used; it will be removed completely in 1.25.\n\nThe name in the go struct is changed to help clients detect accidental use.",
     "The name of the cluster which the object belongs to. This is used to distinguish resources with same name and namespace in different clusters. This field is not set anywhere right now and apiserver is going to ignore it if set in create or update request.",

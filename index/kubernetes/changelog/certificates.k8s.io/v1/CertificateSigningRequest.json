@@ -1,5 +1,24 @@
 {
   "versions": {
+    "v1.38.0": {
+      "descriptionChanged": [
+        "metadata",
+        "spec.usages"
+      ],
+      "required": [
+        "spec.usages"
+      ],
+      "descriptions": {
+        "metadata": [
+          0,
+          1
+        ],
+        "spec.usages": [
+          2,
+          3
+        ]
+      }
+    },
     "v1.27.0": {
       "descriptionChanged": [
         "metadata.annotations",
@@ -12,32 +31,32 @@
       ],
       "descriptions": {
         "metadata.annotations": [
-          0,
-          1
-        ],
-        "metadata.labels": [
-          2,
-          3
-        ],
-        "metadata.name": [
           4,
           5
         ],
-        "metadata.namespace": [
+        "metadata.labels": [
           6,
           7
         ],
-        "metadata.ownerReferences.name": [
+        "metadata.name": [
           8,
           9
         ],
-        "metadata.ownerReferences.uid": [
+        "metadata.namespace": [
           10,
           11
         ],
-        "metadata.uid": [
+        "metadata.ownerReferences.name": [
           12,
           13
+        ],
+        "metadata.ownerReferences.uid": [
+          14,
+          15
+        ],
+        "metadata.uid": [
+          16,
+          17
         ]
       }
     },
@@ -47,7 +66,7 @@
       },
       "descriptions": {
         "metadata.clusterName": [
-          14,
+          18,
           null
         ]
       }
@@ -64,32 +83,32 @@
       ],
       "descriptions": {
         "metadata.clusterName": [
-          15,
-          14
+          19,
+          18
         ],
         "metadata.generateName": [
-          16,
-          17
-        ],
-        "metadata.managedFields.time": [
-          18,
-          19
-        ],
-        "metadata.ownerReferences.blockOwnerDeletion": [
           20,
           21
         ],
-        "metadata.selfLink": [
+        "metadata.managedFields.time": [
           22,
           23
         ],
-        "spec.expirationSeconds": [
+        "metadata.ownerReferences.blockOwnerDeletion": [
           24,
           25
         ],
-        "status.conditions.type": [
+        "metadata.selfLink": [
           26,
           27
+        ],
+        "spec.expirationSeconds": [
+          28,
+          29
+        ],
+        "status.conditions.type": [
+          30,
+          31
         ]
       }
     },
@@ -99,8 +118,8 @@
       ],
       "descriptions": {
         "status.conditions.type": [
-          27,
-          26
+          31,
+          30
         ]
       }
     },
@@ -115,20 +134,24 @@
       "descriptions": {
         "metadata.managedFields.subresource": [
           null,
-          28
+          32
         ],
         "spec": [
-          29,
-          30
+          33,
+          34
         ],
         "spec.expirationSeconds": [
           null,
-          24
+          28
         ]
       }
     }
   },
   "texts": [
+    "ObjectMeta is metadata that all persisted resources must have, which includes all objects users must create.",
+    "metadata is the standard object's metadata.",
+    "usages specifies a set of key usages requested in the issued certificate.\n\nRequests for TLS client certificates typically request: \"digital signature\", \"key encipherment\", \"client auth\".\n\nRequests for TLS serving certificates typically request: \"key encipherment\", \"digital signature\", \"server auth\".\n\nValid values are:\n \"signing\", \"digital signature\", \"content commitment\",\n \"key encipherment\", \"key agreement\", \"data encipherment\",\n \"cert sign\", \"crl sign\", \"encipher only\", \"decipher only\", \"any\",\n \"server auth\", \"client auth\",\n \"code signing\", \"email protection\", \"s/mime\",\n \"ipsec end system\", \"ipsec tunnel\", \"ipsec user\",\n \"timestamping\", \"ocsp signing\", \"microsoft sgc\", \"netscape sgc\"",
+    "usages specifies a set of key usages requested in the issued certificate.\n\nRequests for TLS client certificates typically request: \"digital signature\", \"client auth\".\n\nRequests for TLS serving certificates typically request: \"digital signature\", \"server auth\".\n\nValid values are:\n \"signing\", \"digital signature\", \"content commitment\",\n \"key encipherment\", \"key agreement\", \"data encipherment\",\n \"cert sign\", \"crl sign\", \"encipher only\", \"decipher only\", \"any\",\n \"server auth\", \"client auth\",\n \"code signing\", \"email protection\", \"s/mime\",\n \"ipsec end system\", \"ipsec tunnel\", \"ipsec user\",\n \"timestamping\", \"ocsp signing\", \"microsoft sgc\", \"netscape sgc\"\n\nWhen request contains a x509 certificate signing request signed with an ML-DSA key, usages must contain at least one of \"digital signature\", \"content commitment\", \"cert sign\", or \"crl sign\" and must not contain \"key encipherment\", \"key agreement\", \"data encipherment\", \"encipher only\", or \"decipher only\".",
     "Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects. More info: http://kubernetes.io/docs/user-guide/annotations",
     "Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations",
     "Map of string keys and values that can be used to organize and categorize (scope and select) objects. May match selectors of replication controllers and services. More info: http://kubernetes.io/docs/user-guide/labels",

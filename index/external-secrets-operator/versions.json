@@ -5,6 +5,37 @@
   "logo": "https://avatars.githubusercontent.com/u/68335991?s=48&v=4",
   "versions": [
     {
+      "version": "v3.0.0",
+      "tag": "v3.0.0",
+      "date": "2026-12-18",
+      "urls": [
+        "https://raw.githubusercontent.com/external-secrets/external-secrets/v3.0.0/deploy/crds/bundle.yaml"
+      ],
+      "changelogBase": "v2.15.0",
+      "removed": [
+        {
+          "apiVersion": "external-secrets.io/v1beta1",
+          "kind": "ClusterExternalSecret",
+          "scope": "Cluster"
+        },
+        {
+          "apiVersion": "external-secrets.io/v1beta1",
+          "kind": "ClusterSecretStore",
+          "scope": "Cluster"
+        },
+        {
+          "apiVersion": "external-secrets.io/v1beta1",
+          "kind": "ExternalSecret",
+          "scope": "Namespaced"
+        },
+        {
+          "apiVersion": "external-secrets.io/v1beta1",
+          "kind": "SecretStore",
+          "scope": "Namespaced"
+        }
+      ]
+    },
+    {
       "version": "v2.15.0",
       "tag": "v2.15.0",
       "date": "2026-11-10",

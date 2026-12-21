@@ -1,0 +1,65 @@
+{
+  "versions": {
+    "v1.38.0": {
+      "descriptionChanged": [
+        "metadata",
+        "spec",
+        "spec.resource",
+        "status",
+        "status.conditions",
+        "status.resourceVersion"
+      ],
+      "required": [
+        "spec"
+      ],
+      "optional": [
+        "status.conditions.message"
+      ],
+      "descriptions": {
+        "metadata": [
+          0,
+          1
+        ],
+        "spec": [
+          2,
+          3
+        ],
+        "spec.resource": [
+          4,
+          5
+        ],
+        "status": [
+          6,
+          7
+        ],
+        "status.conditions": [
+          8,
+          9
+        ],
+        "status.conditions.message": [
+          null,
+          10
+        ],
+        "status.resourceVersion": [
+          11,
+          12
+        ]
+      }
+    }
+  },
+  "texts": [
+    "Standard object metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
+    "metadata is the standard object metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
+    "Specification of the migration.",
+    "spec is the specification of the migration.",
+    "The resource that is being migrated. The migrator sends requests to the endpoint serving the resource. Immutable.",
+    "resource is the resource that is being migrated. The migrator sends requests to the endpoint serving the resource. Immutable.",
+    "Status of the migration.",
+    "status is the status of the migration.",
+    "The latest available observations of the migration's current state.",
+    "conditions is the latest available observations of the migration's current state.",
+    "message is a human readable message indicating details about the transition. This may be an empty string.",
+    "ResourceVersion to compare with the GC cache for performing the migration. This is the current resource version of given group, version and resource when kube-controller-manager first observes this StorageVersionMigration resource.",
+    "resourceVersion is the resource version to compare with the GC cache for performing the migration. This is the current resource version of given group, version and resource when kube-controller-manager first observes this StorageVersionMigration resource."
+  ]
+}

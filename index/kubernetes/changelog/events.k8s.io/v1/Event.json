@@ -1,13 +1,126 @@
 {
   "versions": {
+    "v1.38.0": {
+      "required": [
+        "action",
+        "reason",
+        "reportingController",
+        "reportingInstance",
+        "type"
+      ],
+      "descriptionChanged": [
+        "deprecatedSource.component",
+        "deprecatedSource.host",
+        "regarding.apiVersion",
+        "regarding.fieldPath",
+        "regarding.kind",
+        "regarding.name",
+        "regarding.namespace",
+        "regarding.resourceVersion",
+        "regarding.uid",
+        "related.apiVersion",
+        "related.fieldPath",
+        "related.kind",
+        "related.name",
+        "related.namespace",
+        "related.resourceVersion",
+        "related.uid"
+      ],
+      "descriptions": {
+        "action": [
+          null,
+          0
+        ],
+        "deprecatedSource.component": [
+          1,
+          2
+        ],
+        "deprecatedSource.host": [
+          3,
+          4
+        ],
+        "reason": [
+          null,
+          5
+        ],
+        "regarding.apiVersion": [
+          6,
+          7
+        ],
+        "regarding.fieldPath": [
+          8,
+          9
+        ],
+        "regarding.kind": [
+          10,
+          11
+        ],
+        "regarding.name": [
+          12,
+          13
+        ],
+        "regarding.namespace": [
+          14,
+          15
+        ],
+        "regarding.resourceVersion": [
+          16,
+          17
+        ],
+        "regarding.uid": [
+          18,
+          19
+        ],
+        "related.apiVersion": [
+          6,
+          7
+        ],
+        "related.fieldPath": [
+          8,
+          9
+        ],
+        "related.kind": [
+          10,
+          11
+        ],
+        "related.name": [
+          12,
+          13
+        ],
+        "related.namespace": [
+          14,
+          15
+        ],
+        "related.resourceVersion": [
+          16,
+          17
+        ],
+        "related.uid": [
+          18,
+          19
+        ],
+        "reportingController": [
+          null,
+          20
+        ],
+        "reportingInstance": [
+          null,
+          21
+        ],
+        "type": [
+          null,
+          22
+        ]
+      }
+    },
     "v1.37.0": {
       "descriptionChanged": [
         "metadata"
       ],
       "descriptions": {
         "metadata": [
-          0,
-          1
+          23,
+          24
         ]
       }
     },
@@ -23,32 +136,32 @@
       ],
       "descriptions": {
         "metadata.annotations": [
-          2,
-          3
+          25,
+          26
         ],
         "metadata.labels": [
-          4,
-          5
+          27,
+          28
         ],
         "metadata.name": [
-          6,
-          7
+          29,
+          30
         ],
         "metadata.namespace": [
-          8,
-          9
+          31,
+          32
         ],
         "metadata.ownerReferences.name": [
-          10,
-          11
+          33,
+          34
         ],
         "metadata.ownerReferences.uid": [
-          12,
-          13
+          35,
+          36
         ],
         "metadata.uid": [
-          14,
-          15
+          37,
+          38
         ]
       }
     },
@@ -58,7 +171,7 @@
       },
       "descriptions": {
         "metadata.clusterName": [
-          16,
+          39,
           null
         ]
       }
@@ -73,24 +186,24 @@
       ],
       "descriptions": {
         "metadata.clusterName": [
-          17,
-          16
+          40,
+          39
         ],
         "metadata.generateName": [
-          18,
-          19
+          41,
+          42
         ],
         "metadata.managedFields.time": [
-          20,
-          21
+          43,
+          44
         ],
         "metadata.ownerReferences.blockOwnerDeletion": [
-          22,
-          23
+          45,
+          46
         ],
         "metadata.selfLink": [
-          24,
-          25
+          47,
+          48
         ]
       }
     },
@@ -101,7 +214,7 @@
       "descriptions": {
         "metadata.managedFields.subresource": [
           null,
-          26
+          49
         ]
       }
     },
@@ -114,8 +227,8 @@
       ],
       "descriptions": {
         "metadata": [
-          27,
-          0
+          50,
+          23
         ]
       }
     },
@@ -131,29 +244,52 @@
       "description": true,
       "descriptions": {
         "action": [
-          28,
-          29
+          51,
+          0
         ],
         "metadata": [
           null,
-          27
+          50
         ],
         "reason": [
-          30,
-          31
+          52,
+          5
         ],
         "type": [
-          32,
-          33
+          53,
+          22
         ],
         "": [
-          34,
-          35
+          54,
+          55
         ]
       }
     }
   },
   "texts": [
+    "action is what action was taken/failed regarding to the regarding object. It is machine-readable. This field cannot be empty for new Events and it can have at most 128 characters.",
+    "Component from which the event is generated.",
+    "component from which the event is generated.",
+    "Node name on which the event is generated.",
+    "host name on which the event is generated.",
+    "reason is why the action was taken. It is human-readable. This field cannot be empty for new Events and it can have at most 128 characters.",
+    "API version of the referent.",
+    "apiVersion is API version of the referent.",
+    "If referring to a piece of an object instead of an entire object, this string should contain a valid JSON/Go field access statement, such as desiredState.manifest.containers[2]. For example, if the object reference is to a container within a pod, this would take on a value like: \"spec.containers{name}\" (where \"name\" refers to the name of the container that triggered the event) or if no container name is specified \"spec.containers[2]\" (container with index 2 in this pod). This syntax is chosen only to have some well-defined way of referencing a part of an object.",
+    "fieldPath if referring to a piece of an object instead of an entire object, this string should contain a valid JSON/Go field access statement, such as desiredState.manifest.containers[2]. For example, if the object reference is to a container within a pod, this would take on a value like: \"spec.containers{name}\" (where \"name\" refers to the name of the container that triggered the event) or if no container name is specified \"spec.containers[2]\" (container with index 2 in this pod). This syntax is chosen only to have some well-defined way of referencing a part of an object.",
+    "Kind of the referent. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "kind of the referent. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names",
+    "name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names",
+    "Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/",
+    "namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/",
+    "Specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency",
+    "resourceVersion is the specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency",
+    "UID of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#uids",
+    "uid of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#uids",
+    "reportingController is the name of the controller that emitted this Event, e.g. `kubernetes.io/kubelet`. This field cannot be empty for new Events.",
+    "reportingInstance is the ID of the controller instance, e.g. `kubelet-xyzf`. This field cannot be empty for new Events and it can have at most 128 characters.",
+    "type is the type of this event (Normal, Warning), new types could be added in the future. It is machine-readable. This field cannot be empty for new Events.",
     "Standard object's metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "metadata is the standard object's metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects. More info: http://kubernetes.io/docs/user-guide/annotations",
@@ -183,11 +319,8 @@
     "Subresource is the name of the subresource used to update that object, or empty string if the object was updated through the main resource. The value of this field is used to distinguish between managers, even if they share the same name. For example, a status update will be distinct from a regular update using the same manager name. Note that the APIVersion field is not related to the Subresource field and it always corresponds to the version of the main resource.",
     "ObjectMeta is metadata that all persisted resources must have, which includes all objects users must create.",
     "action is what action was taken/failed regarding to the regarding object. It is machine-readable. This field can have at most 128 characters.",
-    "action is what action was taken/failed regarding to the regarding object. It is machine-readable. This field cannot be empty for new Events and it can have at most 128 characters.",
     "reason is why the action was taken. It is human-readable. This field can have at most 128 characters.",
-    "reason is why the action was taken. It is human-readable. This field cannot be empty for new Events and it can have at most 128 characters.",
     "type is the type of this event (Normal, Warning), new types could be added in the future. It is machine-readable.",
-    "type is the type of this event (Normal, Warning), new types could be added in the future. It is machine-readable. This field cannot be empty for new Events.",
     "Event is a report of an event somewhere in the cluster. It generally denotes some state change in the system.",
     "Event is a report of an event somewhere in the cluster. It generally denotes some state change in the system. Events have a limited retention time and triggers and messages may evolve with time.  Event consumers should not rely on the timing of an event with a given Reason reflecting a consistent underlying trigger, or the continued existence of events with that Reason.  Events should be treated as informative, best-effort, supplemental data."
   ]

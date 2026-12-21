@@ -1,5 +1,21 @@
 {
   "versions": {
+    "v1.38.0": {
+      "optional": [
+        "status.currentReplicas",
+        "status.desiredReplicas"
+      ],
+      "descriptions": {
+        "status.currentReplicas": [
+          null,
+          0
+        ],
+        "status.desiredReplicas": [
+          null,
+          1
+        ]
+      }
+    },
     "v1.37.0": {
       "descriptionChanged": [
         "metadata",
@@ -7,12 +23,12 @@
       ],
       "descriptions": {
         "metadata": [
-          0,
-          1
-        ],
-        "spec.scaleTargetRef": [
           2,
           3
+        ],
+        "spec.scaleTargetRef": [
+          4,
+          5
         ]
       }
     },
@@ -23,7 +39,7 @@
       "descriptions": {
         "spec": [
           null,
-          4
+          6
         ]
       }
     },
@@ -51,72 +67,72 @@
       ],
       "descriptions": {
         "metadata.annotations": [
-          5,
-          6
-        ],
-        "metadata.labels": [
           7,
           8
         ],
-        "metadata.name": [
+        "metadata.labels": [
           9,
           10
         ],
-        "metadata.namespace": [
+        "metadata.name": [
           11,
           12
         ],
-        "metadata.ownerReferences.name": [
+        "metadata.namespace": [
           13,
           14
         ],
-        "metadata.ownerReferences.uid": [
+        "metadata.ownerReferences.name": [
           15,
           16
         ],
-        "metadata.uid": [
+        "metadata.ownerReferences.uid": [
           17,
           18
         ],
-        "spec": [
+        "metadata.uid": [
           19,
-          4
+          20
+        ],
+        "spec": [
+          21,
+          6
         ],
         "spec.maxReplicas": [
-          20,
-          21
-        ],
-        "spec.scaleTargetRef.apiVersion": [
           22,
           23
         ],
-        "spec.scaleTargetRef.kind": [
+        "spec.scaleTargetRef.apiVersion": [
           24,
           25
         ],
-        "spec.scaleTargetRef.name": [
+        "spec.scaleTargetRef.kind": [
           26,
           27
         ],
-        "spec.targetCPUUtilizationPercentage": [
+        "spec.scaleTargetRef.name": [
           28,
           29
         ],
-        "status": [
+        "spec.targetCPUUtilizationPercentage": [
           30,
           31
         ],
-        "status.currentCPUUtilizationPercentage": [
+        "status": [
           32,
           33
         ],
-        "status.currentReplicas": [
+        "status.currentCPUUtilizationPercentage": [
           34,
           35
         ],
-        "status.desiredReplicas": [
+        "status.currentReplicas": [
           36,
-          37
+          0
+        ],
+        "status.desiredReplicas": [
+          37,
+          1
         ],
         "status.lastScaleTime": [
           38,
@@ -135,7 +151,7 @@
       "descriptions": {
         "spec.scaleTargetRef.kind": [
           42,
-          24
+          26
         ]
       }
     },
@@ -199,7 +215,7 @@
       "descriptions": {
         "metadata.namespace": [
           54,
-          11
+          13
         ]
       }
     },
@@ -249,7 +265,7 @@
         ],
         "metadata": [
           61,
-          0
+          2
         ],
         "metadata.creationTimestamp": [
           62,
@@ -289,7 +305,7 @@
         ],
         "spec": [
           76,
-          19
+          21
         ],
         "spec.minReplicas": [
           77,
@@ -351,6 +367,8 @@
     }
   },
   "texts": [
+    "currentReplicas is the current number of replicas of pods managed by this autoscaler.",
+    "desiredReplicas is the  desired number of replicas of pods managed by this autoscaler.",
     "Standard object metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "metadata is the standard object metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "reference to scaled resource; horizontal pod autoscaler will learn the current resource consumption and will set the desired number of pods by using its Scale subresource.",
@@ -386,9 +404,7 @@
     "current average CPU utilization over all pods, represented as a percentage of requested CPU, e.g. 70 means that an average pod is using now 70% of its requested CPU.",
     "currentCPUUtilizationPercentage is the current average CPU utilization over all pods, represented as a percentage of requested CPU, e.g. 70 means that an average pod is using now 70% of its requested CPU.",
     "current number of replicas of pods managed by this autoscaler.",
-    "currentReplicas is the current number of replicas of pods managed by this autoscaler.",
     "desired number of replicas of pods managed by this autoscaler.",
-    "desiredReplicas is the  desired number of replicas of pods managed by this autoscaler.",
     "last time the HorizontalPodAutoscaler scaled the number of pods; used by the autoscaler to control how often the number of pods is changed.",
     "lastScaleTime is the last time the HorizontalPodAutoscaler scaled the number of pods; used by the autoscaler to control how often the number of pods is changed.",
     "most recent generation observed by this autoscaler.",

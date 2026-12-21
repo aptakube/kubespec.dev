@@ -1,13 +1,24 @@
 {
   "versions": {
+    "v1.12.9": {
+      "descriptionChanged": [
+        "spec.webhookReceivers.gitlab.secretRef"
+      ],
+      "descriptions": {
+        "spec.webhookReceivers.gitlab.secretRef": [
+          0,
+          1
+        ]
+      }
+    },
     "v1.12.1": {
       "descriptionChanged": [
         "spec.promotionPolicies.autoPromotionEnabled"
       ],
       "descriptions": {
         "spec.promotionPolicies.autoPromotionEnabled": [
-          0,
-          1
+          2,
+          3
         ]
       }
     },
@@ -18,7 +29,7 @@
       "descriptions": {
         "spec.promotionWindows": [
           null,
-          2
+          4
         ]
       }
     },
@@ -31,15 +42,15 @@
       "descriptions": {
         "spec.freightLinks": [
           null,
-          3
+          5
         ],
         "spec.promotionPolicies.autoRollback": [
           null,
-          4
+          6
         ],
         "spec.stageLinks": [
           null,
-          5
+          7
         ]
       }
     },
@@ -59,40 +70,40 @@
       },
       "descriptions": {
         "spec.webhookReceivers.artifactory.secretRef": [
-          6,
-          7
-        ],
-        "spec.webhookReceivers.azure.secretRef": [
           8,
           9
         ],
-        "spec.webhookReceivers.bitbucket.secretRef": [
+        "spec.webhookReceivers.azure.secretRef": [
           10,
           11
         ],
+        "spec.webhookReceivers.bitbucket.secretRef": [
+          12,
+          13
+        ],
         "spec.webhookReceivers.generic": [
           null,
-          12
-        ],
-        "spec.webhookReceivers.gitea.secretRef": [
-          13,
           14
         ],
-        "spec.webhookReceivers.github.secretRef": [
+        "spec.webhookReceivers.gitea.secretRef": [
           15,
           16
         ],
-        "spec.webhookReceivers.gitlab.secretRef": [
+        "spec.webhookReceivers.github.secretRef": [
           17,
           18
         ],
-        "spec.webhookReceivers.harbor.secretRef": [
+        "spec.webhookReceivers.gitlab.secretRef": [
           19,
-          20
+          0
+        ],
+        "spec.webhookReceivers.harbor.secretRef": [
+          20,
+          21
         ],
         "spec.webhookReceivers.quay.secretRef": [
-          21,
-          22
+          22,
+          23
         ]
       }
     },
@@ -104,11 +115,11 @@
       "descriptions": {
         "spec.webhookReceivers.artifactory.virtualRepoName": [
           null,
-          23
+          24
         ],
         "spec.webhookReceivers.harbor": [
           null,
-          24
+          25
         ]
       }
     },
@@ -121,15 +132,15 @@
       "descriptions": {
         "spec.webhookReceivers.artifactory": [
           null,
-          25
+          26
         ],
         "spec.webhookReceivers.azure": [
           null,
-          26
+          27
         ],
         "spec.webhookReceivers.gitea": [
           null,
-          27
+          28
         ]
       }
     },
@@ -141,16 +152,18 @@
       "descriptions": {
         "spec.webhookReceivers": [
           null,
-          28
+          29
         ],
         "status": [
           null,
-          29
+          30
         ]
       }
     }
   },
   "texts": [
+    "SecretRef contains a reference to a Secret. For Project-scoped webhook\nreceivers, the referenced Secret must be in the same namespace as the\nProjectConfig.\n\nFor cluster-scoped webhook receivers, the referenced Secret must be in the\ndesignated \"system resources\" namespace.\n\nThe secret is expected to contain a `secret-token` key containing the\nshared secret specified when registering the webhook in GitLab. For more\ninformation about this token, please refer to the GitLab documentation:\n  https://docs.gitlab.com/user/project/integrations/webhooks/",
+    "SecretRef contains a reference to a Secret. For Project-scoped webhook\nreceivers, the referenced Secret must be in the same namespace as the\nProjectConfig.\n\nFor cluster-scoped webhook receivers, the referenced Secret must be in the\ndesignated \"system resources\" namespace.\n\nThe Secret is expected to contain a `signing-token` key, a `secret-token`\nkey, or both. `signing-token` holds the signing token GitLab generated\nfor the webhook and is used to verify each request's signature.\n`secret-token` holds the secret token specified when registering the\nwebhook in GitLab and is compared with each request's X-Gitlab-Token\nheader. When both keys are present, requests must pass both checks. For\nmore information about these tokens, please refer to the GitLab\ndocumentation:\n  https://docs.gitlab.com/user/project/integrations/webhooks/",
     "AutoPromotionEnabled indicates whether new Freight can automatically be\npromoted into the Stage referenced by the Stage field. Note: There are may\nbe other conditions also required for an auto-promotion to occur. This\nfield defaults to false, but is commonly set to true for Stages that\nsubscribe to Warehouses instead of other, upstream Stages. This allows\nusers to define Stages that are automatically updated as soon as new\nartifacts are detected.",
     "AutoPromotionEnabled indicates whether new Freight can automatically be\npromoted into the Stage referenced by the Stage field. Note: There may\nbe other conditions also required for an auto-promotion to occur. This\nfield defaults to false, but is commonly set to true for Stages that\nsubscribe to Warehouses instead of other, upstream Stages. This allows\nusers to define Stages that are automatically updated as soon as new\nartifacts are detected.",
     "PromotionWindows defines time windows that gate promotions for Stages in\nthis Project. A Stage's effective schedule is the union of matching windows\ndefined here and any cluster-level windows in ClusterConfig.\n\nKargo Enterprise only: This field is ignored in Kargo OSS.",
@@ -169,7 +182,6 @@
     "SecretRef contains a reference to a Secret. For Project-scoped webhook\nreceivers, the referenced Secret must be in the same namespace as the\nProjectConfig.\n\nFor cluster-scoped webhook receivers, the referenced Secret must be in the\ndesignated \"cluster Secrets\" namespace.\n\nThe Secret's data map is expected to contain a `secret` key whose value is\nthe shared secret used to authenticate the webhook requests sent by GitHub.\nFor more information please refer to GitHub documentation:\n  https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries",
     "SecretRef contains a reference to a Secret. For Project-scoped webhook\nreceivers, the referenced Secret must be in the same namespace as the\nProjectConfig.\n\nFor cluster-scoped webhook receivers, the referenced Secret must be in the\ndesignated \"system resources\" namespace.\n\nThe Secret's data map is expected to contain a `secret` key whose value is\nthe shared secret used to authenticate the webhook requests sent by GitHub.\nFor more information please refer to GitHub documentation:\n  https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries",
     "SecretRef contains a reference to a Secret. For Project-scoped webhook\nreceivers, the referenced Secret must be in the same namespace as the\nProjectConfig.\n\nFor cluster-scoped webhook receivers, the referenced Secret must be in the\ndesignated \"cluster Secrets\" namespace.\n\nThe secret is expected to contain a `secret-token` key containing the\nshared secret specified when registering the webhook in GitLab. For more\ninformation about this token, please refer to the GitLab documentation:\n  https://docs.gitlab.com/user/project/integrations/webhooks/",
-    "SecretRef contains a reference to a Secret. For Project-scoped webhook\nreceivers, the referenced Secret must be in the same namespace as the\nProjectConfig.\n\nFor cluster-scoped webhook receivers, the referenced Secret must be in the\ndesignated \"system resources\" namespace.\n\nThe secret is expected to contain a `secret-token` key containing the\nshared secret specified when registering the webhook in GitLab. For more\ninformation about this token, please refer to the GitLab documentation:\n  https://docs.gitlab.com/user/project/integrations/webhooks/",
     "SecretRef contains a reference to a Secret. For Project-scoped webhook\nreceivers, the referenced Secret must be in the same namespace as the\nProjectConfig.\n\nFor cluster-scoped webhook receivers, the referenced Secret must be in the\ndesignated \"cluster Secrets\" namespace.\n\nThe secret is expected to contain an `auth-header` key containing the \"auth\nheader\" specified when registering the webhook in Harbor. For more\ninformation, please refer to the Harbor documentation:\n  https://goharbor.io/docs/main/working-with-projects/project-configuration/configure-webhooks/",
     "SecretRef contains a reference to a Secret. For Project-scoped webhook\nreceivers, the referenced Secret must be in the same namespace as the\nProjectConfig.\n\nFor cluster-scoped webhook receivers, the referenced Secret must be in the\ndesignated \"system resources\" namespace.\n\nThe secret is expected to contain an `auth-header` key containing the \"auth\nheader\" specified when registering the webhook in Harbor. For more\ninformation, please refer to the Harbor documentation:\n  https://goharbor.io/docs/main/working-with-projects/project-configuration/configure-webhooks/",
     "SecretRef contains a reference to a Secret. For Project-scoped webhook\nreceivers, the referenced Secret must be in the same namespace as the\nProjectConfig.\n\nFor cluster-scoped webhook receivers, the referenced Secret must be in the\ndesignated \"cluster Secrets\" namespace.\n\nThe Secret's data map is expected to contain a `secret` key whose value\ndoes NOT need to be shared directly with Quay when registering a\nwebhook. It is used only by Kargo to create a complex, hard-to-guess URL,\nwhich implicitly serves as a shared secret. For more information about\nQuay webhooks, please refer to the Quay documentation:\n  https://docs.quay.io/guides/notifications.html",

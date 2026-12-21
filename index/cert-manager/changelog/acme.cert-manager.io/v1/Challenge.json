@@ -1,5 +1,23 @@
 {
   "versions": {
+    "v1.22.0": {
+      "added": {
+        "spec.solver.dns01.nameservers": "string[]"
+      },
+      "descriptionChanged": [
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs"
+      ],
+      "descriptions": {
+        "spec.solver.dns01.nameservers": [
+          null,
+          0
+        ],
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs": [
+          1,
+          2
+        ]
+      }
+    },
     "v1.21.0": {
       "added": {
         "spec.solver.waitInsteadOfSelfCheck": "string",
@@ -11,15 +29,15 @@
       "descriptions": {
         "spec.solver.waitInsteadOfSelfCheck": [
           null,
-          0
+          3
         ],
         "status.presented": [
-          1,
-          2
+          4,
+          5
         ],
         "status.presentedAt": [
           null,
-          3
+          6
         ]
       }
     },
@@ -37,27 +55,27 @@
       "descriptions": {
         "spec.solver.dns01.azureDNS.zoneType": [
           null,
-          4
+          7
         ],
         "spec.solver.dns01.route53.accessKeyID": [
-          5,
-          6
+          8,
+          9
         ],
         "spec.solver.dns01.route53.accessKeyIDSecretRef": [
-          7,
-          8
+          10,
+          11
         ],
         "spec.solver.dns01.route53.secretAccessKeySecretRef": [
-          9,
-          10
+          12,
+          13
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.tolerations.operator": [
-          11,
-          12
+          14,
+          15
         ],
         "spec.solver.http01.ingress.podTemplate.spec.tolerations.operator": [
-          11,
-          12
+          14,
+          15
         ]
       }
     },
@@ -67,8 +85,8 @@
       ],
       "descriptions": {
         "spec.solver.dns01.rfc2136.nameserver": [
-          13,
-          14
+          16,
+          17
         ]
       }
     },
@@ -79,12 +97,12 @@
       ],
       "descriptions": {
         "spec.issuerRef.group": [
-          15,
-          16
+          18,
+          19
         ],
         "spec.issuerRef.kind": [
-          17,
-          18
+          20,
+          21
         ]
       }
     },
@@ -119,100 +137,100 @@
       },
       "descriptions": {
         "spec.issuerRef.group": [
-          19,
-          15
+          22,
+          18
         ],
         "spec.issuerRef.kind": [
-          20,
-          17
+          23,
+          20
         ],
         "spec.issuerRef.name": [
-          21,
-          22
+          24,
+          25
         ],
         "spec.solver.dns01.rfc2136.protocol": [
           null,
-          23
+          26
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          24,
-          25
+          27,
+          28
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          26,
-          27
+          29,
+          30
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          24,
-          25
+          27,
+          28
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          26,
-          27
+          29,
+          30
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          28,
-          29
+          31,
+          32
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          24,
-          25
+          27,
+          28
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          26,
-          27
+          29,
+          30
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          24,
-          25
+          27,
+          28
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          26,
-          27
+          29,
+          30
         ],
         "spec.solver.http01.gatewayHTTPRoute.podTemplate.spec.resources": [
           null,
-          30
+          33
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          24,
-          25
+          27,
+          28
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          26,
-          27
+          29,
+          30
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          24,
-          25
+          27,
+          28
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          26,
-          27
+          29,
+          30
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          28,
-          29
+          31,
+          32
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          24,
-          25
+          27,
+          28
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          26,
-          27
+          29,
+          30
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          24,
-          25
+          27,
+          28
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          26,
-          27
+          29,
+          30
         ],
         "spec.solver.http01.ingress.podTemplate.spec.resources": [
           null,
-          30
+          33
         ]
       }
     },
@@ -228,32 +246,32 @@
       ],
       "descriptions": {
         "spec.dnsName": [
-          31,
-          32
+          34,
+          35
         ],
         "spec.solver.dns01.azureDNS.managedIdentity.clientID": [
-          33,
-          34
+          36,
+          37
         ],
         "spec.solver.dns01.azureDNS.managedIdentity.resourceID": [
-          35,
-          36
+          38,
+          39
         ],
         "spec.solver.dns01.azureDNS.managedIdentity.tenantID": [
-          37,
-          38
+          40,
+          41
         ],
         "spec.solver.dns01.webhook.config": [
-          39,
-          40
+          42,
+          43
         ],
         "spec.solver.dns01.webhook.solverName": [
-          41,
-          42
+          44,
+          45
         ],
         "spec.solver.http01": [
-          43,
-          44
+          46,
+          47
         ]
       }
     },
@@ -264,7 +282,7 @@
       "descriptions": {
         "spec.solver.dns01.azureDNS.managedIdentity.tenantID": [
           null,
-          37
+          40
         ]
       }
     },
@@ -298,84 +316,84 @@
       },
       "descriptions": {
         "spec.solver.dns01.route53.hostedZoneID": [
-          45,
-          46
+          48,
+          49
         ],
         "spec.solver.dns01.route53.region": [
-          47,
-          48
+          50,
+          51
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.group": [
-          49,
-          50
+          52,
+          53
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.kind": [
-          51,
-          52
+          54,
+          55
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.name": [
-          53,
-          54
+          56,
+          57
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.namespace": [
-          55,
-          56
+          58,
+          59
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.port": [
-          57,
-          58
-        ],
-        "spec.solver.http01.gatewayHTTPRoute.parentRefs.sectionName": [
-          59,
-          60
-        ],
-        "spec.solver.http01.gatewayHTTPRoute.podTemplate": [
-          null,
+          60,
           61
         ],
-        "spec.solver.http01.ingress.podTemplate.metadata.annotations": [
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs.sectionName": [
           62,
           63
         ],
+        "spec.solver.http01.gatewayHTTPRoute.podTemplate": [
+          null,
+          64
+        ],
+        "spec.solver.http01.ingress.podTemplate.metadata.annotations": [
+          65,
+          66
+        ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          64,
-          24
+          67,
+          27
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          65,
-          26
+          68,
+          29
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          64,
-          24
+          67,
+          27
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          65,
-          26
+          68,
+          29
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          64,
-          24
+          67,
+          27
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          65,
-          26
+          68,
+          29
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          64,
-          24
+          67,
+          27
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          65,
-          26
+          68,
+          29
         ],
         "spec.solver.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
-          66,
-          67
+          69,
+          70
         ],
         "spec.solver.http01.ingress.podTemplate.spec.securityContext": [
           null,
-          68
+          71
         ]
       }
     },
@@ -551,664 +569,664 @@
       },
       "descriptions": {
         "apiVersion": [
-          69,
-          70
+          72,
+          73
         ],
         "kind": [
-          71,
-          72
+          74,
+          75
         ],
         "spec.authorizationURL": [
-          73,
-          74
-        ],
-        "spec.dnsName": [
-          75,
-          31
-        ],
-        "spec.issuerRef": [
           76,
           77
         ],
-        "spec.key": [
+        "spec.dnsName": [
           78,
-          79
+          34
+        ],
+        "spec.issuerRef": [
+          79,
+          80
+        ],
+        "spec.key": [
+          81,
+          82
         ],
         "spec.solver": [
-          80,
-          81
+          83,
+          84
         ],
         "spec.solver.dns01": [
-          82,
-          83
+          85,
+          86
         ],
         "spec.solver.dns01.acmeDNS": [
-          84,
-          85
+          87,
+          88
         ],
         "spec.solver.dns01.acmeDNS.accountSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.acmeDNS.accountSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.acmeDNS.accountSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.akamai.accessTokenSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.akamai.accessTokenSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.akamai.accessTokenSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.akamai.clientSecretSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.akamai.clientSecretSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.akamai.clientSecretSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.akamai.clientTokenSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.akamai.clientTokenSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.akamai.clientTokenSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.azureDNS.clientID": [
-          92,
-          93
+          95,
+          96
         ],
         "spec.solver.dns01.azureDNS.clientSecretSecretRef": [
-          94,
-          95
+          97,
+          98
         ],
         "spec.solver.dns01.azureDNS.clientSecretSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.azureDNS.clientSecretSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.azureDNS.managedIdentity": [
-          96,
-          97
-        ],
-        "spec.solver.dns01.azureDNS.managedIdentity.resourceID": [
-          98,
-          35
-        ],
-        "spec.solver.dns01.azureDNS.tenantID": [
           99,
           100
         ],
-        "spec.solver.dns01.cloudDNS.hostedZoneName": [
+        "spec.solver.dns01.azureDNS.managedIdentity.resourceID": [
           101,
-          102
+          38
+        ],
+        "spec.solver.dns01.azureDNS.tenantID": [
+          102,
+          103
+        ],
+        "spec.solver.dns01.cloudDNS.hostedZoneName": [
+          104,
+          105
         ],
         "spec.solver.dns01.cloudDNS.serviceAccountSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.cloudDNS.serviceAccountSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.cloudDNS.serviceAccountSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.cloudflare.apiKeySecretRef": [
-          103,
-          104
+          106,
+          107
         ],
         "spec.solver.dns01.cloudflare.apiKeySecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.cloudflare.apiKeySecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.cloudflare.apiTokenSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.cloudflare.apiTokenSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.cnameStrategy": [
-          105,
-          106
+          108,
+          109
         ],
         "spec.solver.dns01.digitalocean.tokenSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.digitalocean.tokenSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.digitalocean.tokenSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.rfc2136": [
-          107,
-          108
-        ],
-        "spec.solver.dns01.rfc2136.nameserver": [
-          109,
-          13
-        ],
-        "spec.solver.dns01.rfc2136.tsigAlgorithm": [
           110,
           111
         ],
-        "spec.solver.dns01.rfc2136.tsigKeyName": [
+        "spec.solver.dns01.rfc2136.nameserver": [
           112,
-          113
+          16
+        ],
+        "spec.solver.dns01.rfc2136.tsigAlgorithm": [
+          113,
+          114
+        ],
+        "spec.solver.dns01.rfc2136.tsigKeyName": [
+          115,
+          116
         ],
         "spec.solver.dns01.rfc2136.tsigSecretSecretRef": [
-          114,
-          115
+          117,
+          118
         ],
         "spec.solver.dns01.rfc2136.tsigSecretSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.rfc2136.tsigSecretSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.route53.accessKeyID": [
-          116,
-          5
+          119,
+          8
         ],
         "spec.solver.dns01.route53.accessKeyIDSecretRef": [
-          117,
-          7
+          120,
+          10
         ],
         "spec.solver.dns01.route53.accessKeyIDSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.route53.accessKeyIDSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.route53.auth": [
           null,
-          118
+          121
         ],
         "spec.solver.dns01.route53.role": [
-          119,
-          120
-        ],
-        "spec.solver.dns01.route53.secretAccessKeySecretRef": [
-          121,
-          9
-        ],
-        "spec.solver.dns01.route53.secretAccessKeySecretRef.key": [
-          88,
-          89
-        ],
-        "spec.solver.dns01.route53.secretAccessKeySecretRef.name": [
-          90,
-          91
-        ],
-        "spec.solver.dns01.webhook": [
           122,
           123
         ],
-        "spec.solver.dns01.webhook.config": [
+        "spec.solver.dns01.route53.secretAccessKeySecretRef": [
           124,
-          39
+          12
         ],
-        "spec.solver.dns01.webhook.groupName": [
+        "spec.solver.dns01.route53.secretAccessKeySecretRef.key": [
+          91,
+          92
+        ],
+        "spec.solver.dns01.route53.secretAccessKeySecretRef.name": [
+          93,
+          94
+        ],
+        "spec.solver.dns01.webhook": [
           125,
           126
         ],
-        "spec.solver.dns01.webhook.solverName": [
+        "spec.solver.dns01.webhook.config": [
           127,
-          41
+          42
+        ],
+        "spec.solver.dns01.webhook.groupName": [
+          128,
+          129
+        ],
+        "spec.solver.dns01.webhook.solverName": [
+          130,
+          44
         ],
         "spec.solver.http01": [
-          128,
-          43
+          131,
+          46
         ],
         "spec.solver.http01.gatewayHTTPRoute": [
-          129,
-          130
+          132,
+          133
         ],
         "spec.solver.http01.gatewayHTTPRoute.labels": [
-          131,
-          132
+          134,
+          135
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs": [
-          133,
-          134
+          136,
+          1
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.group": [
-          135,
-          49
+          137,
+          52
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.kind": [
-          136,
-          51
+          138,
+          54
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.name": [
-          137,
-          53
+          139,
+          56
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.namespace": [
-          138,
-          55
+          140,
+          58
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.port": [
-          139,
-          57
+          141,
+          60
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.sectionName": [
-          140,
-          59
+          142,
+          62
         ],
         "spec.solver.http01.gatewayHTTPRoute.serviceType": [
-          141,
-          142
-        ],
-        "spec.solver.http01.ingress": [
           143,
           144
         ],
-        "spec.solver.http01.ingress.class": [
+        "spec.solver.http01.ingress": [
           145,
           146
         ],
-        "spec.solver.http01.ingress.ingressClassName": [
+        "spec.solver.http01.ingress.class": [
           147,
           148
         ],
-        "spec.solver.http01.ingress.ingressTemplate": [
+        "spec.solver.http01.ingress.ingressClassName": [
           149,
           150
         ],
-        "spec.solver.http01.ingress.ingressTemplate.metadata": [
+        "spec.solver.http01.ingress.ingressTemplate": [
           151,
           152
         ],
-        "spec.solver.http01.ingress.name": [
+        "spec.solver.http01.ingress.ingressTemplate.metadata": [
           153,
           154
         ],
-        "spec.solver.http01.ingress.podTemplate": [
+        "spec.solver.http01.ingress.name": [
           155,
-          61
+          156
+        ],
+        "spec.solver.http01.ingress.podTemplate": [
+          157,
+          64
         ],
         "spec.solver.http01.ingress.podTemplate.metadata": [
-          156,
-          157
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec": [
           158,
           159
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.solver.http01.ingress.podTemplate.spec": [
           160,
           161
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           162,
           163
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
+          164,
+          165
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.values": [
-          164,
-          165
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
-          162,
-          163
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
-          164,
-          165
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           166,
           167
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
-          162,
-          163
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
           164,
           165
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
-          162,
-          163
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
+          166,
+          167
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
-          164,
-          165
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           168,
           169
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
+          164,
+          165
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
+          166,
+          167
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
+          164,
+          165
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
+          166,
+          167
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           170,
           171
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
           172,
           173
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+          174,
+          175
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
-          174,
-          175
+          176,
+          177
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
-          176,
-          177
+          178,
+          179
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          178,
-          64
+          180,
+          67
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          179,
-          65
+          181,
+          68
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          180,
-          181
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          172,
-          173
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          174,
-          175
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          176,
-          177
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           182,
           183
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
+          174,
+          175
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
+          176,
+          177
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
+          178,
+          179
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           184,
           185
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
           186,
           187
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
           188,
           189
         ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+          190,
+          191
+        ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          170,
-          171
+          172,
+          173
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          172,
-          173
+          174,
+          175
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          174,
-          175
+          176,
+          177
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          176,
-          177
+          178,
+          179
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          178,
-          64
+          180,
+          67
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          179,
-          65
+          181,
+          68
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          180,
-          181
+          182,
+          183
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          172,
-          173
+          174,
+          175
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          174,
-          175
+          176,
+          177
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          176,
-          177
+          178,
+          179
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          182,
-          183
+          184,
+          185
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
-          184,
-          185
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          190,
-          28
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          170,
-          171
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
-          172,
-          173
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
-          174,
-          175
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
-          176,
-          177
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          178,
-          64
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          179,
-          65
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          180,
-          181
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          172,
-          173
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          174,
-          175
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          176,
-          177
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          182,
-          183
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
-          184,
-          185
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
           186,
           187
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
-          191,
-          192
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+          192,
+          31
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          170,
-          171
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
           172,
           173
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
           174,
           175
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
           176,
           177
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
           178,
-          64
+          179
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          179,
-          65
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           180,
-          181
+          67
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          172,
-          173
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
+          181,
+          68
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          174,
-          175
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          176,
-          177
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
           182,
           183
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
+          174,
+          175
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
+          176,
+          177
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
+          178,
+          179
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           184,
           185
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+          186,
+          187
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+          188,
+          189
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           193,
-          66
+          194
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          172,
+          173
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          174,
+          175
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          176,
+          177
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          178,
+          179
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+          180,
+          67
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
+          181,
+          68
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          182,
+          183
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          174,
+          175
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          176,
+          177
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          178,
+          179
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          184,
+          185
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          186,
+          187
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
+          195,
+          69
         ],
         "spec.solver.http01.ingress.podTemplate.spec.nodeSelector": [
-          194,
-          195
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.effect": [
           196,
           197
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.key": [
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.effect": [
           198,
           199
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.key": [
           200,
-          11
+          201
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.operator": [
+          202,
+          14
         ],
         "spec.solver.http01.ingress.podTemplate.spec.tolerations.tolerationSeconds": [
-          201,
-          202
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.value": [
           203,
           204
         ],
-        "spec.solver.http01.ingress.serviceType": [
-          141,
-          142
-        ],
-        "spec.solver.selector": [
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.value": [
           205,
           206
         ],
-        "spec.solver.selector.dnsNames": [
+        "spec.solver.http01.ingress.serviceType": [
+          143,
+          144
+        ],
+        "spec.solver.selector": [
           207,
           208
         ],
-        "spec.solver.selector.dnsZones": [
+        "spec.solver.selector.dnsNames": [
           209,
           210
         ],
-        "spec.solver.selector.matchLabels": [
+        "spec.solver.selector.dnsZones": [
           211,
           212
         ],
-        "spec.token": [
+        "spec.solver.selector.matchLabels": [
           213,
           214
         ],
-        "spec.type": [
+        "spec.token": [
           215,
           216
         ],
-        "spec.url": [
+        "spec.type": [
           217,
           218
         ],
-        "spec.wildcard": [
+        "spec.url": [
           219,
           220
         ],
-        "status.presented": [
+        "spec.wildcard": [
           221,
-          1
+          222
+        ],
+        "status.presented": [
+          223,
+          4
         ],
         "status.processing": [
-          222,
-          223
-        ],
-        "status.reason": [
           224,
           225
         ],
-        "status.state": [
+        "status.reason": [
           226,
           227
+        ],
+        "status.state": [
+          228,
+          229
         ]
       }
     },
@@ -1238,80 +1256,80 @@
       },
       "descriptions": {
         "spec.solver.dns01.azureDNS.clientID": [
-          228,
-          92
+          230,
+          95
         ],
         "spec.solver.dns01.azureDNS.clientSecretSecretRef": [
-          229,
-          94
+          231,
+          97
         ],
         "spec.solver.dns01.azureDNS.managedIdentity": [
-          230,
-          96
-        ],
-        "spec.solver.dns01.azureDNS.managedIdentity.resourceID": [
-          231,
-          98
-        ],
-        "spec.solver.dns01.azureDNS.tenantID": [
           232,
           99
         ],
-        "spec.solver.http01.gatewayHTTPRoute.parentRefs.namespace": [
+        "spec.solver.dns01.azureDNS.managedIdentity.resourceID": [
           233,
-          138
+          101
+        ],
+        "spec.solver.dns01.azureDNS.tenantID": [
+          234,
+          102
+        ],
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs.namespace": [
+          235,
+          140
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.port": [
-          234,
-          139
+          236,
+          141
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          235,
-          170
+          237,
+          172
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           null,
-          178
+          180
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
           null,
-          179
+          181
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          235,
-          170
+          237,
+          172
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
           null,
-          178
+          180
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
           null,
-          179
+          181
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          235,
-          170
+          237,
+          172
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           null,
-          178
+          180
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
           null,
-          179
+          181
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          235,
-          170
+          237,
+          172
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
           null,
-          178
+          180
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
           null,
-          179
+          181
         ]
       }
     },
@@ -1481,639 +1499,639 @@
       },
       "descriptions": {
         "apiVersion": [
-          70,
-          69
+          73,
+          72
         ],
         "kind": [
-          72,
-          71
+          75,
+          74
         ],
         "spec.authorizationURL": [
-          74,
-          73
-        ],
-        "spec.dnsName": [
-          31,
-          75
-        ],
-        "spec.issuerRef": [
           77,
           76
         ],
-        "spec.key": [
-          79,
+        "spec.dnsName": [
+          34,
           78
         ],
+        "spec.issuerRef": [
+          80,
+          79
+        ],
+        "spec.key": [
+          82,
+          81
+        ],
         "spec.solver": [
-          81,
-          80
+          84,
+          83
         ],
         "spec.solver.dns01": [
-          83,
-          82
+          86,
+          85
         ],
         "spec.solver.dns01.acmeDNS": [
-          85,
-          84
+          88,
+          87
         ],
         "spec.solver.dns01.acmeDNS.accountSecretRef": [
-          87,
-          86
+          90,
+          89
         ],
         "spec.solver.dns01.acmeDNS.accountSecretRef.key": [
-          89,
-          88
+          92,
+          91
         ],
         "spec.solver.dns01.acmeDNS.accountSecretRef.name": [
-          91,
-          90
+          94,
+          93
         ],
         "spec.solver.dns01.akamai.accessTokenSecretRef": [
-          87,
-          86
+          90,
+          89
         ],
         "spec.solver.dns01.akamai.accessTokenSecretRef.key": [
-          89,
-          88
+          92,
+          91
         ],
         "spec.solver.dns01.akamai.accessTokenSecretRef.name": [
-          91,
-          90
+          94,
+          93
         ],
         "spec.solver.dns01.akamai.clientSecretSecretRef": [
-          87,
-          86
+          90,
+          89
         ],
         "spec.solver.dns01.akamai.clientSecretSecretRef.key": [
-          89,
-          88
+          92,
+          91
         ],
         "spec.solver.dns01.akamai.clientSecretSecretRef.name": [
-          91,
-          90
+          94,
+          93
         ],
         "spec.solver.dns01.akamai.clientTokenSecretRef": [
-          87,
-          86
+          90,
+          89
         ],
         "spec.solver.dns01.akamai.clientTokenSecretRef.key": [
-          89,
-          88
+          92,
+          91
         ],
         "spec.solver.dns01.akamai.clientTokenSecretRef.name": [
-          91,
-          90
+          94,
+          93
         ],
         "spec.solver.dns01.azureDNS.clientSecretSecretRef.key": [
-          89,
-          88
+          92,
+          91
         ],
         "spec.solver.dns01.azureDNS.clientSecretSecretRef.name": [
-          91,
-          90
+          94,
+          93
         ],
         "spec.solver.dns01.cloudDNS.hostedZoneName": [
-          102,
-          101
+          105,
+          104
         ],
         "spec.solver.dns01.cloudDNS.serviceAccountSecretRef": [
-          87,
-          86
+          90,
+          89
         ],
         "spec.solver.dns01.cloudDNS.serviceAccountSecretRef.key": [
-          89,
-          88
+          92,
+          91
         ],
         "spec.solver.dns01.cloudDNS.serviceAccountSecretRef.name": [
-          91,
-          90
+          94,
+          93
         ],
         "spec.solver.dns01.cloudflare.apiKeySecretRef": [
-          104,
-          103
+          107,
+          106
         ],
         "spec.solver.dns01.cloudflare.apiKeySecretRef.key": [
-          89,
-          88
+          92,
+          91
         ],
         "spec.solver.dns01.cloudflare.apiKeySecretRef.name": [
-          91,
-          90
+          94,
+          93
         ],
         "spec.solver.dns01.cloudflare.apiTokenSecretRef.key": [
-          89,
-          88
+          92,
+          91
         ],
         "spec.solver.dns01.cloudflare.apiTokenSecretRef.name": [
-          91,
-          90
+          94,
+          93
         ],
         "spec.solver.dns01.cnameStrategy": [
-          106,
-          105
+          109,
+          108
         ],
         "spec.solver.dns01.digitalocean.tokenSecretRef": [
-          87,
-          86
+          90,
+          89
         ],
         "spec.solver.dns01.digitalocean.tokenSecretRef.key": [
-          89,
-          88
+          92,
+          91
         ],
         "spec.solver.dns01.digitalocean.tokenSecretRef.name": [
-          91,
-          90
+          94,
+          93
         ],
         "spec.solver.dns01.rfc2136": [
-          108,
-          107
-        ],
-        "spec.solver.dns01.rfc2136.nameserver": [
-          13,
-          109
-        ],
-        "spec.solver.dns01.rfc2136.tsigAlgorithm": [
           111,
           110
         ],
-        "spec.solver.dns01.rfc2136.tsigKeyName": [
-          113,
+        "spec.solver.dns01.rfc2136.nameserver": [
+          16,
           112
         ],
+        "spec.solver.dns01.rfc2136.tsigAlgorithm": [
+          114,
+          113
+        ],
+        "spec.solver.dns01.rfc2136.tsigKeyName": [
+          116,
+          115
+        ],
         "spec.solver.dns01.rfc2136.tsigSecretSecretRef": [
-          115,
-          114
-        ],
-        "spec.solver.dns01.rfc2136.tsigSecretSecretRef.key": [
-          89,
-          88
-        ],
-        "spec.solver.dns01.rfc2136.tsigSecretSecretRef.name": [
-          91,
-          90
-        ],
-        "spec.solver.dns01.route53.accessKeyID": [
-          5,
-          116
-        ],
-        "spec.solver.dns01.route53.accessKeyIDSecretRef": [
-          7,
+          118,
           117
         ],
-        "spec.solver.dns01.route53.accessKeyIDSecretRef.key": [
-          89,
-          88
+        "spec.solver.dns01.rfc2136.tsigSecretSecretRef.key": [
+          92,
+          91
         ],
-        "spec.solver.dns01.route53.accessKeyIDSecretRef.name": [
-          91,
-          90
+        "spec.solver.dns01.rfc2136.tsigSecretSecretRef.name": [
+          94,
+          93
         ],
-        "spec.solver.dns01.route53.role": [
-          120,
+        "spec.solver.dns01.route53.accessKeyID": [
+          8,
           119
         ],
-        "spec.solver.dns01.route53.secretAccessKeySecretRef": [
-          9,
-          121
+        "spec.solver.dns01.route53.accessKeyIDSecretRef": [
+          10,
+          120
         ],
-        "spec.solver.dns01.route53.secretAccessKeySecretRef.key": [
-          89,
-          88
+        "spec.solver.dns01.route53.accessKeyIDSecretRef.key": [
+          92,
+          91
         ],
-        "spec.solver.dns01.route53.secretAccessKeySecretRef.name": [
-          91,
-          90
+        "spec.solver.dns01.route53.accessKeyIDSecretRef.name": [
+          94,
+          93
         ],
-        "spec.solver.dns01.webhook": [
+        "spec.solver.dns01.route53.role": [
           123,
           122
         ],
-        "spec.solver.dns01.webhook.config": [
-          39,
+        "spec.solver.dns01.route53.secretAccessKeySecretRef": [
+          12,
           124
         ],
-        "spec.solver.dns01.webhook.groupName": [
+        "spec.solver.dns01.route53.secretAccessKeySecretRef.key": [
+          92,
+          91
+        ],
+        "spec.solver.dns01.route53.secretAccessKeySecretRef.name": [
+          94,
+          93
+        ],
+        "spec.solver.dns01.webhook": [
           126,
           125
         ],
-        "spec.solver.dns01.webhook.solverName": [
-          41,
+        "spec.solver.dns01.webhook.config": [
+          42,
           127
         ],
-        "spec.solver.http01": [
-          43,
+        "spec.solver.dns01.webhook.groupName": [
+          129,
           128
         ],
-        "spec.solver.http01.gatewayHTTPRoute": [
-          130,
-          129
+        "spec.solver.dns01.webhook.solverName": [
+          44,
+          130
         ],
-        "spec.solver.http01.gatewayHTTPRoute.labels": [
-          132,
+        "spec.solver.http01": [
+          46,
           131
         ],
+        "spec.solver.http01.gatewayHTTPRoute": [
+          133,
+          132
+        ],
+        "spec.solver.http01.gatewayHTTPRoute.labels": [
+          135,
+          134
+        ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs": [
-          134,
-          133
-        ],
-        "spec.solver.http01.gatewayHTTPRoute.parentRefs.group": [
-          50,
-          135
-        ],
-        "spec.solver.http01.gatewayHTTPRoute.parentRefs.kind": [
-          236,
+          1,
           136
         ],
-        "spec.solver.http01.gatewayHTTPRoute.parentRefs.name": [
-          54,
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs.group": [
+          53,
           137
         ],
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs.kind": [
+          238,
+          138
+        ],
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs.name": [
+          57,
+          139
+        ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.namespace": [
-          237,
-          233
+          239,
+          235
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.port": [
-          238,
-          234
+          240,
+          236
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.sectionName": [
-          239,
-          140
+          241,
+          142
         ],
         "spec.solver.http01.gatewayHTTPRoute.serviceType": [
-          142,
-          141
-        ],
-        "spec.solver.http01.ingress": [
           144,
           143
         ],
-        "spec.solver.http01.ingress.class": [
+        "spec.solver.http01.ingress": [
           146,
           145
         ],
-        "spec.solver.http01.ingress.ingressClassName": [
+        "spec.solver.http01.ingress.class": [
           148,
           147
         ],
-        "spec.solver.http01.ingress.ingressTemplate": [
+        "spec.solver.http01.ingress.ingressClassName": [
           150,
           149
         ],
-        "spec.solver.http01.ingress.ingressTemplate.metadata": [
+        "spec.solver.http01.ingress.ingressTemplate": [
           152,
           151
         ],
-        "spec.solver.http01.ingress.name": [
+        "spec.solver.http01.ingress.ingressTemplate.metadata": [
           154,
           153
         ],
-        "spec.solver.http01.ingress.podTemplate": [
-          61,
+        "spec.solver.http01.ingress.name": [
+          156,
           155
         ],
-        "spec.solver.http01.ingress.podTemplate.metadata": [
-          157,
-          156
+        "spec.solver.http01.ingress.podTemplate": [
+          64,
+          157
         ],
-        "spec.solver.http01.ingress.podTemplate.spec": [
+        "spec.solver.http01.ingress.podTemplate.metadata": [
           159,
           158
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.solver.http01.ingress.podTemplate.spec": [
           161,
           160
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           163,
           162
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
+          165,
+          164
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.values": [
-          165,
-          164
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
-          163,
-          162
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
-          165,
-          164
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           167,
           166
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
-          163,
-          162
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
           165,
           164
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
-          163,
-          162
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
+          167,
+          166
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
-          165,
-          164
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           169,
           168
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
+          165,
+          164
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
+          167,
+          166
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
+          165,
+          164
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
+          167,
+          166
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           171,
-          235
+          170
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+          173,
+          237
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
-          173,
-          172
+          175,
+          174
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
-          175,
-          174
+          177,
+          176
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
-          177,
-          176
+          179,
+          178
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          181,
-          180
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          173,
-          172
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          175,
-          174
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          177,
-          176
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           183,
           182
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
+          175,
+          174
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
+          177,
+          176
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
+          179,
+          178
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           185,
           184
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
           187,
           186
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
           189,
           188
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          171,
-          235
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          173,
-          172
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          175,
-          174
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          177,
-          176
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          181,
-          180
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          173,
-          172
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          175,
-          174
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          177,
-          176
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          183,
-          182
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
-          185,
-          184
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          28,
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+          191,
           190
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          171,
-          235
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
           173,
-          172
+          237
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
           175,
           174
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
           177,
           176
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          181,
-          180
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          179,
+          178
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          173,
-          172
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          175,
-          174
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          177,
-          176
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
           183,
           182
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          175,
+          174
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          177,
+          176
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          179,
+          178
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
           185,
           184
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
           187,
           186
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
-          192,
-          191
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+          31,
+          192
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          171,
-          235
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
           173,
-          172
+          237
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
           175,
           174
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
           177,
           176
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          181,
-          180
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
+          179,
+          178
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          173,
-          172
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          175,
-          174
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          177,
-          176
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
           183,
           182
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
+          175,
+          174
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
+          177,
+          176
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
+          179,
+          178
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           185,
           184
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
-          240,
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+          187,
+          186
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+          189,
+          188
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+          194,
           193
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.nodeSelector": [
-          195,
-          194
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          173,
+          237
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.effect": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          175,
+          174
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          177,
+          176
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          179,
+          178
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          183,
+          182
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          175,
+          174
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          177,
+          176
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          179,
+          178
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          185,
+          184
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          187,
+          186
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
+          242,
+          195
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.nodeSelector": [
           197,
           196
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.key": [
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.effect": [
           199,
           198
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.operator": [
-          11,
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.key": [
+          201,
           200
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.tolerationSeconds": [
-          202,
-          201
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.operator": [
+          14,
+          202
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.value": [
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.tolerationSeconds": [
           204,
           203
         ],
-        "spec.solver.http01.ingress.serviceType": [
-          142,
-          141
-        ],
-        "spec.solver.selector": [
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.value": [
           206,
           205
         ],
-        "spec.solver.selector.dnsNames": [
+        "spec.solver.http01.ingress.serviceType": [
+          144,
+          143
+        ],
+        "spec.solver.selector": [
           208,
           207
         ],
-        "spec.solver.selector.dnsZones": [
+        "spec.solver.selector.dnsNames": [
           210,
           209
         ],
-        "spec.solver.selector.matchLabels": [
+        "spec.solver.selector.dnsZones": [
           212,
           211
         ],
-        "spec.token": [
+        "spec.solver.selector.matchLabels": [
           214,
           213
         ],
-        "spec.type": [
+        "spec.token": [
           216,
           215
         ],
-        "spec.url": [
+        "spec.type": [
           218,
           217
         ],
-        "spec.wildcard": [
+        "spec.url": [
           220,
           219
         ],
-        "status.presented": [
-          1,
+        "spec.wildcard": [
+          222,
           221
         ],
-        "status.processing": [
-          223,
-          222
+        "status.presented": [
+          4,
+          223
         ],
-        "status.reason": [
+        "status.processing": [
           225,
           224
         ],
-        "status.state": [
+        "status.reason": [
           227,
           226
         ],
+        "status.state": [
+          229,
+          228
+        ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          241,
+          243,
           null
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          242,
+          244,
           null
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          241,
+          243,
           null
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          242,
+          244,
           null
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          241,
+          243,
           null
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          242,
+          244,
           null
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          241,
+          243,
           null
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          242,
+          244,
           null
         ]
       }
@@ -2282,640 +2300,640 @@
       ],
       "descriptions": {
         "apiVersion": [
-          69,
-          70
+          72,
+          73
         ],
         "kind": [
-          71,
-          72
+          74,
+          75
         ],
         "spec.authorizationURL": [
-          73,
-          74
-        ],
-        "spec.dnsName": [
-          75,
-          31
-        ],
-        "spec.issuerRef": [
           76,
           77
         ],
-        "spec.key": [
+        "spec.dnsName": [
           78,
-          79
+          34
+        ],
+        "spec.issuerRef": [
+          79,
+          80
+        ],
+        "spec.key": [
+          81,
+          82
         ],
         "spec.solver": [
-          80,
-          81
+          83,
+          84
         ],
         "spec.solver.dns01": [
-          82,
-          83
+          85,
+          86
         ],
         "spec.solver.dns01.acmeDNS": [
-          84,
-          85
+          87,
+          88
         ],
         "spec.solver.dns01.acmeDNS.accountSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.acmeDNS.accountSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.acmeDNS.accountSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.akamai.accessTokenSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.akamai.accessTokenSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.akamai.accessTokenSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.akamai.clientSecretSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.akamai.clientSecretSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.akamai.clientSecretSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.akamai.clientTokenSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.akamai.clientTokenSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.akamai.clientTokenSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.azureDNS.clientSecretSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.azureDNS.clientSecretSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.cloudDNS.hostedZoneName": [
-          101,
-          102
+          104,
+          105
         ],
         "spec.solver.dns01.cloudDNS.serviceAccountSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.cloudDNS.serviceAccountSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.cloudDNS.serviceAccountSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.cloudflare.apiKeySecretRef": [
-          103,
-          104
+          106,
+          107
         ],
         "spec.solver.dns01.cloudflare.apiKeySecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.cloudflare.apiKeySecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.cloudflare.apiTokenSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.cloudflare.apiTokenSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.cnameStrategy": [
-          105,
-          106
+          108,
+          109
         ],
         "spec.solver.dns01.digitalocean.tokenSecretRef": [
-          86,
-          87
+          89,
+          90
         ],
         "spec.solver.dns01.digitalocean.tokenSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.digitalocean.tokenSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.rfc2136": [
-          107,
-          108
-        ],
-        "spec.solver.dns01.rfc2136.nameserver": [
-          109,
-          13
-        ],
-        "spec.solver.dns01.rfc2136.tsigAlgorithm": [
           110,
           111
         ],
-        "spec.solver.dns01.rfc2136.tsigKeyName": [
+        "spec.solver.dns01.rfc2136.nameserver": [
           112,
-          113
+          16
+        ],
+        "spec.solver.dns01.rfc2136.tsigAlgorithm": [
+          113,
+          114
+        ],
+        "spec.solver.dns01.rfc2136.tsigKeyName": [
+          115,
+          116
         ],
         "spec.solver.dns01.rfc2136.tsigSecretSecretRef": [
-          114,
-          115
+          117,
+          118
         ],
         "spec.solver.dns01.rfc2136.tsigSecretSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.rfc2136.tsigSecretSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.route53.accessKeyID": [
-          116,
-          5
+          119,
+          8
         ],
         "spec.solver.dns01.route53.accessKeyIDSecretRef": [
-          117,
-          7
+          120,
+          10
         ],
         "spec.solver.dns01.route53.accessKeyIDSecretRef.key": [
-          88,
-          89
+          91,
+          92
         ],
         "spec.solver.dns01.route53.accessKeyIDSecretRef.name": [
-          90,
-          91
+          93,
+          94
         ],
         "spec.solver.dns01.route53.role": [
-          119,
-          120
-        ],
-        "spec.solver.dns01.route53.secretAccessKeySecretRef": [
-          121,
-          9
-        ],
-        "spec.solver.dns01.route53.secretAccessKeySecretRef.key": [
-          88,
-          89
-        ],
-        "spec.solver.dns01.route53.secretAccessKeySecretRef.name": [
-          90,
-          91
-        ],
-        "spec.solver.dns01.webhook": [
           122,
           123
         ],
-        "spec.solver.dns01.webhook.config": [
+        "spec.solver.dns01.route53.secretAccessKeySecretRef": [
           124,
-          39
+          12
         ],
-        "spec.solver.dns01.webhook.groupName": [
+        "spec.solver.dns01.route53.secretAccessKeySecretRef.key": [
+          91,
+          92
+        ],
+        "spec.solver.dns01.route53.secretAccessKeySecretRef.name": [
+          93,
+          94
+        ],
+        "spec.solver.dns01.webhook": [
           125,
           126
         ],
-        "spec.solver.dns01.webhook.solverName": [
+        "spec.solver.dns01.webhook.config": [
           127,
-          41
+          42
+        ],
+        "spec.solver.dns01.webhook.groupName": [
+          128,
+          129
+        ],
+        "spec.solver.dns01.webhook.solverName": [
+          130,
+          44
         ],
         "spec.solver.http01": [
-          128,
-          43
+          131,
+          46
         ],
         "spec.solver.http01.gatewayHTTPRoute": [
-          129,
-          130
+          132,
+          133
         ],
         "spec.solver.http01.gatewayHTTPRoute.labels": [
-          131,
-          132
+          134,
+          135
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs": [
-          133,
-          134
+          136,
+          1
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.group": [
-          135,
-          50
+          137,
+          53
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.kind": [
-          243,
-          236
-        ],
-        "spec.solver.http01.gatewayHTTPRoute.parentRefs.name": [
-          137,
-          54
-        ],
-        "spec.solver.http01.gatewayHTTPRoute.parentRefs.namespace": [
-          244,
-          237
-        ],
-        "spec.solver.http01.gatewayHTTPRoute.parentRefs.port": [
           245,
           238
         ],
-        "spec.solver.http01.gatewayHTTPRoute.parentRefs.sectionName": [
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs.name": [
+          139,
+          57
+        ],
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs.namespace": [
           246,
           239
         ],
-        "spec.solver.http01.gatewayHTTPRoute.serviceType": [
-          141,
-          142
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs.port": [
+          247,
+          240
         ],
-        "spec.solver.http01.ingress": [
+        "spec.solver.http01.gatewayHTTPRoute.parentRefs.sectionName": [
+          248,
+          241
+        ],
+        "spec.solver.http01.gatewayHTTPRoute.serviceType": [
           143,
           144
         ],
-        "spec.solver.http01.ingress.class": [
+        "spec.solver.http01.ingress": [
           145,
           146
         ],
-        "spec.solver.http01.ingress.ingressClassName": [
+        "spec.solver.http01.ingress.class": [
           147,
           148
         ],
-        "spec.solver.http01.ingress.ingressTemplate": [
+        "spec.solver.http01.ingress.ingressClassName": [
           149,
           150
         ],
-        "spec.solver.http01.ingress.ingressTemplate.metadata": [
+        "spec.solver.http01.ingress.ingressTemplate": [
           151,
           152
         ],
-        "spec.solver.http01.ingress.name": [
+        "spec.solver.http01.ingress.ingressTemplate.metadata": [
           153,
           154
         ],
-        "spec.solver.http01.ingress.podTemplate": [
+        "spec.solver.http01.ingress.name": [
           155,
-          61
+          156
+        ],
+        "spec.solver.http01.ingress.podTemplate": [
+          157,
+          64
         ],
         "spec.solver.http01.ingress.podTemplate.metadata": [
-          156,
-          157
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec": [
           158,
           159
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.solver.http01.ingress.podTemplate.spec": [
           160,
           161
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           162,
           163
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
+          164,
+          165
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.values": [
-          164,
-          165
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
-          162,
-          163
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
-          164,
-          165
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           166,
           167
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
-          162,
-          163
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
           164,
           165
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
-          162,
-          163
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
+          166,
+          167
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
-          164,
-          165
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           168,
           169
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
+          164,
+          165
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
+          166,
+          167
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
+          164,
+          165
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
+          166,
+          167
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           170,
           171
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
           172,
           173
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+          174,
+          175
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
-          174,
-          175
+          176,
+          177
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
-          176,
-          177
+          178,
+          179
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          178,
-          241
+          180,
+          243
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          179,
-          242
+          181,
+          244
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          180,
-          181
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          172,
-          173
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          174,
-          175
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          176,
-          177
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           182,
           183
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
+          174,
+          175
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
+          176,
+          177
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
+          178,
+          179
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           184,
           185
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
           186,
           187
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
           188,
           189
         ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+          190,
+          191
+        ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          170,
-          171
+          172,
+          173
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          172,
-          173
+          174,
+          175
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          174,
-          175
+          176,
+          177
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          176,
-          177
+          178,
+          179
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          178,
-          241
+          180,
+          243
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          179,
-          242
+          181,
+          244
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          180,
-          181
+          182,
+          183
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          172,
-          173
+          174,
+          175
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          174,
-          175
+          176,
+          177
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          176,
-          177
+          178,
+          179
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          182,
-          183
+          184,
+          185
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
-          184,
-          185
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          190,
-          28
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          170,
-          171
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
-          172,
-          173
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
-          174,
-          175
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
-          176,
-          177
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          178,
-          241
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          179,
-          242
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          180,
-          181
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          172,
-          173
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          174,
-          175
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          176,
-          177
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          182,
-          183
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
-          184,
-          185
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
           186,
           187
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
-          191,
-          192
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+          192,
+          31
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          170,
-          171
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
           172,
           173
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
           174,
           175
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
           176,
           177
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
           178,
-          241
+          179
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          179,
-          242
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           180,
-          181
+          243
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          172,
-          173
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
+          181,
+          244
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          174,
-          175
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          176,
-          177
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
           182,
           183
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
+          174,
+          175
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
+          176,
+          177
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
+          178,
+          179
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           184,
           185
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+          186,
+          187
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+          188,
+          189
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           193,
-          240
+          194
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          172,
+          173
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          174,
+          175
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          176,
+          177
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          178,
+          179
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+          180,
+          243
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
+          181,
+          244
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          182,
+          183
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          174,
+          175
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          176,
+          177
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          178,
+          179
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          184,
+          185
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          186,
+          187
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
+          195,
+          242
         ],
         "spec.solver.http01.ingress.podTemplate.spec.nodeSelector": [
-          194,
-          195
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.effect": [
           196,
           197
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.key": [
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.effect": [
           198,
           199
         ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.operator": [
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.key": [
           200,
-          11
+          201
+        ],
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.operator": [
+          202,
+          14
         ],
         "spec.solver.http01.ingress.podTemplate.spec.tolerations.tolerationSeconds": [
-          201,
-          202
-        ],
-        "spec.solver.http01.ingress.podTemplate.spec.tolerations.value": [
           203,
           204
         ],
-        "spec.solver.http01.ingress.serviceType": [
-          141,
-          142
-        ],
-        "spec.solver.selector": [
+        "spec.solver.http01.ingress.podTemplate.spec.tolerations.value": [
           205,
           206
         ],
-        "spec.solver.selector.dnsNames": [
+        "spec.solver.http01.ingress.serviceType": [
+          143,
+          144
+        ],
+        "spec.solver.selector": [
           207,
           208
         ],
-        "spec.solver.selector.dnsZones": [
+        "spec.solver.selector.dnsNames": [
           209,
           210
         ],
-        "spec.solver.selector.matchLabels": [
+        "spec.solver.selector.dnsZones": [
           211,
           212
         ],
-        "spec.token": [
+        "spec.solver.selector.matchLabels": [
           213,
           214
         ],
-        "spec.type": [
+        "spec.token": [
           215,
           216
         ],
-        "spec.url": [
+        "spec.type": [
           217,
           218
         ],
-        "spec.wildcard": [
+        "spec.url": [
           219,
           220
         ],
-        "status.presented": [
+        "spec.wildcard": [
           221,
-          1
+          222
+        ],
+        "status.presented": [
+          223,
+          4
         ],
         "status.processing": [
-          222,
-          223
-        ],
-        "status.reason": [
           224,
           225
         ],
-        "status.state": [
+        "status.reason": [
           226,
           227
+        ],
+        "status.state": [
+          228,
+          229
         ]
       }
     },
@@ -2938,52 +2956,52 @@
       },
       "descriptions": {
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          235,
-          170
+          237,
+          172
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           null,
-          178
+          180
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
           null,
-          179
+          181
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          235,
-          170
+          237,
+          172
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
           null,
-          178
+          180
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
           null,
-          179
+          181
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          235,
-          170
+          237,
+          172
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           null,
-          178
+          180
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
           null,
-          179
+          181
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          235,
-          170
+          237,
+          172
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
           null,
-          178
+          180
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
           null,
-          179
+          181
         ]
       }
     },
@@ -2999,24 +3017,24 @@
       },
       "descriptions": {
         "spec.solver.http01.ingress.class": [
-          247,
-          145
+          249,
+          147
         ],
         "spec.solver.http01.ingress.ingressClassName": [
           null,
-          147
+          149
         ],
         "spec.solver.http01.ingress.name": [
-          248,
-          153
+          250,
+          155
         ],
         "spec.solver.http01.ingress.podTemplate.spec": [
-          249,
-          158
+          251,
+          160
         ],
         "spec.solver.http01.ingress.podTemplate.spec.imagePullSecrets": [
           null,
-          250
+          252
         ]
       }
     },
@@ -3029,20 +3047,20 @@
       ],
       "descriptions": {
         "spec.solver.http01.gatewayHTTPRoute.parentRefs": [
-          251,
-          133
+          253,
+          136
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.group": [
-          252,
-          135
+          254,
+          137
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.kind": [
-          253,
-          243
+          255,
+          245
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.namespace": [
-          254,
-          244
+          256,
+          246
         ]
       }
     },
@@ -3056,16 +3074,16 @@
       },
       "descriptions": {
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.kind": [
-          255,
-          253
+          257,
+          255
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.port": [
           null,
-          245
+          247
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs.sectionName": [
-          256,
-          246
+          258,
+          248
         ]
       }
     },
@@ -3087,48 +3105,48 @@
       },
       "descriptions": {
         "spec.solver.dns01.route53.accessKeyID": [
-          257,
-          116
+          259,
+          119
         ],
         "spec.solver.dns01.route53.accessKeyIDSecretRef": [
           null,
-          117
+          120
         ],
         "spec.solver.dns01.route53.secretAccessKeySecretRef": [
-          258,
-          121
+          260,
+          124
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          259,
-          180
+          261,
+          182
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          260,
-          182
+          262,
+          184
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          259,
-          180
+          261,
+          182
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          260,
-          182
+          262,
+          184
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          259,
-          180
+          261,
+          182
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          260,
-          182
+          262,
+          184
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          259,
-          180
+          261,
+          182
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          260,
-          182
+          262,
+          184
         ]
       }
     },
@@ -3141,12 +3159,12 @@
       },
       "descriptions": {
         "spec.solver.http01.gatewayHTTPRoute.labels": [
-          261,
-          131
+          263,
+          134
         ],
         "spec.solver.http01.gatewayHTTPRoute.parentRefs": [
           null,
-          251
+          253
         ]
       }
     },
@@ -3167,39 +3185,39 @@
       "descriptions": {
         "spec.solver.dns01.azureDNS.environment": [
           null,
-          262
+          264
         ],
         "spec.solver.dns01.azureDNS.hostedZoneName": [
           null,
-          263
+          265
         ],
         "spec.solver.dns01.azureDNS.managedIdentity": [
           null,
-          230
+          232
         ],
         "spec.solver.dns01.azureDNS.resourceGroupName": [
           null,
-          264
+          266
         ],
         "spec.solver.dns01.azureDNS.subscriptionID": [
           null,
-          265
+          267
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          266,
-          259
+          268,
+          261
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          266,
-          259
+          268,
+          261
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          266,
-          259
+          268,
+          261
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          266,
-          259
+          268,
+          261
         ]
       }
     },
@@ -3210,12 +3228,12 @@
       ],
       "descriptions": {
         "spec.solver.http01.gatewayHTTPRoute.serviceType": [
-          267,
-          141
+          269,
+          143
         ],
         "spec.solver.http01.ingress.serviceType": [
-          267,
-          141
+          269,
+          143
         ]
       }
     },
@@ -3231,19 +3249,19 @@
       "descriptions": {
         "spec.solver.http01.gatewayHTTPRoute": [
           null,
-          129
+          132
         ],
         "spec.solver.http01.ingress.ingressTemplate": [
-          268,
-          149
+          270,
+          151
         ],
         "spec.solver.http01.ingress.podTemplate": [
-          269,
-          155
+          271,
+          157
         ],
         "spec.solver.http01.ingress.serviceType": [
-          270,
-          267
+          272,
+          269
         ]
       }
     },
@@ -3263,40 +3281,43 @@
       "descriptions": {
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
           null,
-          266
+          268
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          271,
-          260
+          273,
+          262
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
           null,
-          266
+          268
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          271,
-          260
+          273,
+          262
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
           null,
-          266
+          268
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          271,
-          260
+          273,
+          262
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
           null,
-          266
+          268
         ],
         "spec.solver.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          271,
-          260
+          273,
+          262
         ]
       }
     }
   },
   "texts": [
+    "Nameservers defines a list of DNS nameservers to use for DNS01 propagation\nchecks. Each entry must be in the format `<host>:<port>` for plain DNS,\nwhere host may be an IP address or hostname, or\n`https://<DoH RFC 8484 server address>` for DNS over HTTPS. If not set,\nthe controller's configured global DNS01 recursive nameservers are used.\nWhen specified, this overrides the global nameservers for this solver\nonly, and disables the authoritative nameserver check.",
+    "When solving an HTTP-01 challenge, cert-manager creates an HTTPRoute.\ncert-manager needs to know which parentRefs should be used when creating\nthe HTTPRoute. Usually, the parentRef references a Gateway. See:\nhttps://gateway-api.sigs.k8s.io/api-types/httproute/#attaching-to-gateways",
+    "When solving an HTTP-01 challenge, cert-manager creates an HTTPRoute.\ncert-manager needs to know which parentRefs should be used when creating\nthe HTTPRoute. Usually, the parentRef references a Gateway. See:\nhttps://gateway-api.sigs.k8s.io/reference/api-types/httproute/#attaching-to-gateways",
     "WaitInsteadOfSelfCheck, if set, skips cert-manager's self-check and\ninstead waits this long after presentation before asking the ACME server\nto validate the challenge.\n\nThis is an advanced escape hatch for environments where cert-manager's\nself-check cannot succeed from its own network or DNS viewpoint even\nthough the ACME server can still validate successfully, for example due\nto split-horizon DNS or NAT hairpinning.\n\nA value of 0 skips the self-check and asks the ACME server to validate\nimmediately after presentation, relying on the ACME server's own\nvalidation retries (RFC 8555 section 8.2) to succeed once the challenge\nhas propagated. A negative duration is rejected.\nValue must be in units accepted by Go time.ParseDuration https://golang.org/pkg/time/#ParseDuration,\nfor example `30s` or `2m`.",
     "presented will be set to true if the challenge values for this challenge\nare currently 'presented'.\nThis *does not* imply the self check is passing. Only that the values\nhave been 'submitted' for the appropriate challenge mechanism (i.e. the\nDNS01 TXT record has been presented, or the HTTP01 configuration has been\nconfigured).",
     "Presented is true once cert-manager has configured the solver resources\nneeded to expose this challenge's validation material.\nFor example, the DNS01 TXT record has been created, or the HTTP01 solver\nhas been configured to serve the challenge token.\nThis does not imply the self check is passing, that the ACME server has\nvalidated the challenge, or that cert-manager has already accepted the\nchallenge with the ACME server.",
@@ -3431,7 +3452,6 @@
     "Custom labels that will be applied to HTTPRoutes created by cert-manager while solving HTTP-01 challenges.",
     "Custom labels that will be applied to HTTPRoutes created by cert-manager\nwhile solving HTTP-01 challenges.",
     "When solving an HTTP-01 challenge, cert-manager creates an HTTPRoute. cert-manager needs to know which parentRefs should be used when creating the HTTPRoute. Usually, the parentRef references a Gateway. See: https://gateway-api.sigs.k8s.io/api-types/httproute/#attaching-to-gateways",
-    "When solving an HTTP-01 challenge, cert-manager creates an HTTPRoute.\ncert-manager needs to know which parentRefs should be used when creating\nthe HTTPRoute. Usually, the parentRef references a Gateway. See:\nhttps://gateway-api.sigs.k8s.io/api-types/httproute/#attaching-to-gateways",
     "Group is the group of the referent. When unspecified, \"gateway.networking.k8s.io\" is inferred. To set the core API group (such as for a \"Service\" kind referent), Group must be explicitly set to \"\" (empty string). \n Support: Core",
     "Kind is kind of the referent. \n There are two kinds of parent resources with \"Core\" support: \n * Gateway (Gateway conformance profile) * Service (Mesh conformance profile, experimental, ClusterIP Services only) \n Support for other resources is Implementation-Specific.",
     "Name is the name of the referent. \n Support: Core",

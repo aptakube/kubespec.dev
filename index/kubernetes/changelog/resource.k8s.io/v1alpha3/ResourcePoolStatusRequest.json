@@ -1,5 +1,188 @@
 {
   "versions": {
+    "v1.38.0": {
+      "descriptionChanged": [
+        "metadata",
+        "spec",
+        "spec.defaultPartitionTypeAttribute",
+        "spec.driver",
+        "spec.limit",
+        "spec.poolName",
+        "status",
+        "status.conditions",
+        "status.poolCount",
+        "status.pools",
+        "status.pools.allocatedDevices",
+        "status.pools.availableDevices",
+        "status.pools.driver",
+        "status.pools.generation",
+        "status.pools.nodeName",
+        "status.pools.partitionSummary",
+        "status.pools.partitionSummary.allocatable",
+        "status.pools.partitionSummary.attribute",
+        "status.pools.partitionSummary.total",
+        "status.pools.partitionSummary.type",
+        "status.pools.poolName",
+        "status.pools.resourceSliceCount",
+        "status.pools.shareableSummary",
+        "status.pools.shareableSummary.capacity",
+        "status.pools.shareableSummary.capacity.available",
+        "status.pools.shareableSummary.capacity.consumed",
+        "status.pools.shareableSummary.capacity.name",
+        "status.pools.shareableSummary.capacity.total",
+        "status.pools.shareableSummary.fullyAvailableDevices",
+        "status.pools.shareableSummary.partiallyAvailableDevices",
+        "status.pools.totalDevices",
+        "status.pools.unavailableDevices",
+        "status.pools.validationError"
+      ],
+      "optional": [
+        "status.conditions.message"
+      ],
+      "description": true,
+      "descriptions": {
+        "metadata": [
+          0,
+          1
+        ],
+        "spec": [
+          2,
+          3
+        ],
+        "spec.defaultPartitionTypeAttribute": [
+          4,
+          5
+        ],
+        "spec.driver": [
+          6,
+          7
+        ],
+        "spec.limit": [
+          8,
+          9
+        ],
+        "spec.poolName": [
+          10,
+          11
+        ],
+        "status": [
+          12,
+          13
+        ],
+        "status.conditions": [
+          14,
+          15
+        ],
+        "status.conditions.message": [
+          null,
+          16
+        ],
+        "status.poolCount": [
+          17,
+          18
+        ],
+        "status.pools": [
+          19,
+          20
+        ],
+        "status.pools.allocatedDevices": [
+          21,
+          22
+        ],
+        "status.pools.availableDevices": [
+          23,
+          24
+        ],
+        "status.pools.driver": [
+          25,
+          26
+        ],
+        "status.pools.generation": [
+          27,
+          28
+        ],
+        "status.pools.nodeName": [
+          29,
+          30
+        ],
+        "status.pools.partitionSummary": [
+          31,
+          32
+        ],
+        "status.pools.partitionSummary.allocatable": [
+          33,
+          34
+        ],
+        "status.pools.partitionSummary.attribute": [
+          35,
+          36
+        ],
+        "status.pools.partitionSummary.total": [
+          37,
+          38
+        ],
+        "status.pools.partitionSummary.type": [
+          39,
+          40
+        ],
+        "status.pools.poolName": [
+          41,
+          42
+        ],
+        "status.pools.resourceSliceCount": [
+          43,
+          44
+        ],
+        "status.pools.shareableSummary": [
+          45,
+          46
+        ],
+        "status.pools.shareableSummary.capacity": [
+          47,
+          48
+        ],
+        "status.pools.shareableSummary.capacity.available": [
+          49,
+          50
+        ],
+        "status.pools.shareableSummary.capacity.consumed": [
+          51,
+          52
+        ],
+        "status.pools.shareableSummary.capacity.name": [
+          53,
+          54
+        ],
+        "status.pools.shareableSummary.capacity.total": [
+          55,
+          56
+        ],
+        "status.pools.shareableSummary.fullyAvailableDevices": [
+          57,
+          58
+        ],
+        "status.pools.shareableSummary.partiallyAvailableDevices": [
+          59,
+          60
+        ],
+        "status.pools.totalDevices": [
+          61,
+          62
+        ],
+        "status.pools.unavailableDevices": [
+          63,
+          64
+        ],
+        "status.pools.validationError": [
+          65,
+          66
+        ],
+        "": [
+          67,
+          68
+        ]
+      }
+    },
     "v1.37.0": {
       "added": {
         "spec.defaultPartitionTypeAttribute": "string",
@@ -9,22 +192,88 @@
       "descriptions": {
         "spec.defaultPartitionTypeAttribute": [
           null,
-          0
+          4
         ],
         "status.pools.partitionSummary": [
           null,
-          1
+          31
         ],
         "status.pools.shareableSummary": [
           null,
-          2
+          45
         ]
       }
     }
   },
   "texts": [
+    "Standard object metadata",
+    "metadata is the standard object metadata.",
+    "Spec defines the filters for which pools to include in the status. The spec is immutable once created.",
+    "spec defines the filters for which pools to include in the status. The spec is immutable once created.",
     "DefaultPartitionTypeAttribute optionally names a device attribute (by its fully qualified name, e.g. \"gpu.example.com/profile\") to use as the default grouping attribute for partitionable devices whose slice has not declared one themselves.\n\nA slice's own PartitionTypeAttribute always takes precedence. This default applies only to devices whose slice does not declare one, so that a request can still get an accurate partitionSummary from a driver that has not been updated to declare it. When neither the slice nor this default names an attribute, a partitionable pool reports no partitionSummary.\n\nMust include the domain qualifier.",
+    "defaultPartitionTypeAttribute optionally names a device attribute (by its fully qualified name, e.g. \"gpu.example.com/profile\") to use as the default grouping attribute for partitionable devices whose slice has not declared one themselves.\n\nA slice's own PartitionTypeAttribute always takes precedence. This default applies only to devices whose slice does not declare one, so that a request can still get an accurate partitionSummary from a driver that has not been updated to declare it. When neither the slice nor this default names an attribute, a partitionable pool reports no partitionSummary.\n\nMust include the domain qualifier.",
+    "Driver specifies the DRA driver name to filter pools. Only pools from ResourceSlices with this driver will be included. Must be a DNS subdomain (e.g., \"gpu.example.com\").",
+    "driver specifies the DRA driver name to filter pools. Only pools from ResourceSlices with this driver will be included. Must be a DNS subdomain (e.g., \"gpu.example.com\").",
+    "Limit optionally specifies the maximum number of pools to return in the status. If more pools match the filter criteria, the response will be truncated (i.e., len(status.pools) < status.poolCount).\n\nDefault: 100 Minimum: 1 Maximum: 1000",
+    "limit optionally specifies the maximum number of pools to return in the status. If more pools match the filter criteria, the response will be truncated (i.e., len(status.pools) < status.poolCount).\n\nDefault: 100 Minimum: 1 Maximum: 1000",
+    "PoolName optionally filters to a specific pool name. If not specified, all pools from the specified driver are included. When specified, must be a non-empty valid resource pool name (DNS subdomains separated by \"/\").",
+    "poolName optionally filters to a specific pool name. If not specified, all pools from the specified driver are included. When specified, must be a non-empty valid resource pool name (DNS subdomains separated by \"/\").",
+    "Status is populated by the controller with the calculated pool status. When status is non-nil, the request is considered complete and the entire object becomes immutable.",
+    "status is populated by the controller with the calculated pool status. While pools are still being published, the controller may first set a status with only a WaitingForPools condition. Once status has a Complete or Failed condition, the entire object becomes immutable.",
+    "Conditions provide information about the state of the request. A condition with type=Complete or type=Failed will always be set when the status is populated.\n\nKnown condition types: - \"Complete\": True when the request has been processed successfully - \"Failed\": True when the request could not be processed",
+    "conditions provide information about the state of the request. The final status always has a condition with type=Complete or type=Failed. Before that, a status with only WaitingForPools=True may be set; its poolCount is 0 and pools is empty.\n\nKnown condition types: - \"Complete\": True when the request has been processed successfully - \"Failed\": True when the request could not be processed - \"WaitingForPools\": True while the controller waits for incomplete pools",
+    "message is a human readable message indicating details about the transition. This may be an empty string.",
+    "PoolCount is the total number of pools that matched the filter criteria, regardless of truncation. This helps users understand how many pools exist even when the response is truncated. A value of 0 means no pools matched the filter criteria.",
+    "poolCount is the total number of pools that matched the filter criteria, regardless of truncation. This helps users understand how many pools exist even when the response is truncated. A value of 0 means no pools matched the filter criteria.",
+    "Pools contains the first `spec.limit` matching pools, sorted by driver then pool name. If `len(pools) < poolCount`, the list was truncated. When omitted, no pools matched the request filters.",
+    "pools contains the first `spec.limit` matching pools, sorted by driver then pool name. If `len(pools) < poolCount`, the list was truncated. When omitted, no pools matched the request filters.",
+    "AllocatedDevices is the number of devices currently allocated to claims. A value of 0 means no devices are allocated. May be unset when validationError is set.",
+    "allocatedDevices is the number of devices currently allocated to claims. A value of 0 means no devices are allocated. May be unset when validationError is set.",
+    "AvailableDevices is the number of devices available for allocation. This equals TotalDevices - AllocatedDevices - UnavailableDevices. A value of 0 means no devices are currently available. May be unset when validationError is set.",
+    "availableDevices is the number of devices available for allocation. This equals TotalDevices - AllocatedDevices - UnavailableDevices. A value of 0 means no devices are currently available. May be unset when validationError is set.",
+    "Driver is the DRA driver name for this pool. Must be a DNS subdomain (e.g., \"gpu.example.com\").",
+    "driver is the DRA driver name for this pool. Must be a DNS subdomain (e.g., \"gpu.example.com\").",
+    "Generation is the pool generation observed across all ResourceSlices in this pool. Only the latest generation is reported. During a generation rollout, if not all slices at the latest generation have been published, the pool is included with a validationError and device counts unset.",
+    "generation is the pool generation observed across all ResourceSlices in this pool. Only the latest generation is reported. During a generation rollout, if not all slices at the latest generation have been published, the pool is included with a validationError and device counts unset.",
+    "NodeName is the node this pool is associated with. When omitted, the pool is not associated with a specific node. Must be a valid DNS subdomain name (RFC1123).",
+    "nodeName is the node this pool is associated with. When omitted, the pool is not associated with a specific node. Must be a valid DNS subdomain name (RFC1123).",
     "PartitionSummary reports allocatability per (attribute, partition type) for a partitionable pool that publishes SharedCounters. Each entry names the grouping attribute it was resolved from: the PartitionTypeAttribute declared by a device's own slice, or for devices whose slice declares none, the default named in the request. A pool that mixes partitions declared under different attributes reports each independently. When no slice declares an attribute and the request names no default, the pool reports no partition summary.",
-    "ShareableSummary reports aggregate capacity for a pool that contains devices with AllowMultipleAllocations. It is populated only when at least one device in the pool is shareable."
+    "partitionSummary reports allocatability per (attribute, partition type) for a partitionable pool that publishes SharedCounters. Each entry names the grouping attribute it was resolved from: the PartitionTypeAttribute declared by a device's own slice, or for devices whose slice declares none, the default named in the request. A pool that mixes partitions declared under different attributes reports each independently. When no slice declares an attribute and the request names no default, the pool reports no partition summary.",
+    "Allocatable is the number of additional devices of this partition type that could still be allocated given current shared-counter consumption.",
+    "allocatable is the number of additional devices of this partition type that could still be allocated given current shared-counter consumption.",
+    "Attribute is the fully qualified name of the device attribute whose value groups this entry. It is the PartitionTypeAttribute declared by the devices' own slice, or the default named in the request when their slice declares none.",
+    "attribute is the fully qualified name of the device attribute whose value groups this entry. It is the PartitionTypeAttribute declared by the devices' own slice, or the default named in the request when their slice declares none.",
+    "Total is the number of devices of this partition type in the pool.",
+    "total is the number of devices of this partition type in the pool.",
+    "Type is the partition type value (e.g. \"Full\" or \"Half\").",
+    "type is the partition type value (e.g. \"Full\" or \"Half\").",
+    "PoolName is the name of the pool. Must be a valid resource pool name (DNS subdomains separated by \"/\").",
+    "poolName is the name of the pool. Must be a valid resource pool name (DNS subdomains separated by \"/\").",
+    "ResourceSliceCount is the number of ResourceSlices that make up this pool. May be unset when validationError is set.",
+    "resourceSliceCount is the number of ResourceSlices that make up this pool. May be unset when validationError is set.",
+    "ShareableSummary reports aggregate capacity for a pool that contains devices with AllowMultipleAllocations. It is populated only when at least one device in the pool is shareable.",
+    "shareableSummary reports aggregate capacity for a pool that contains devices with AllowMultipleAllocations. It is populated only when at least one device in the pool is shareable.",
+    "Capacity reports aggregate total, consumed, and available amounts per shareable capacity key across the pool.",
+    "capacity reports aggregate total, consumed, and available amounts per shareable capacity key across the pool.",
+    "Available is Total minus Consumed, never negative.",
+    "available is Total minus Consumed, never negative.",
+    "Consumed is the amount drawn by current allocations.",
+    "consumed is the amount drawn by current allocations.",
+    "Name is the capacity name.",
+    "name is the capacity name.",
+    "Total is the sum of this capacity across shareable devices in the pool.",
+    "total is the sum of this capacity across shareable devices in the pool.",
+    "FullyAvailableDevices is the number of shareable devices with no capacity consumed.",
+    "fullyAvailableDevices is the number of shareable devices with no allocation other than for admin access.",
+    "PartiallyAvailableDevices is the number of shareable devices with some but not all capacity consumed.",
+    "partiallyAvailableDevices is the number of shareable devices with at least one allocation other than for admin access, regardless of remaining capacity.",
+    "TotalDevices is the total number of devices in the pool across all slices. A value of 0 means the pool has no devices. May be unset when validationError is set.",
+    "totalDevices is the total number of devices in the pool across all slices. A value of 0 means the pool has no devices. May be unset when validationError is set.",
+    "UnavailableDevices is the number of devices that are not available due to taints or other conditions, but are not allocated. A value of 0 means all unallocated devices are available. May be unset when validationError is set.",
+    "unavailableDevices is the number of devices that are not available due to taints or other conditions, but are not allocated. A value of 0 means all unallocated devices are available. May be unset when validationError is set.",
+    "ValidationError is set when the pool's data could not be fully validated (e.g., incomplete slice publication). When set, device count fields and ResourceSliceCount may be unset.",
+    "validationError is set when the pool's data could not be fully validated (e.g., incomplete slice publication). When set, device count fields and ResourceSliceCount may be unset.",
+    "ResourcePoolStatusRequest triggers a one-time calculation of resource pool status based on the provided filters. Once status is set, the request is considered complete and will not be reprocessed. Users should delete and recreate requests to get updated information.",
+    "ResourcePoolStatusRequest triggers a one-time calculation of resource pool status based on the provided filters. Once status has a Complete or Failed condition, the request will not be reprocessed. Users should delete and recreate requests to get updated information."
   ]
 }

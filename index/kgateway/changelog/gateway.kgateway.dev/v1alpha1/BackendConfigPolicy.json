@@ -1,5 +1,31 @@
 {
   "versions": {
+    "v2.5.3": {
+      "descriptionChanged": [
+        "spec.tls.insecureSkipVerify",
+        "spec.tls.sni",
+        "spec.tls.verifySubjectAltNames",
+        "spec.tls.wellKnownCACertificates"
+      ],
+      "descriptions": {
+        "spec.tls.insecureSkipVerify": [
+          0,
+          1
+        ],
+        "spec.tls.sni": [
+          2,
+          3
+        ],
+        "spec.tls.verifySubjectAltNames": [
+          4,
+          5
+        ],
+        "spec.tls.wellKnownCACertificates": [
+          6,
+          7
+        ]
+      }
+    },
     "v2.5.2": {
       "descriptionChanged": [
         "spec.http2ProtocolOptions.initialConnectionWindowSize",
@@ -7,12 +33,12 @@
       ],
       "descriptions": {
         "spec.http2ProtocolOptions.initialConnectionWindowSize": [
-          0,
-          1
+          8,
+          9
         ],
         "spec.http2ProtocolOptions.initialStreamWindowSize": [
-          2,
-          3
+          10,
+          11
         ]
       }
     },
@@ -29,36 +55,36 @@
       ],
       "descriptions": {
         "spec.commonHttpProtocolOptions.maxHeadersCount": [
-          4,
-          5
-        ],
-        "spec.connectTimeout": [
-          6,
-          7
-        ],
-        "spec.dns.refreshRate": [
-          8,
-          9
-        ],
-        "spec.healthCheck.interval": [
-          10,
-          11
-        ],
-        "spec.healthCheck.timeout": [
           12,
           13
         ],
-        "spec.loadBalancer.leastRequest.choiceCount": [
+        "spec.connectTimeout": [
           14,
           15
         ],
-        "spec.loadBalancer.ringHash.maximumRingSize": [
+        "spec.dns.refreshRate": [
           16,
           17
         ],
-        "spec.loadBalancer.ringHash.minimumRingSize": [
+        "spec.healthCheck.interval": [
           18,
           19
+        ],
+        "spec.healthCheck.timeout": [
+          20,
+          21
+        ],
+        "spec.loadBalancer.leastRequest.choiceCount": [
+          22,
+          23
+        ],
+        "spec.loadBalancer.ringHash.maximumRingSize": [
+          24,
+          25
+        ],
+        "spec.loadBalancer.ringHash.minimumRingSize": [
+          26,
+          27
         ]
       }
     },
@@ -81,72 +107,118 @@
         "spec.http2ProtocolOptions",
         "spec.http2ProtocolOptions.initialConnectionWindowSize",
         "spec.http2ProtocolOptions.initialStreamWindowSize",
-        "spec.tls"
+        "spec.tls",
+        "spec.tls.insecureSkipVerify",
+        "spec.tls.sni",
+        "spec.tls.verifySubjectAltNames",
+        "spec.tls.wellKnownCACertificates"
       ],
       "descriptions": {
         "spec.commonHttpProtocolOptions.maxConnectionDuration": [
           null,
-          20
+          28
         ],
         "spec.commonHttpProtocolOptions.maxHeadersCount": [
-          21,
-          4
+          29,
+          12
         ],
         "spec.dns.lookupFamily": [
           null,
-          22
+          30
         ],
         "spec.healthCheck.interval": [
-          23,
-          10
+          31,
+          18
         ],
         "spec.healthCheck.noTrafficInterval": [
           null,
-          24
-        ],
-        "spec.http2ProtocolOptions": [
-          25,
-          26
-        ],
-        "spec.http2ProtocolOptions.initialConnectionWindowSize": [
-          1,
-          0
-        ],
-        "spec.http2ProtocolOptions.initialStreamWindowSize": [
-          3,
-          2
-        ],
-        "spec.outlierDetection.consecutiveGatewayFailure": [
-          null,
-          27
-        ],
-        "spec.outlierDetection.consecutiveLocalOriginFailure": [
-          null,
-          28
-        ],
-        "spec.outlierDetection.enforcingConsecutive5xx": [
-          null,
-          29
-        ],
-        "spec.outlierDetection.enforcingConsecutiveLocalOriginFailure": [
-          null,
-          30
-        ],
-        "spec.outlierDetection.splitExternalLocalOriginErrors": [
-          null,
-          31
-        ],
-        "spec.sessionPersistence": [
-          null,
           32
         ],
-        "spec.tls": [
+        "spec.http2ProtocolOptions": [
           33,
           34
         ],
-        "spec.tunnel": [
+        "spec.http2ProtocolOptions.initialConnectionWindowSize": [
+          9,
+          8
+        ],
+        "spec.http2ProtocolOptions.initialStreamWindowSize": [
+          11,
+          10
+        ],
+        "spec.outlierDetection.consecutiveGatewayFailure": [
           null,
           35
+        ],
+        "spec.outlierDetection.consecutiveLocalOriginFailure": [
+          null,
+          36
+        ],
+        "spec.outlierDetection.enforcingConsecutive5xx": [
+          null,
+          37
+        ],
+        "spec.outlierDetection.enforcingConsecutiveLocalOriginFailure": [
+          null,
+          38
+        ],
+        "spec.outlierDetection.splitExternalLocalOriginErrors": [
+          null,
+          39
+        ],
+        "spec.sessionPersistence": [
+          null,
+          40
+        ],
+        "spec.tls": [
+          41,
+          42
+        ],
+        "spec.tls.insecureSkipVerify": [
+          1,
+          0
+        ],
+        "spec.tls.sni": [
+          3,
+          2
+        ],
+        "spec.tls.verifySubjectAltNames": [
+          5,
+          4
+        ],
+        "spec.tls.wellKnownCACertificates": [
+          7,
+          6
+        ],
+        "spec.tunnel": [
+          null,
+          43
+        ]
+      }
+    },
+    "v2.4.9": {
+      "descriptionChanged": [
+        "spec.tls.insecureSkipVerify",
+        "spec.tls.sni",
+        "spec.tls.verifySubjectAltNames",
+        "spec.tls.wellKnownCACertificates"
+      ],
+      "descriptions": {
+        "spec.tls.insecureSkipVerify": [
+          0,
+          1
+        ],
+        "spec.tls.sni": [
+          2,
+          3
+        ],
+        "spec.tls.verifySubjectAltNames": [
+          4,
+          5
+        ],
+        "spec.tls.wellKnownCACertificates": [
+          6,
+          7
         ]
       }
     },
@@ -157,12 +229,12 @@
       ],
       "descriptions": {
         "spec.http2ProtocolOptions.initialConnectionWindowSize": [
-          0,
-          1
+          8,
+          9
         ],
         "spec.http2ProtocolOptions.initialStreamWindowSize": [
-          2,
-          3
+          10,
+          11
         ]
       }
     },
@@ -175,11 +247,11 @@
       "descriptions": {
         "spec.http2ProtocolOptions.connectionKeepalive": [
           null,
-          36
+          44
         ],
         "spec.loadBalancer.zoneAware": [
           null,
-          37
+          45
         ]
       }
     },
@@ -195,19 +267,19 @@
       "descriptions": {
         "spec.circuitBreakers.trackRemaining": [
           null,
-          38
+          46
         ],
         "spec.dns": [
           null,
-          39
+          47
         ],
         "spec.http2ProtocolOptions.maxConcurrentStreams": [
-          40,
-          41
+          48,
+          49
         ],
         "spec.upstreamProxyProtocol": [
           null,
-          42
+          50
         ]
       }
     },
@@ -349,516 +421,524 @@
       "descriptions": {
         "apiVersion": [
           null,
-          43
+          51
         ],
         "kind": [
           null,
-          44
+          52
         ],
         "spec": [
           null,
-          45
+          53
         ],
         "spec.circuitBreakers": [
           null,
-          46
+          54
         ],
         "spec.commonHttpProtocolOptions": [
           null,
-          47
+          55
         ],
         "spec.commonHttpProtocolOptions.idleTimeout": [
           null,
-          48
+          56
         ],
         "spec.commonHttpProtocolOptions.maxHeadersCount": [
           null,
-          21
+          29
         ],
         "spec.commonHttpProtocolOptions.maxRequestsPerConnection": [
           null,
-          49
+          57
         ],
         "spec.commonHttpProtocolOptions.maxStreamDuration": [
           null,
-          50
+          58
         ],
         "spec.connectTimeout": [
           null,
-          6
+          14
         ],
         "spec.healthCheck": [
           null,
-          51
+          59
         ],
         "spec.healthCheck.grpc": [
           null,
-          52
+          60
         ],
         "spec.healthCheck.grpc.authority": [
           null,
-          53
+          61
         ],
         "spec.healthCheck.grpc.serviceName": [
           null,
-          54
+          62
         ],
         "spec.healthCheck.healthyThreshold": [
           null,
-          55
+          63
         ],
         "spec.healthCheck.http": [
           null,
-          56
+          64
         ],
         "spec.healthCheck.http.host": [
           null,
-          57
+          65
         ],
         "spec.healthCheck.http.method": [
           null,
-          58
+          66
         ],
         "spec.healthCheck.http.path": [
           null,
-          59
+          67
         ],
         "spec.healthCheck.interval": [
           null,
-          23
+          31
         ],
         "spec.healthCheck.timeout": [
           null,
-          12
+          20
         ],
         "spec.healthCheck.unhealthyThreshold": [
           null,
-          60
+          68
         ],
         "spec.http1ProtocolOptions": [
           null,
-          61
+          69
         ],
         "spec.http1ProtocolOptions.enableTrailers": [
           null,
-          62
+          70
         ],
         "spec.http1ProtocolOptions.overrideStreamErrorOnInvalidHttpMessage": [
           null,
-          63
+          71
         ],
         "spec.http1ProtocolOptions.preserveHttp1HeaderCase": [
           null,
-          64
+          72
         ],
         "spec.http2ProtocolOptions": [
           null,
-          25
+          33
         ],
         "spec.http2ProtocolOptions.initialConnectionWindowSize": [
           null,
-          0
+          8
         ],
         "spec.http2ProtocolOptions.initialStreamWindowSize": [
           null,
-          2
+          10
         ],
         "spec.http2ProtocolOptions.maxConcurrentStreams": [
           null,
-          40
+          48
         ],
         "spec.http2ProtocolOptions.overrideStreamErrorOnInvalidHttpMessage": [
           null,
-          65
+          73
         ],
         "spec.loadBalancer": [
           null,
-          66
+          74
         ],
         "spec.loadBalancer.closeConnectionsOnHostSetChange": [
           null,
-          67
+          75
         ],
         "spec.loadBalancer.healthyPanicThreshold": [
           null,
-          68
+          76
         ],
         "spec.loadBalancer.leastRequest": [
           null,
-          69
+          77
         ],
         "spec.loadBalancer.leastRequest.choiceCount": [
           null,
-          14
+          22
         ],
         "spec.loadBalancer.leastRequest.slowStart": [
           null,
-          70
+          78
         ],
         "spec.loadBalancer.leastRequest.slowStart.aggression": [
           null,
-          71
+          79
         ],
         "spec.loadBalancer.leastRequest.slowStart.minWeightPercent": [
           null,
-          72
+          80
         ],
         "spec.loadBalancer.leastRequest.slowStart.window": [
           null,
-          73
+          81
         ],
         "spec.loadBalancer.localityType": [
           null,
-          74
+          82
         ],
         "spec.loadBalancer.maglev": [
           null,
-          75
+          83
         ],
         "spec.loadBalancer.maglev.hashPolicies": [
           null,
-          76
+          84
         ],
         "spec.loadBalancer.maglev.hashPolicies.cookie": [
           null,
-          77
+          85
         ],
         "spec.loadBalancer.maglev.hashPolicies.cookie.httpOnly": [
           null,
-          78
+          86
         ],
         "spec.loadBalancer.maglev.hashPolicies.cookie.name": [
           null,
-          79
+          87
         ],
         "spec.loadBalancer.maglev.hashPolicies.cookie.path": [
           null,
-          80
+          88
         ],
         "spec.loadBalancer.maglev.hashPolicies.cookie.sameSite": [
           null,
-          81
+          89
         ],
         "spec.loadBalancer.maglev.hashPolicies.cookie.secure": [
           null,
-          82
+          90
         ],
         "spec.loadBalancer.maglev.hashPolicies.cookie.ttl": [
           null,
-          83
+          91
         ],
         "spec.loadBalancer.maglev.hashPolicies.header": [
           null,
-          84
+          92
         ],
         "spec.loadBalancer.maglev.hashPolicies.header.name": [
           null,
-          85
+          93
         ],
         "spec.loadBalancer.maglev.hashPolicies.sourceIP": [
           null,
-          86
+          94
         ],
         "spec.loadBalancer.maglev.hashPolicies.terminal": [
           null,
-          87
+          95
         ],
         "spec.loadBalancer.maglev.useHostnameForHashing": [
           null,
-          88
+          96
         ],
         "spec.loadBalancer.random": [
           null,
-          89
+          97
         ],
         "spec.loadBalancer.ringHash": [
           null,
-          90
+          98
         ],
         "spec.loadBalancer.ringHash.hashPolicies": [
           null,
-          76
+          84
         ],
         "spec.loadBalancer.ringHash.hashPolicies.cookie": [
           null,
-          77
+          85
         ],
         "spec.loadBalancer.ringHash.hashPolicies.cookie.httpOnly": [
           null,
-          78
+          86
         ],
         "spec.loadBalancer.ringHash.hashPolicies.cookie.name": [
           null,
-          79
+          87
         ],
         "spec.loadBalancer.ringHash.hashPolicies.cookie.path": [
           null,
-          80
+          88
         ],
         "spec.loadBalancer.ringHash.hashPolicies.cookie.sameSite": [
           null,
-          81
+          89
         ],
         "spec.loadBalancer.ringHash.hashPolicies.cookie.secure": [
           null,
-          82
+          90
         ],
         "spec.loadBalancer.ringHash.hashPolicies.cookie.ttl": [
           null,
-          83
+          91
         ],
         "spec.loadBalancer.ringHash.hashPolicies.header": [
           null,
-          84
+          92
         ],
         "spec.loadBalancer.ringHash.hashPolicies.header.name": [
           null,
-          85
+          93
         ],
         "spec.loadBalancer.ringHash.hashPolicies.sourceIP": [
           null,
-          86
+          94
         ],
         "spec.loadBalancer.ringHash.hashPolicies.terminal": [
           null,
-          87
+          95
         ],
         "spec.loadBalancer.ringHash.maximumRingSize": [
           null,
-          16
+          24
         ],
         "spec.loadBalancer.ringHash.minimumRingSize": [
           null,
-          18
+          26
         ],
         "spec.loadBalancer.ringHash.useHostnameForHashing": [
           null,
-          88
+          96
         ],
         "spec.loadBalancer.roundRobin": [
           null,
-          91
+          99
         ],
         "spec.loadBalancer.roundRobin.slowStart": [
           null,
-          70
+          78
         ],
         "spec.loadBalancer.roundRobin.slowStart.aggression": [
           null,
-          71
+          79
         ],
         "spec.loadBalancer.roundRobin.slowStart.minWeightPercent": [
           null,
-          72
+          80
         ],
         "spec.loadBalancer.roundRobin.slowStart.window": [
           null,
-          73
+          81
         ],
         "spec.loadBalancer.updateMergeWindow": [
           null,
-          92
+          100
         ],
         "spec.outlierDetection": [
           null,
-          93
+          101
         ],
         "spec.outlierDetection.baseEjectionTime": [
           null,
-          94
+          102
         ],
         "spec.outlierDetection.consecutive5xx": [
           null,
-          95
+          103
         ],
         "spec.outlierDetection.interval": [
           null,
-          96
+          104
         ],
         "spec.outlierDetection.maxEjectionPercent": [
           null,
-          97
+          105
         ],
         "spec.perConnectionBufferLimitBytes": [
           null,
-          98
+          106
         ],
         "spec.targetRefs": [
           null,
-          99
+          107
         ],
         "spec.targetRefs.group": [
           null,
-          100
+          108
         ],
         "spec.targetRefs.kind": [
           null,
-          101
+          109
         ],
         "spec.targetRefs.name": [
           null,
-          102
+          110
         ],
         "spec.targetSelectors": [
           null,
-          103
+          111
         ],
         "spec.targetSelectors.group": [
           null,
-          100
+          108
         ],
         "spec.targetSelectors.kind": [
           null,
-          101
+          109
         ],
         "spec.targetSelectors.matchLabels": [
           null,
-          104
+          112
         ],
         "spec.tcpKeepalive": [
           null,
-          105
+          113
         ],
         "spec.tcpKeepalive.keepAliveInterval": [
           null,
-          106
+          114
         ],
         "spec.tcpKeepalive.keepAliveProbes": [
           null,
-          107
+          115
         ],
         "spec.tcpKeepalive.keepAliveTime": [
           null,
-          108
+          116
         ],
         "spec.tls": [
           null,
-          33
+          41
         ],
         "spec.tls.allowRenegotiation": [
           null,
-          109
+          117
         ],
         "spec.tls.alpnProtocols": [
           null,
-          110
+          118
         ],
         "spec.tls.files": [
           null,
-          111
+          119
         ],
         "spec.tls.insecureSkipVerify": [
           null,
-          112
+          0
         ],
         "spec.tls.parameters": [
           null,
-          113
+          120
         ],
         "spec.tls.parameters.maxVersion": [
           null,
-          114
+          121
         ],
         "spec.tls.parameters.minVersion": [
           null,
-          115
+          122
         ],
         "spec.tls.secretRef": [
           null,
-          116
+          123
         ],
         "spec.tls.secretRef.name": [
           null,
-          117
+          124
         ],
         "spec.tls.simpleTLS": [
           null,
-          118
+          125
         ],
         "spec.tls.sni": [
           null,
-          119
+          2
         ],
         "spec.tls.verifySubjectAltNames": [
           null,
-          120
+          4
         ],
         "spec.tls.wellKnownCACertificates": [
           null,
-          121
+          6
         ],
         "status": [
           null,
-          122
+          126
         ],
         "status.ancestors": [
           null,
-          123
+          127
         ],
         "status.ancestors.ancestorRef": [
           null,
-          124
+          128
         ],
         "status.ancestors.ancestorRef.group": [
           null,
-          125
+          129
         ],
         "status.ancestors.ancestorRef.kind": [
           null,
-          126
+          130
         ],
         "status.ancestors.ancestorRef.name": [
           null,
-          127
+          131
         ],
         "status.ancestors.ancestorRef.namespace": [
           null,
-          128
+          132
         ],
         "status.ancestors.ancestorRef.port": [
           null,
-          129
+          133
         ],
         "status.ancestors.ancestorRef.sectionName": [
           null,
-          130
+          134
         ],
         "status.ancestors.conditions": [
           null,
-          131
+          135
         ],
         "status.ancestors.conditions.lastTransitionTime": [
           null,
-          132
+          136
         ],
         "status.ancestors.conditions.message": [
           null,
-          133
+          137
         ],
         "status.ancestors.conditions.observedGeneration": [
           null,
-          134
+          138
         ],
         "status.ancestors.conditions.reason": [
           null,
-          135
+          139
         ],
         "status.ancestors.conditions.status": [
           null,
-          136
+          140
         ],
         "status.ancestors.conditions.type": [
           null,
-          137
+          141
         ],
         "status.ancestors.controllerName": [
           null,
-          138
+          142
         ]
       }
     }
   },
   "texts": [
+    "InsecureSkipVerify originates TLS but skips verification of the backend's certificate.\nWARNING: This is an insecure option that should only be used if the risks are understood.",
+    "InsecureSkipVerify originates TLS but skips verification of the backend's certificate.\nIt can only be set to true; leave it unset to verify the backend's certificate.\nWARNING: This is an insecure option that should only be used if the risks are understood.",
+    "The SNI domains that should be considered for TLS connection",
+    "Sni is the server name sent in the TLS handshake (Server Name Indication).\nWhen wellKnownCACertificates is System and verifySubjectAltNames is empty,\nthe backend's certificate must also be valid for this name.\nFor dynamic forward proxy backends, the request's host is sent and checked instead.",
+    "Verify that the Subject Alternative Name in the peer certificate is one of the specified values.\nnote that a root_ca must be provided if this option is used.",
+    "Verify that the Subject Alternative Name in the peer certificate is one of the specified values.\nWhen using secretRef or files, a root CA (ca.crt or rootCA) must be provided if this option is used.\nWhen validating against the system CA certificates and this is empty, the certificate must be valid for sni.",
+    "WellKnownCACertificates specifies whether to use a well-known set of CA\ncertificates for validating the backend's certificate chain. Currently,\nonly the system certificate pool is supported via SDS.",
+    "WellKnownCACertificates specifies whether to use a well-known set of CA\ncertificates for validating the backend's certificate chain. Currently,\nonly the system certificate pool is supported via SDS.\nWhen sni is set and verifySubjectAltNames is empty, the certificate must also\nbe valid for the sni.\nWARNING: If neither sni nor verifySubjectAltNames is set, only the certificate\nchain is checked, so any certificate issued by a publicly trusted CA is accepted,\nwhatever name it was issued for. Dynamic forward proxy backends are the exception:\nthey always check the certificate against the request's host.",
     "InitialConnectionWindowSize is similar to InitialStreamWindowSize, but for the connection level.\nSame range and default value as InitialStreamWindowSize.\nValues can be specified with units like \"64Ki\".",
     "InitialConnectionWindowSize is similar to InitialStreamWindowSize, but for the connection level.\nSame range as InitialStreamWindowSize. Defaults to 25165824 (24 * 1024 * 1024).\nValues can be specified with units like \"64Ki\".",
     "InitialStreamWindowSize is the initial window size for the stream.\nValid values range from 65535 (2^16 - 1, HTTP/2 default) to 2147483647 (2^31 - 1, HTTP/2 maximum).\nDefaults to 268435456 (256 * 1024 * 1024).\nValues can be specified with units like \"64Ki\".",
@@ -971,16 +1051,12 @@
     "Allow Tls renegotiation, the default value is false.\nTLS renegotiation is considered insecure and shouldn't be used unless absolutely necessary.",
     "Set Application Level Protocol Negotiation\nIf empty, defaults to [\"h2\", \"http/1.1\"].",
     "File paths to certificates local to the proxy.",
-    "InsecureSkipVerify originates TLS but skips verification of the backend's certificate.\nWARNING: This is an insecure option that should only be used if the risks are understood.",
     "General TLS parameters. See the [envoy docs](https://www.envoyproxy.io/docs/envoy/latest/api-v3/extensions/transport_sockets/tls/v3/common.proto#extensions-transport-sockets-tls-v3-tlsparameters)\nfor more information on the meaning of these values.",
     "Maximum TLS version.",
     "Minimum TLS version.",
     "Reference to the TLS secret containing the certificate, key, and optionally the root CA.",
     "Name of the referent.\nThis field is effectively required, but due to backwards compatibility is\nallowed to be empty. Instances of this type with an empty value here are\nalmost certainly wrong.\nMore info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names",
     "If the TLS config has the tls cert and key provided, kgateway uses it to perform mTLS by default.\nSet simpleTLS to true to disable mTLS in favor of server-only TLS (one-way TLS), even if kgateway has the client cert.\nIf unset, defaults to false.",
-    "The SNI domains that should be considered for TLS connection",
-    "Verify that the Subject Alternative Name in the peer certificate is one of the specified values.\nnote that a root_ca must be provided if this option is used.",
-    "WellKnownCACertificates specifies whether to use a well-known set of CA\ncertificates for validating the backend's certificate chain. Currently,\nonly the system certificate pool is supported via SDS.",
     "PolicyStatus defines the common attributes that all Policies should include within\ntheir status.",
     "Ancestors is a list of ancestor resources (usually Gateways) that are\nassociated with the policy, and the status of the policy with respect to\neach ancestor. When this policy attaches to a parent, the controller that\nmanages the parent and the ancestors MUST add an entry to this list when\nthe controller first sees the policy and SHOULD update the entry as\nappropriate when the relevant ancestor is modified.\n\nNote that choosing the relevant ancestor is left to the Policy designers;\nan important part of Policy design is designing the right object level at\nwhich to namespace this status.\n\nNote also that implementations MUST ONLY populate ancestor status for\nthe Ancestor resources they are responsible for. Implementations MUST\nuse the ControllerName field to uniquely identify the entries in this list\nthat they are responsible for.\n\nNote that to achieve this, the list of PolicyAncestorStatus structs\nMUST be treated as a map with a composite key, made up of the AncestorRef\nand ControllerName fields combined.\n\nA maximum of 16 ancestors will be represented in this list. An empty list\nmeans the Policy is not relevant for any ancestors.\n\nIf this slice is full, implementations MUST NOT add further entries.\nInstead they MUST consider the policy unimplementable and signal that\non any related resources such as the ancestor that would be referenced\nhere. For example, if this list was full on BackendTLSPolicy, no\nadditional Gateways would be able to reference the Service targeted by\nthe BackendTLSPolicy.",
     "AncestorRef corresponds with a ParentRef in the spec that this\nPolicyAncestorStatus struct describes the status of.",

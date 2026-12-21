@@ -1,5 +1,16 @@
 {
   "versions": {
+    "v1.38.0": {
+      "optional": [
+        "status.conditions.message"
+      ],
+      "descriptions": {
+        "status.conditions.message": [
+          null,
+          0
+        ]
+      }
+    },
     "v1.37.0": {
       "descriptionChanged": [
         "metadata",
@@ -7,17 +18,18 @@
       ],
       "descriptions": {
         "metadata": [
-          0,
-          1
+          1,
+          2
         ],
         "spec.cidrs": [
-          2,
-          3
+          3,
+          4
         ]
       }
     }
   },
   "texts": [
+    "message is a human readable message indicating details about the transition. This may be an empty string.",
     "Standard object's metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "metadata is the standard object metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "CIDRs defines the IP blocks in CIDR notation (e.g. \"192.168.0.0/24\" or \"2001:db8::/64\") from which to assign service cluster IPs. Max of two CIDRs is allowed, one of each IP family. This field is immutable.",

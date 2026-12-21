@@ -1,5 +1,53 @@
 {
   "versions": {
+    "v1.38.0": {
+      "descriptionChanged": [
+        "spec.defaultBackend.resource.apiGroup",
+        "spec.defaultBackend.resource.kind",
+        "spec.defaultBackend.resource.name",
+        "spec.rules.http.paths.backend.resource.apiGroup",
+        "spec.rules.http.paths.backend.resource.kind",
+        "spec.rules.http.paths.backend.resource.name"
+      ],
+      "optional": [
+        "status.loadBalancer.ingress.ports.port",
+        "status.loadBalancer.ingress.ports.protocol"
+      ],
+      "descriptions": {
+        "spec.defaultBackend.resource.apiGroup": [
+          0,
+          1
+        ],
+        "spec.defaultBackend.resource.kind": [
+          2,
+          3
+        ],
+        "spec.defaultBackend.resource.name": [
+          4,
+          5
+        ],
+        "spec.rules.http.paths.backend.resource.apiGroup": [
+          0,
+          1
+        ],
+        "spec.rules.http.paths.backend.resource.kind": [
+          2,
+          3
+        ],
+        "spec.rules.http.paths.backend.resource.name": [
+          4,
+          5
+        ],
+        "status.loadBalancer.ingress.ports.port": [
+          null,
+          6
+        ],
+        "status.loadBalancer.ingress.ports.protocol": [
+          null,
+          7
+        ]
+      }
+    },
     "v1.37.0": {
       "descriptionChanged": [
         "metadata",
@@ -7,12 +55,12 @@
       ],
       "descriptions": {
         "metadata": [
-          0,
-          1
+          8,
+          9
         ],
         "spec.rules.http": [
-          2,
-          3
+          10,
+          11
         ]
       }
     },
@@ -61,164 +109,164 @@
       ],
       "descriptions": {
         "metadata.annotations": [
-          4,
-          5
-        ],
-        "metadata.labels": [
-          6,
-          7
-        ],
-        "metadata.name": [
-          8,
-          9
-        ],
-        "metadata.namespace": [
-          10,
-          11
-        ],
-        "metadata.ownerReferences.name": [
           12,
           13
         ],
-        "metadata.ownerReferences.uid": [
+        "metadata.labels": [
           14,
           15
         ],
-        "metadata.uid": [
+        "metadata.name": [
           16,
           17
         ],
-        "spec": [
+        "metadata.namespace": [
           18,
           19
         ],
-        "spec.defaultBackend": [
+        "metadata.ownerReferences.name": [
           20,
           21
         ],
-        "spec.defaultBackend.resource": [
+        "metadata.ownerReferences.uid": [
           22,
           23
         ],
-        "spec.defaultBackend.service": [
+        "metadata.uid": [
           24,
           25
         ],
-        "spec.defaultBackend.service.name": [
+        "spec": [
           26,
           27
         ],
-        "spec.defaultBackend.service.port": [
+        "spec.defaultBackend": [
           28,
           29
         ],
-        "spec.defaultBackend.service.port.name": [
+        "spec.defaultBackend.resource": [
           30,
           31
         ],
-        "spec.defaultBackend.service.port.number": [
+        "spec.defaultBackend.service": [
           32,
           33
         ],
-        "spec.ingressClassName": [
+        "spec.defaultBackend.service.name": [
           34,
           35
         ],
-        "spec.rules": [
+        "spec.defaultBackend.service.port": [
           36,
           37
         ],
-        "spec.rules.host": [
+        "spec.defaultBackend.service.port.name": [
           38,
           39
         ],
-        "spec.rules.http.paths": [
+        "spec.defaultBackend.service.port.number": [
           40,
           41
         ],
-        "spec.rules.http.paths.backend": [
+        "spec.ingressClassName": [
           42,
           43
         ],
-        "spec.rules.http.paths.backend.resource": [
-          22,
-          23
-        ],
-        "spec.rules.http.paths.backend.service": [
-          24,
-          25
-        ],
-        "spec.rules.http.paths.backend.service.name": [
-          26,
-          27
-        ],
-        "spec.rules.http.paths.backend.service.port": [
-          28,
-          29
-        ],
-        "spec.rules.http.paths.backend.service.port.name": [
-          30,
-          31
-        ],
-        "spec.rules.http.paths.backend.service.port.number": [
-          32,
-          33
-        ],
-        "spec.rules.http.paths.path": [
+        "spec.rules": [
           44,
           45
         ],
-        "spec.rules.http.paths.pathType": [
+        "spec.rules.host": [
           46,
           47
         ],
-        "spec.tls": [
+        "spec.rules.http.paths": [
           48,
           49
         ],
-        "spec.tls.hosts": [
+        "spec.rules.http.paths.backend": [
           50,
           51
         ],
-        "spec.tls.secretName": [
+        "spec.rules.http.paths.backend.resource": [
+          30,
+          31
+        ],
+        "spec.rules.http.paths.backend.service": [
+          32,
+          33
+        ],
+        "spec.rules.http.paths.backend.service.name": [
+          34,
+          35
+        ],
+        "spec.rules.http.paths.backend.service.port": [
+          36,
+          37
+        ],
+        "spec.rules.http.paths.backend.service.port.name": [
+          38,
+          39
+        ],
+        "spec.rules.http.paths.backend.service.port.number": [
+          40,
+          41
+        ],
+        "spec.rules.http.paths.path": [
           52,
           53
         ],
-        "status": [
+        "spec.rules.http.paths.pathType": [
           54,
           55
         ],
-        "status.loadBalancer": [
+        "spec.tls": [
           56,
           57
         ],
-        "status.loadBalancer.ingress": [
+        "spec.tls.hosts": [
           58,
           59
         ],
-        "status.loadBalancer.ingress.hostname": [
+        "spec.tls.secretName": [
           60,
           61
         ],
-        "status.loadBalancer.ingress.ip": [
+        "status": [
           62,
           63
         ],
-        "status.loadBalancer.ingress.ports": [
+        "status.loadBalancer": [
           64,
           65
         ],
-        "status.loadBalancer.ingress.ports.error": [
+        "status.loadBalancer.ingress": [
           66,
           67
         ],
-        "status.loadBalancer.ingress.ports.port": [
+        "status.loadBalancer.ingress.hostname": [
           68,
           69
         ],
-        "status.loadBalancer.ingress.ports.protocol": [
+        "status.loadBalancer.ingress.ip": [
           70,
           71
+        ],
+        "status.loadBalancer.ingress.ports": [
+          72,
+          73
+        ],
+        "status.loadBalancer.ingress.ports.error": [
+          74,
+          75
+        ],
+        "status.loadBalancer.ingress.ports.port": [
+          76,
+          6
+        ],
+        "status.loadBalancer.ingress.ports.protocol": [
+          77,
+          7
         ]
       }
     },
@@ -248,31 +296,31 @@
       "descriptions": {
         "status.loadBalancer": [
           null,
-          56
-        ],
-        "status.loadBalancer.ingress": [
-          72,
-          58
-        ],
-        "status.loadBalancer.ingress.hostname": [
-          73,
-          60
-        ],
-        "status.loadBalancer.ingress.ip": [
-          74,
-          62
-        ],
-        "status.loadBalancer.ingress.ports": [
-          75,
           64
         ],
-        "status.loadBalancer.ingress.ports.port": [
-          76,
+        "status.loadBalancer.ingress": [
+          78,
+          66
+        ],
+        "status.loadBalancer.ingress.hostname": [
+          79,
           68
         ],
-        "status.loadBalancer.ingress.ports.protocol": [
-          77,
+        "status.loadBalancer.ingress.ip": [
+          80,
           70
+        ],
+        "status.loadBalancer.ingress.ports": [
+          81,
+          72
+        ],
+        "status.loadBalancer.ingress.ports.port": [
+          82,
+          76
+        ],
+        "status.loadBalancer.ingress.ports.protocol": [
+          83,
+          77
         ]
       }
     },
@@ -285,11 +333,11 @@
       },
       "descriptions": {
         "spec.ingressClassName": [
-          78,
-          34
+          84,
+          42
         ],
         "metadata.clusterName": [
-          79,
+          85,
           null
         ]
       }
@@ -305,28 +353,28 @@
       ],
       "descriptions": {
         "metadata.clusterName": [
-          80,
-          79
+          86,
+          85
         ],
         "metadata.generateName": [
-          81,
-          82
-        ],
-        "metadata.managedFields.time": [
-          83,
-          84
-        ],
-        "metadata.ownerReferences.blockOwnerDeletion": [
-          85,
-          86
-        ],
-        "metadata.selfLink": [
           87,
           88
         ],
-        "status.loadBalancer.ingress.ports.protocol": [
+        "metadata.managedFields.time": [
           89,
-          77
+          90
+        ],
+        "metadata.ownerReferences.blockOwnerDeletion": [
+          91,
+          92
+        ],
+        "metadata.selfLink": [
+          93,
+          94
+        ],
+        "status.loadBalancer.ingress.ports.protocol": [
+          95,
+          83
         ]
       }
     },
@@ -336,8 +384,8 @@
       ],
       "descriptions": {
         "status.loadBalancer.ingress.ports.protocol": [
-          90,
-          89
+          96,
+          95
         ]
       }
     },
@@ -354,15 +402,15 @@
       "descriptions": {
         "metadata.managedFields.subresource": [
           null,
-          91
+          97
         ],
         "spec.rules.http.paths.path": [
-          92,
-          44
+          98,
+          52
         ],
         "spec.rules.http.paths.pathType": [
           null,
-          46
+          54
         ]
       }
     },
@@ -373,12 +421,20 @@
       "descriptions": {
         "status.loadBalancer.ingress.ports": [
           null,
-          75
+          81
         ]
       }
     }
   },
   "texts": [
+    "APIGroup is the group for the resource being referenced. If APIGroup is not specified, the specified Kind must be in the core API group. For any other third-party types, APIGroup is required.",
+    "apiGroup is the group for the resource being referenced. If APIGroup is not specified, the specified Kind must be in the core API group. For any other third-party types, APIGroup is required.",
+    "Kind is the type of resource being referenced",
+    "kind is the type of resource being referenced",
+    "Name is the name of resource being referenced",
+    "name is the name of resource being referenced",
+    "port is the port number of the ingress port.",
+    "protocol is the protocol of the ingress port. The supported values are: \"TCP\", \"UDP\", \"SCTP\"",
     "Standard object's metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "metadata is the standard object metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "HTTPIngressRuleValue is a list of http selectors pointing to backends. In the example: http://<host>/<path>?<searchpart> -> backend where where parts of the url correspond to RFC 3986, this resource will be used to match against everything after the last '/' and before the first '?' or '#'.",
@@ -448,9 +504,7 @@
     "Error is to record the problem with the service port The format of the error shall comply with the following rules: - built-in error values shall be specified in this file and those shall use\n  CamelCase names\n- cloud provider specific error values must have names that comply with the\n  format foo.example.com/CamelCase.",
     "error is to record the problem with the service port The format of the error shall comply with the following rules: - built-in error values shall be specified in this file and those shall use\n  CamelCase names\n- cloud provider specific error values must have names that comply with the\n  format foo.example.com/CamelCase.",
     "Port is the port number of the ingress port.",
-    "port is the port number of the ingress port.",
     "Protocol is the protocol of the ingress port. The supported values are: \"TCP\", \"UDP\", \"SCTP\"\n\n",
-    "protocol is the protocol of the ingress port. The supported values are: \"TCP\", \"UDP\", \"SCTP\"",
     "Ingress is a list containing ingress points for the load-balancer. Traffic intended for the service should be sent to these ingress points.",
     "Hostname is set for load-balancer ingress points that are DNS based (typically AWS load-balancers)",
     "IP is set for load-balancer ingress points that are IP based (typically GCE or OpenStack load-balancers)",

@@ -1,5 +1,36 @@
 {
   "versions": {
+    "v1.38.0": {
+      "descriptionChanged": [
+        "conditions.error",
+        "conditions.message",
+        "conditions.status",
+        "conditions.type"
+      ],
+      "description": true,
+      "descriptions": {
+        "conditions.error": [
+          0,
+          1
+        ],
+        "conditions.message": [
+          2,
+          3
+        ],
+        "conditions.status": [
+          4,
+          5
+        ],
+        "conditions.type": [
+          6,
+          7
+        ],
+        "": [
+          8,
+          9
+        ]
+      }
+    },
     "v1.27.0": {
       "descriptionChanged": [
         "metadata.annotations",
@@ -12,32 +43,32 @@
       ],
       "descriptions": {
         "metadata.annotations": [
-          0,
-          1
-        ],
-        "metadata.labels": [
-          2,
-          3
-        ],
-        "metadata.name": [
-          4,
-          5
-        ],
-        "metadata.namespace": [
-          6,
-          7
-        ],
-        "metadata.ownerReferences.name": [
-          8,
-          9
-        ],
-        "metadata.ownerReferences.uid": [
           10,
           11
         ],
-        "metadata.uid": [
+        "metadata.labels": [
           12,
           13
+        ],
+        "metadata.name": [
+          14,
+          15
+        ],
+        "metadata.namespace": [
+          16,
+          17
+        ],
+        "metadata.ownerReferences.name": [
+          18,
+          19
+        ],
+        "metadata.ownerReferences.uid": [
+          20,
+          21
+        ],
+        "metadata.uid": [
+          22,
+          23
         ]
       }
     },
@@ -47,7 +78,7 @@
       },
       "descriptions": {
         "metadata.clusterName": [
-          14,
+          24,
           null
         ]
       }
@@ -62,24 +93,24 @@
       ],
       "descriptions": {
         "metadata.clusterName": [
-          15,
-          14
+          25,
+          24
         ],
         "metadata.generateName": [
-          16,
-          17
+          26,
+          27
         ],
         "metadata.managedFields.time": [
-          18,
-          19
+          28,
+          29
         ],
         "metadata.ownerReferences.blockOwnerDeletion": [
-          20,
-          21
+          30,
+          31
         ],
         "metadata.selfLink": [
-          22,
-          23
+          32,
+          33
         ]
       }
     },
@@ -90,7 +121,7 @@
       "descriptions": {
         "metadata.managedFields.subresource": [
           null,
-          24
+          34
         ]
       }
     },
@@ -101,12 +132,12 @@
       "description": true,
       "descriptions": {
         "metadata.namespace": [
-          25,
-          6
+          35,
+          16
         ],
         "": [
-          26,
-          27
+          9,
+          8
         ]
       }
     },
@@ -116,8 +147,8 @@
       ],
       "descriptions": {
         "metadata.finalizers": [
-          28,
-          29
+          36,
+          37
         ]
       }
     },
@@ -144,59 +175,59 @@
       },
       "descriptions": {
         "apiVersion": [
-          30,
-          31
-        ],
-        "kind": [
-          32,
-          33
-        ],
-        "metadata": [
-          34,
-          35
-        ],
-        "metadata.creationTimestamp": [
-          36,
-          37
-        ],
-        "metadata.deletionTimestamp": [
           38,
           39
         ],
-        "metadata.generateName": [
+        "kind": [
           40,
-          16
+          41
+        ],
+        "metadata": [
+          42,
+          43
+        ],
+        "metadata.creationTimestamp": [
+          44,
+          45
+        ],
+        "metadata.deletionTimestamp": [
+          46,
+          47
+        ],
+        "metadata.generateName": [
+          48,
+          26
         ],
         "metadata.managedFields": [
-          41,
-          42
+          49,
+          50
         ],
         "metadata.managedFields.fieldsType": [
           null,
-          43
+          51
         ],
         "metadata.managedFields.fieldsV1": [
           null,
-          44
+          52
         ],
         "metadata.ownerReferences.kind": [
-          45,
-          46
+          53,
+          54
         ],
         "metadata.resourceVersion": [
-          47,
-          48
+          55,
+          56
         ],
         "metadata.selfLink": [
-          49,
-          22
+          57,
+          32
         ],
         "metadata.initializers": [
-          50,
+          58,
           null
         ],
         "metadata.managedFields.fields": [
-          51,
+          59,
           null
         ]
       }
@@ -208,7 +239,7 @@
       "descriptions": {
         "metadata.initializers.result.metadata.remainingItemCount": [
           null,
-          52
+          60
         ]
       }
     },
@@ -221,12 +252,12 @@
       },
       "descriptions": {
         "metadata.initializers": [
-          53,
-          50
+          61,
+          58
         ],
         "metadata.managedFields": [
           null,
-          41
+          49
         ]
       }
     },
@@ -236,13 +267,23 @@
       ],
       "descriptions": {
         "metadata.initializers.result.metadata.continue": [
-          54,
-          55
+          62,
+          63
         ]
       }
     }
   },
   "texts": [
+    "Condition error code for a component. For example, a health check error code.",
+    "error is the condition error code for a component. For example, a health check error code.",
+    "Message about the condition for a component. For example, information about a health check.",
+    "message about the condition for a component. For example, information about a health check.",
+    "Status of the condition for a component. Valid values for \"Healthy\": \"True\", \"False\", or \"Unknown\".",
+    "status of the condition for a component. Valid values for \"Healthy\": \"True\", \"False\", or \"Unknown\".",
+    "Type of condition for a component. Valid value: \"Healthy\"",
+    "type of condition for a component. Valid value: \"Healthy\"",
+    "ComponentStatus (and ComponentStatusList) holds the cluster validation info. Deprecated: This API is deprecated in v1.19+",
+    "ComponentStatus (and ComponentStatusList) holds the cluster validation info.",
     "Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects. More info: http://kubernetes.io/docs/user-guide/annotations",
     "Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations",
     "Map of string keys and values that can be used to organize and categorize (scope and select) objects. May match selectors of replication controllers and services. More info: http://kubernetes.io/docs/user-guide/labels",
@@ -269,8 +310,6 @@
     "Deprecated: selfLink is a legacy read-only field that is no longer populated by the system.",
     "Subresource is the name of the subresource used to update that object, or empty string if the object was updated through the main resource. The value of this field is used to distinguish between managers, even if they share the same name. For example, a status update will be distinct from a regular update using the same manager name. Note that the APIVersion field is not related to the Subresource field and it always corresponds to the version of the main resource.",
     "Namespace defines the space within each name must be unique. An empty namespace is equivalent to the \"default\" namespace, but \"default\" is the canonical representation. Not all objects are required to be scoped to a namespace - the value of this field for those objects will be empty.\n\nMust be a DNS_LABEL. Cannot be updated. More info: http://kubernetes.io/docs/user-guide/namespaces",
-    "ComponentStatus (and ComponentStatusList) holds the cluster validation info.",
-    "ComponentStatus (and ComponentStatusList) holds the cluster validation info. Deprecated: This API is deprecated in v1.19+",
     "Must be empty before the object is deleted from the registry. Each entry is an identifier for the responsible component that will remove the entry from the list. If the deletionTimestamp of the object is non-nil, entries in this list can only be removed.",
     "Must be empty before the object is deleted from the registry. Each entry is an identifier for the responsible component that will remove the entry from the list. If the deletionTimestamp of the object is non-nil, entries in this list can only be removed. Finalizers may be processed and removed in any order.  Order is NOT enforced because it introduces significant risk of stuck finalizers. finalizers is a shared field, any actor with permission can reorder it. If the finalizer list is processed in order, then this can lead to a situation in which the component responsible for the first finalizer in the list is waiting for a signal (field value, external system, or other) produced by a component responsible for a finalizer later in the list, resulting in a deadlock. Without enforced ordering finalizers are free to order amongst themselves and are not vulnerable to ordering changes in the list.",
     "APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#resources",

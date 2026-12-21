@@ -1,5 +1,21 @@
 {
   "versions": {
+    "v1.38.0": {
+      "optional": [
+        "spec",
+        "spec.tokenRequests.audience"
+      ],
+      "descriptions": {
+        "spec": [
+          null,
+          0
+        ],
+        "spec.tokenRequests.audience": [
+          null,
+          1
+        ]
+      }
+    },
     "v1.37.0": {
       "descriptionChanged": [
         "metadata",
@@ -7,12 +23,12 @@
       ],
       "descriptions": {
         "metadata": [
-          0,
-          1
-        ],
-        "spec.preventPodSchedulingIfMissing": [
           2,
           3
+        ],
+        "spec.preventPodSchedulingIfMissing": [
+          4,
+          5
         ]
       }
     },
@@ -25,12 +41,12 @@
       },
       "descriptions": {
         "spec.nodeAllocatableUpdatePeriodSeconds": [
-          4,
-          5
+          6,
+          7
         ],
         "spec.preventPodSchedulingIfMissing": [
           null,
-          2
+          4
         ]
       }
     },
@@ -41,7 +57,7 @@
       "descriptions": {
         "spec.serviceAccountTokenInSecrets": [
           null,
-          6
+          8
         ]
       }
     },
@@ -52,12 +68,12 @@
       ],
       "descriptions": {
         "spec.attachRequired": [
-          7,
-          8
+          9,
+          10
         ],
         "spec.nodeAllocatableUpdatePeriodSeconds": [
-          9,
-          4
+          11,
+          6
         ]
       }
     },
@@ -68,7 +84,7 @@
       "descriptions": {
         "spec.nodeAllocatableUpdatePeriodSeconds": [
           null,
-          9
+          11
         ]
       }
     },
@@ -79,12 +95,12 @@
       ],
       "descriptions": {
         "spec.fsGroupPolicy": [
-          10,
-          11
-        ],
-        "spec.podInfoOnMount": [
           12,
           13
+        ],
+        "spec.podInfoOnMount": [
+          14,
+          15
         ]
       }
     },
@@ -94,8 +110,8 @@
       ],
       "descriptions": {
         "spec.podInfoOnMount": [
-          14,
-          12
+          16,
+          14
         ]
       }
     },
@@ -121,64 +137,64 @@
       ],
       "descriptions": {
         "metadata.annotations": [
-          15,
-          16
-        ],
-        "metadata.labels": [
           17,
           18
         ],
-        "metadata.name": [
+        "metadata.labels": [
           19,
           20
         ],
-        "metadata.namespace": [
+        "metadata.name": [
           21,
           22
         ],
-        "metadata.ownerReferences.name": [
+        "metadata.namespace": [
           23,
           24
         ],
-        "metadata.ownerReferences.uid": [
+        "metadata.ownerReferences.name": [
           25,
           26
         ],
-        "metadata.uid": [
+        "metadata.ownerReferences.uid": [
           27,
           28
         ],
-        "spec": [
+        "metadata.uid": [
           29,
           30
         ],
-        "spec.fsGroupPolicy": [
+        "spec": [
           31,
-          10
+          0
+        ],
+        "spec.fsGroupPolicy": [
+          32,
+          12
         ],
         "spec.podInfoOnMount": [
-          32,
-          14
+          33,
+          16
         ],
         "spec.requiresRepublish": [
-          33,
-          34
+          34,
+          35
         ],
         "spec.seLinuxMount": [
-          35,
-          36
+          36,
+          37
         ],
         "spec.storageCapacity": [
-          37,
-          38
+          38,
+          39
         ],
         "spec.tokenRequests": [
-          39,
-          40
+          40,
+          41
         ],
         "spec.tokenRequests.audience": [
-          41,
-          42
+          42,
+          1
         ],
         "spec.tokenRequests.expirationSeconds": [
           43,
@@ -200,7 +216,7 @@
       "descriptions": {
         "spec.seLinuxMount": [
           null,
-          35
+          36
         ],
         "metadata.clusterName": [
           47,
@@ -240,7 +256,7 @@
         ],
         "spec.storageCapacity": [
           57,
-          37
+          38
         ]
       }
     },
@@ -252,7 +268,7 @@
       "descriptions": {
         "spec.fsGroupPolicy": [
           58,
-          31
+          32
         ],
         "spec.storageCapacity": [
           59,
@@ -280,11 +296,11 @@
         ],
         "spec.requiresRepublish": [
           62,
-          33
+          34
         ],
         "spec.tokenRequests": [
           63,
-          39
+          40
         ]
       }
     },
@@ -301,7 +317,7 @@
       "descriptions": {
         "spec.attachRequired": [
           64,
-          7
+          9
         ],
         "spec.fsGroupPolicy": [
           65,
@@ -309,7 +325,7 @@
         ],
         "spec.podInfoOnMount": [
           66,
-          32
+          33
         ],
         "spec.requiresRepublish": [
           67,
@@ -356,7 +372,7 @@
       "descriptions": {
         "metadata.namespace": [
           71,
-          21
+          23
         ],
         "spec.fsGroupPolicy": [
           null,
@@ -370,6 +386,8 @@
     }
   },
   "texts": [
+    "spec represents the specification of the CSI Driver.",
+    "audience is the intended audience of the token in \"TokenRequestSpec\". It will default to the audiences of kube apiserver.",
     "Standard object metadata. metadata.Name indicates the name of the CSI driver that this object refers to; it MUST be the same name returned by the CSI GetPluginName() call for that driver. The driver name must be 63 characters or less, beginning and ending with an alphanumeric character ([a-z0-9A-Z]) with dashes (-), dots (.), and alphanumerics between. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "metadata is the standard object metadata. metadata.Name indicates the name of the CSI driver that this object refers to; it MUST be the same name returned by the CSI GetPluginName() call for that driver. The driver name must be 63 characters or less, beginning and ending with an alphanumeric character ([a-z0-9A-Z]) with dashes (-), dots (.), and alphanumerics between. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "PreventPodSchedulingIfMissing indicates that the CSI driver wants to prevent pod scheduling if the CSI driver on the node is missing.\n\nEnabling this option will prevent the scheduler (or any other component which embeds default scheduler such as cluster-autoscaler) from scheduling pods to nodes where CSI driver is not installed.\n\nFor components(such as cluster-autoscaler) that embed the scheduler and run pod placement simulations using scheduler plugins, they MUST be aware of CSI driver registration information via CSINode object. They must create simulated CSINode objects in addition to Node objects during scheduling simulation, otherwise if PreventPodSchedulingIfMissing is enabled globally for CSIDriver object, any newly created node may be rejected by the scheduler because of missing CSI driver information from the node.\n\nThis is an alpha feature and requires the VolumeLimitScaling feature gate to be enabled. Default is \"false\".",
@@ -400,7 +418,6 @@
     "UID is the unique in time and space value for this object. It is typically generated by the server on successful creation of a resource and is not allowed to change on PUT operations.\n\nPopulated by the system. Read-only. More info: http://kubernetes.io/docs/user-guide/identifiers#uids",
     "UID is the unique in time and space value for this object. It is typically generated by the server on successful creation of a resource and is not allowed to change on PUT operations.\n\nPopulated by the system. Read-only. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names#uids",
     "Specification of the CSI Driver.",
-    "spec represents the specification of the CSI Driver.",
     "Defines if the underlying volume supports changing ownership and permission of the volume before being mounted. Refer to the specific FSGroupPolicy values for additional details.\n\nThis field is immutable.\n\nDefaults to ReadWriteOnceWithFSType, which will examine each volume to determine if Kubernetes should modify ownership and permissions of the volume. With the default policy the defined fsGroup will only be applied if a fstype is defined and the volume's access mode contains ReadWriteOnce.",
     "If set to true, podInfoOnMount indicates this CSI volume driver requires additional pod information (like podName, podUID, etc.) during mount operations. If set to false, pod information will not be passed on mount. Default is false. The CSI driver specifies podInfoOnMount as part of driver deployment. If true, Kubelet will pass pod information as VolumeContext in the CSI NodePublishVolume() calls. The CSI driver is responsible for parsing and validating the information passed in as VolumeContext. The following VolumeConext will be passed if podInfoOnMount is set to true. This list might grow, but the prefix will be used. \"csi.storage.k8s.io/pod.name\": pod.Name \"csi.storage.k8s.io/pod.namespace\": pod.Namespace \"csi.storage.k8s.io/pod.uid\": string(pod.UID) \"csi.storage.k8s.io/ephemeral\": \"true\" if the volume is an ephemeral inline volume\n                                defined by a CSIVolumeSource, otherwise \"false\"\n\n\"csi.storage.k8s.io/ephemeral\" is a new feature in Kubernetes 1.16. It is only required for drivers which support both the \"Persistent\" and \"Ephemeral\" VolumeLifecycleMode. Other drivers can leave pod info disabled and/or ignore this field. As Kubernetes 1.15 doesn't support this field, drivers can only support one mode when deployed on such a cluster and the deployment determines which mode that is, for example via a command line parameter of the driver.\n\nThis field is immutable.",
     "RequiresRepublish indicates the CSI driver wants `NodePublishVolume` being periodically called to reflect any possible change in the mounted volume. This field defaults to false.\n\nNote: After a successful initial NodePublishVolume call, subsequent calls to NodePublishVolume should only update the contents of the volume. New mount points will not be seen by a running container.",
@@ -412,7 +429,6 @@
     "TokenRequests indicates the CSI driver needs pods' service account tokens it is mounting volume for to do necessary authentication. Kubelet will pass the tokens in VolumeContext in the CSI NodePublishVolume calls. The CSI driver should parse and validate the following VolumeContext: \"csi.storage.k8s.io/serviceAccount.tokens\": {\n  \"<audience>\": {\n    \"token\": <token>,\n    \"expirationTimestamp\": <expiration timestamp in RFC3339>,\n  },\n  ...\n}\n\nNote: Audience in each TokenRequest should be different and at most one token is empty string. To receive a new token after expiry, RequiresRepublish can be used to trigger NodePublishVolume periodically.",
     "tokenRequests indicates the CSI driver needs pods' service account tokens it is mounting volume for to do necessary authentication. Kubelet will pass the tokens in VolumeContext in the CSI NodePublishVolume calls. The CSI driver should parse and validate the following VolumeContext: \"csi.storage.k8s.io/serviceAccount.tokens\": {\n  \"<audience>\": {\n    \"token\": <token>,\n    \"expirationTimestamp\": <expiration timestamp in RFC3339>,\n  },\n  ...\n}\n\nNote: Audience in each TokenRequest should be different and at most one token is empty string. To receive a new token after expiry, RequiresRepublish can be used to trigger NodePublishVolume periodically.",
     "Audience is the intended audience of the token in \"TokenRequestSpec\". It will default to the audiences of kube apiserver.",
-    "audience is the intended audience of the token in \"TokenRequestSpec\". It will default to the audiences of kube apiserver.",
     "ExpirationSeconds is the duration of validity of the token in \"TokenRequestSpec\". It has the same default value of \"ExpirationSeconds\" in \"TokenRequestSpec\".",
     "expirationSeconds is the duration of validity of the token in \"TokenRequestSpec\". It has the same default value of \"ExpirationSeconds\" in \"TokenRequestSpec\".",
     "volumeLifecycleModes defines what kind of volumes this CSI volume driver supports. The default if the list is empty is \"Persistent\", which is the usage defined by the CSI specification and implemented in Kubernetes via the usual PV/PVC mechanism. The other mode is \"Ephemeral\". In this mode, volumes are defined inline inside the pod spec with CSIVolumeSource and their lifecycle is tied to the lifecycle of that pod. A driver has to be aware of this because it is only going to get a NodePublishVolume call for such a volume. For more information about implementing this mode, see https://kubernetes-csi.github.io/docs/ephemeral-local-volumes.html A driver can support one or more of these modes and more modes may be added in the future. This field is beta.\n\nThis field is immutable.",

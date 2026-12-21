@@ -1,5 +1,48 @@
 {
   "versions": {
+    "v1.22.0": {
+      "descriptionChanged": [
+        "spec.acme.preferredChain",
+        "spec.acme.solvers",
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs",
+        "spec.venafi.ngts.tsgID"
+      ],
+      "added": {
+        "spec.acme.renewalInformationSource": "string",
+        "spec.acme.solvers.dns01.nameservers": "string[]",
+        "spec.venafi.ngts.workspaceID": "string"
+      },
+      "descriptions": {
+        "spec.acme.preferredChain": [
+          0,
+          1
+        ],
+        "spec.acme.renewalInformationSource": [
+          null,
+          2
+        ],
+        "spec.acme.solvers": [
+          3,
+          4
+        ],
+        "spec.acme.solvers.dns01.nameservers": [
+          null,
+          5
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs": [
+          6,
+          7
+        ],
+        "spec.venafi.ngts.tsgID": [
+          8,
+          9
+        ],
+        "spec.venafi.ngts.workspaceID": [
+          null,
+          10
+        ]
+      }
+    },
     "v1.21.0": {
       "added": {
         "spec.acme.solvers.waitInsteadOfSelfCheck": "string",
@@ -9,15 +52,15 @@
       "descriptions": {
         "spec.acme.solvers.waitInsteadOfSelfCheck": [
           null,
-          0
+          11
         ],
         "spec.vault.auth.aws": [
           null,
-          1
+          12
         ],
         "spec.venafi.ngts": [
           null,
-          2
+          13
         ]
       }
     },
@@ -46,71 +89,71 @@
       "descriptions": {
         "spec.acme.solvers.dns01.azureDNS.zoneType": [
           null,
-          3
+          14
         ],
         "spec.acme.solvers.dns01.route53.accessKeyID": [
-          4,
-          5
+          15,
+          16
         ],
         "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef": [
-          6,
-          7
+          17,
+          18
         ],
         "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef": [
-          8,
-          9
+          19,
+          20
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.tolerations.operator": [
-          10,
-          11
+          21,
+          22
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.operator": [
-          10,
-          11
+          21,
+          22
         ],
         "spec.vault.auth.kubernetes.serviceAccountRef.audiences": [
-          12,
-          13
+          23,
+          24
         ],
         "spec.venafi": [
-          14,
-          15
+          25,
+          26
         ],
         "spec.venafi.cloud": [
-          16,
-          17
+          27,
+          28
         ],
         "spec.venafi.cloud.apiTokenSecretRef": [
-          18,
-          19
+          29,
+          30
         ],
         "spec.venafi.cloud.url": [
-          20,
-          21
+          31,
+          32
         ],
         "spec.venafi.tpp": [
-          22,
-          23
+          33,
+          34
         ],
         "spec.venafi.tpp.caBundle": [
-          24,
-          25
+          35,
+          36
         ],
         "spec.venafi.tpp.caBundleSecretRef": [
-          26,
-          27
+          37,
+          38
         ],
         "spec.venafi.tpp.credentialsRef": [
-          28,
-          29
+          39,
+          40
         ],
         "spec.venafi.tpp.url": [
-          30,
-          31
+          41,
+          42
         ],
         "spec.venafi.zone": [
-          32,
-          33
+          43,
+          44
         ]
       }
     },
@@ -120,8 +163,8 @@
       ],
       "descriptions": {
         "spec.acme.solvers.dns01.rfc2136.nameserver": [
-          34,
-          35
+          45,
+          46
         ]
       }
     },
@@ -154,87 +197,87 @@
       "descriptions": {
         "spec.acme.solvers.dns01.rfc2136.protocol": [
           null,
-          36
+          47
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          37,
-          38
+          48,
+          49
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          39,
-          40
+          50,
+          51
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          37,
-          38
+          48,
+          49
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          39,
-          40
+          50,
+          51
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          41,
-          42
+          52,
+          53
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          37,
-          38
+          48,
+          49
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          39,
-          40
+          50,
+          51
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          37,
-          38
+          48,
+          49
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          39,
-          40
+          50,
+          51
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate.spec.resources": [
           null,
-          43
+          54
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          37,
-          38
+          48,
+          49
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          39,
-          40
+          50,
+          51
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          37,
-          38
+          48,
+          49
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          39,
-          40
+          50,
+          51
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          41,
-          42
+          52,
+          53
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          37,
-          38
+          48,
+          49
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          39,
-          40
+          50,
+          51
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          37,
-          38
+          48,
+          49
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          39,
-          40
+          50,
+          51
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.resources": [
           null,
-          43
+          54
         ]
       }
     },
@@ -255,44 +298,44 @@
       },
       "descriptions": {
         "spec.acme.preferredChain": [
-          44,
-          45
+          55,
+          0
         ],
         "spec.acme.profile": [
           null,
-          46
-        ],
-        "spec.acme.solvers.dns01.azureDNS.managedIdentity.clientID": [
-          47,
-          48
-        ],
-        "spec.acme.solvers.dns01.azureDNS.managedIdentity.resourceID": [
-          49,
-          50
-        ],
-        "spec.acme.solvers.dns01.azureDNS.managedIdentity.tenantID": [
-          51,
-          52
-        ],
-        "spec.acme.solvers.dns01.webhook.config": [
-          53,
-          54
-        ],
-        "spec.acme.solvers.dns01.webhook.solverName": [
-          55,
           56
         ],
-        "spec.acme.solvers.http01": [
+        "spec.acme.solvers.dns01.azureDNS.managedIdentity.clientID": [
           57,
           58
         ],
+        "spec.acme.solvers.dns01.azureDNS.managedIdentity.resourceID": [
+          59,
+          60
+        ],
+        "spec.acme.solvers.dns01.azureDNS.managedIdentity.tenantID": [
+          61,
+          62
+        ],
+        "spec.acme.solvers.dns01.webhook.config": [
+          63,
+          64
+        ],
+        "spec.acme.solvers.dns01.webhook.solverName": [
+          65,
+          66
+        ],
+        "spec.acme.solvers.http01": [
+          67,
+          68
+        ],
         "spec.vault.serverName": [
           null,
-          59
+          69
         ],
         "spec.venafi.cloud.url": [
-          60,
-          20
+          70,
+          31
         ]
       }
     },
@@ -303,7 +346,7 @@
       "descriptions": {
         "spec.acme.solvers.dns01.azureDNS.managedIdentity.tenantID": [
           null,
-          51
+          61
         ]
       }
     },
@@ -340,96 +383,96 @@
       },
       "descriptions": {
         "spec.acme.solvers.dns01.route53.hostedZoneID": [
-          61,
-          62
-        ],
-        "spec.acme.solvers.dns01.route53.region": [
-          63,
-          64
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.group": [
-          65,
-          66
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.kind": [
-          67,
-          68
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.name": [
-          69,
-          70
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.namespace": [
           71,
           72
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.port": [
+        "spec.acme.solvers.dns01.route53.region": [
           73,
           74
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.sectionName": [
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.group": [
           75,
           76
         ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.kind": [
+          77,
+          78
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.name": [
+          79,
+          80
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.namespace": [
+          81,
+          82
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.port": [
+          83,
+          84
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.sectionName": [
+          85,
+          86
+        ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.podTemplate": [
           null,
-          77
+          87
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.metadata.annotations": [
-          78,
-          79
+          88,
+          89
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          80,
-          37
+          90,
+          48
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          81,
-          39
+          91,
+          50
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          80,
-          37
+          90,
+          48
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          81,
-          39
+          91,
+          50
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          80,
-          37
+          90,
+          48
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          81,
-          39
+          91,
+          50
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          80,
-          37
+          90,
+          48
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          81,
-          39
+          91,
+          50
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
-          82,
-          83
+          92,
+          93
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.securityContext": [
           null,
-          84
+          94
         ],
         "spec.vault.auth.clientCertificate": [
           null,
-          85
+          95
         ],
         "spec.venafi.tpp.caBundleSecretRef": [
           null,
-          26
+          37
         ],
         "spec.venafi.tpp.credentialsRef": [
-          86,
-          28
+          96,
+          39
         ]
       }
     },
@@ -662,892 +705,892 @@
       "description": true,
       "descriptions": {
         "apiVersion": [
-          87,
-          88
-        ],
-        "kind": [
-          89,
-          90
-        ],
-        "spec.acme": [
-          91,
-          92
-        ],
-        "spec.acme.caBundle": [
-          93,
-          94
-        ],
-        "spec.acme.disableAccountKeyGeneration": [
-          95,
-          96
-        ],
-        "spec.acme.email": [
           97,
           98
         ],
-        "spec.acme.enableDurationFeature": [
+        "kind": [
           99,
           100
         ],
-        "spec.acme.externalAccountBinding": [
+        "spec.acme": [
           101,
           102
         ],
-        "spec.acme.externalAccountBinding.keyAlgorithm": [
+        "spec.acme.caBundle": [
           103,
           104
         ],
-        "spec.acme.externalAccountBinding.keySecretRef": [
+        "spec.acme.disableAccountKeyGeneration": [
           105,
           106
         ],
-        "spec.acme.externalAccountBinding.keySecretRef.key": [
+        "spec.acme.email": [
           107,
           108
+        ],
+        "spec.acme.enableDurationFeature": [
+          109,
+          110
+        ],
+        "spec.acme.externalAccountBinding": [
+          111,
+          112
+        ],
+        "spec.acme.externalAccountBinding.keyAlgorithm": [
+          113,
+          114
+        ],
+        "spec.acme.externalAccountBinding.keySecretRef": [
+          115,
+          116
+        ],
+        "spec.acme.externalAccountBinding.keySecretRef.key": [
+          117,
+          118
         ],
         "spec.acme.externalAccountBinding.keySecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.acme.preferredChain": [
-          111,
-          44
+          121,
+          55
         ],
         "spec.acme.privateKeySecretRef": [
-          112,
-          113
-        ],
-        "spec.acme.privateKeySecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.privateKeySecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.server": [
-          114,
-          115
-        ],
-        "spec.acme.skipTLSVerify": [
-          116,
-          117
-        ],
-        "spec.acme.solvers": [
-          118,
-          119
-        ],
-        "spec.acme.solvers.dns01": [
-          120,
-          121
-        ],
-        "spec.acme.solvers.dns01.acmeDNS": [
           122,
           123
         ],
-        "spec.acme.solvers.dns01.acmeDNS.accountSecretRef": [
+        "spec.acme.privateKeySecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.privateKeySecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.server": [
           124,
           125
         ],
-        "spec.acme.solvers.dns01.acmeDNS.accountSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.acmeDNS.accountSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.akamai.accessTokenSecretRef": [
-          124,
-          125
-        ],
-        "spec.acme.solvers.dns01.akamai.accessTokenSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.akamai.accessTokenSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.akamai.clientSecretSecretRef": [
-          124,
-          125
-        ],
-        "spec.acme.solvers.dns01.akamai.clientSecretSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.akamai.clientSecretSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.akamai.clientTokenSecretRef": [
-          124,
-          125
-        ],
-        "spec.acme.solvers.dns01.akamai.clientTokenSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.akamai.clientTokenSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.azureDNS.clientID": [
+        "spec.acme.skipTLSVerify": [
           126,
           127
         ],
-        "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef": [
+        "spec.acme.solvers": [
           128,
-          129
+          3
         ],
-        "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef.key": [
-          107,
-          108
+        "spec.acme.solvers.dns01": [
+          129,
+          130
         ],
-        "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef.name": [
-          109,
-          110
+        "spec.acme.solvers.dns01.acmeDNS": [
+          131,
+          132
         ],
-        "spec.acme.solvers.dns01.azureDNS.managedIdentity": [
-          130,
-          131
-        ],
-        "spec.acme.solvers.dns01.azureDNS.managedIdentity.resourceID": [
-          132,
-          49
-        ],
-        "spec.acme.solvers.dns01.azureDNS.tenantID": [
+        "spec.acme.solvers.dns01.acmeDNS.accountSecretRef": [
           133,
           134
         ],
-        "spec.acme.solvers.dns01.cloudDNS.hostedZoneName": [
+        "spec.acme.solvers.dns01.acmeDNS.accountSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.acmeDNS.accountSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.akamai.accessTokenSecretRef": [
+          133,
+          134
+        ],
+        "spec.acme.solvers.dns01.akamai.accessTokenSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.akamai.accessTokenSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.akamai.clientSecretSecretRef": [
+          133,
+          134
+        ],
+        "spec.acme.solvers.dns01.akamai.clientSecretSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.akamai.clientSecretSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.akamai.clientTokenSecretRef": [
+          133,
+          134
+        ],
+        "spec.acme.solvers.dns01.akamai.clientTokenSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.akamai.clientTokenSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.azureDNS.clientID": [
           135,
           136
         ],
-        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef": [
-          124,
-          125
-        ],
-        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef": [
+        "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef": [
           137,
           138
         ],
-        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.key": [
-          107,
-          108
+        "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef.key": [
+          117,
+          118
         ],
-        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.name": [
-          109,
-          110
+        "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef.name": [
+          119,
+          120
         ],
-        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.cnameStrategy": [
+        "spec.acme.solvers.dns01.azureDNS.managedIdentity": [
           139,
           140
         ],
-        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef": [
-          124,
-          125
-        ],
-        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.rfc2136": [
+        "spec.acme.solvers.dns01.azureDNS.managedIdentity.resourceID": [
           141,
-          142
+          59
         ],
-        "spec.acme.solvers.dns01.rfc2136.nameserver": [
-          143,
-          34
+        "spec.acme.solvers.dns01.azureDNS.tenantID": [
+          142,
+          143
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigAlgorithm": [
+        "spec.acme.solvers.dns01.cloudDNS.hostedZoneName": [
           144,
           145
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigKeyName": [
+        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef": [
+          133,
+          134
+        ],
+        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef": [
           146,
           147
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef": [
+        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.cnameStrategy": [
           148,
           149
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.key": [
-          107,
-          108
+        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef": [
+          133,
+          134
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.name": [
-          109,
-          110
+        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.key": [
+          117,
+          118
         ],
-        "spec.acme.solvers.dns01.route53.accessKeyID": [
+        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.rfc2136": [
           150,
-          4
+          151
         ],
-        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef": [
-          151,
-          6
+        "spec.acme.solvers.dns01.rfc2136.nameserver": [
+          152,
+          45
         ],
-        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.route53.auth": [
-          null,
-          152
-        ],
-        "spec.acme.solvers.dns01.route53.role": [
+        "spec.acme.solvers.dns01.rfc2136.tsigAlgorithm": [
           153,
           154
         ],
-        "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef": [
+        "spec.acme.solvers.dns01.rfc2136.tsigKeyName": [
           155,
-          8
+          156
+        ],
+        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef": [
+          157,
+          158
+        ],
+        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.route53.accessKeyID": [
+          159,
+          15
+        ],
+        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef": [
+          160,
+          17
+        ],
+        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.route53.auth": [
+          null,
+          161
+        ],
+        "spec.acme.solvers.dns01.route53.role": [
+          162,
+          163
+        ],
+        "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef": [
+          164,
+          19
         ],
         "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef.key": [
-          107,
-          108
+          117,
+          118
         ],
         "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.acme.solvers.dns01.webhook": [
-          156,
-          157
-        ],
-        "spec.acme.solvers.dns01.webhook.config": [
-          158,
-          53
-        ],
-        "spec.acme.solvers.dns01.webhook.groupName": [
-          159,
-          160
-        ],
-        "spec.acme.solvers.dns01.webhook.solverName": [
-          161,
-          55
-        ],
-        "spec.acme.solvers.http01": [
-          162,
-          57
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute": [
-          163,
-          164
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.labels": [
           165,
           166
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs": [
+        "spec.acme.solvers.dns01.webhook.config": [
           167,
-          168
+          63
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.group": [
-          169,
+        "spec.acme.solvers.dns01.webhook.groupName": [
+          168,
+          169
+        ],
+        "spec.acme.solvers.dns01.webhook.solverName": [
+          170,
           65
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.kind": [
-          170,
+        "spec.acme.solvers.http01": [
+          171,
           67
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.name": [
-          171,
-          69
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.namespace": [
+        "spec.acme.solvers.http01.gatewayHTTPRoute": [
           172,
-          71
+          173
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.port": [
-          173,
-          73
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.sectionName": [
+        "spec.acme.solvers.http01.gatewayHTTPRoute.labels": [
           174,
+          175
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs": [
+          176,
+          6
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.group": [
+          177,
           75
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.serviceType": [
-          175,
-          176
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.kind": [
+          178,
+          77
         ],
-        "spec.acme.solvers.http01.ingress": [
-          177,
-          178
-        ],
-        "spec.acme.solvers.http01.ingress.class": [
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.name": [
           179,
-          180
+          79
         ],
-        "spec.acme.solvers.http01.ingress.ingressClassName": [
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.namespace": [
+          180,
+          81
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.port": [
           181,
-          182
+          83
         ],
-        "spec.acme.solvers.http01.ingress.ingressTemplate": [
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.sectionName": [
+          182,
+          85
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.serviceType": [
           183,
           184
         ],
-        "spec.acme.solvers.http01.ingress.ingressTemplate.metadata": [
+        "spec.acme.solvers.http01.ingress": [
           185,
           186
         ],
-        "spec.acme.solvers.http01.ingress.name": [
+        "spec.acme.solvers.http01.ingress.class": [
           187,
           188
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate": [
+        "spec.acme.solvers.http01.ingress.ingressClassName": [
           189,
-          77
+          190
+        ],
+        "spec.acme.solvers.http01.ingress.ingressTemplate": [
+          191,
+          192
+        ],
+        "spec.acme.solvers.http01.ingress.ingressTemplate.metadata": [
+          193,
+          194
+        ],
+        "spec.acme.solvers.http01.ingress.name": [
+          195,
+          196
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate": [
+          197,
+          87
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.metadata": [
-          190,
-          191
+          198,
+          199
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec": [
-          192,
-          193
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          194,
-          195
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
-          196,
-          197
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.values": [
-          198,
-          199
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
-          196,
-          197
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
-          198,
-          199
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           200,
           201
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
-          196,
-          197
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
-          198,
-          199
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
-          196,
-          197
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
-          198,
-          199
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           202,
           203
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
           204,
           205
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.values": [
           206,
           207
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
+          204,
+          205
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
+          206,
+          207
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           208,
           209
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
+          204,
+          205
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
+          206,
+          207
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
+          204,
+          205
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
+          206,
+          207
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           210,
           211
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
           212,
-          80
+          213
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          213,
-          81
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
           214,
           215
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
           216,
           217
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
           218,
           219
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           220,
-          221
+          90
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
+          221,
+          91
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
           222,
           223
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          204,
-          205
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          212,
-          80
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          213,
-          81
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
           214,
           215
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
           216,
           217
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
           218,
           219
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           224,
-          41
+          225
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          204,
-          205
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+          226,
+          227
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          212,
-          80
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          213,
-          81
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          214,
-          215
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          216,
-          217
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
-          218,
-          219
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
-          220,
-          221
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
-          225,
-          226
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          204,
-          205
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          212,
-          80
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          213,
-          81
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          214,
-          215
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          216,
-          217
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
-          218,
-          219
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
-          227,
-          82
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.nodeSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
           228,
           229
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.effect": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           230,
           231
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.key": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          212,
+          213
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+          220,
+          90
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
+          221,
+          91
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          222,
+          223
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          224,
+          225
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          226,
+          227
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           232,
-          233
+          52
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+          212,
+          213
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
+          220,
+          90
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
+          221,
+          91
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
+          222,
+          223
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
+          224,
+          225
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+          226,
+          227
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+          228,
+          229
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+          233,
+          234
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          212,
+          213
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+          220,
+          90
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
+          221,
+          91
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          222,
+          223
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          224,
+          225
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          226,
+          227
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
+          235,
+          92
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.nodeSelector": [
+          236,
+          237
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.effect": [
+          238,
+          239
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.key": [
+          240,
+          241
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.operator": [
-          234,
-          10
+          242,
+          21
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.tolerationSeconds": [
-          235,
-          236
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.value": [
-          237,
-          238
-        ],
-        "spec.acme.solvers.http01.ingress.serviceType": [
-          175,
-          176
-        ],
-        "spec.acme.solvers.selector": [
-          239,
-          240
-        ],
-        "spec.acme.solvers.selector.dnsNames": [
-          241,
-          242
-        ],
-        "spec.acme.solvers.selector.dnsZones": [
           243,
           244
         ],
-        "spec.acme.solvers.selector.matchLabels": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.value": [
           245,
           246
         ],
-        "spec.ca": [
+        "spec.acme.solvers.http01.ingress.serviceType": [
+          183,
+          184
+        ],
+        "spec.acme.solvers.selector": [
           247,
           248
         ],
-        "spec.ca.crlDistributionPoints": [
+        "spec.acme.solvers.selector.dnsNames": [
           249,
           250
         ],
-        "spec.ca.issuingCertificateURLs": [
+        "spec.acme.solvers.selector.dnsZones": [
           251,
           252
         ],
-        "spec.ca.ocspServers": [
+        "spec.acme.solvers.selector.matchLabels": [
           253,
           254
         ],
-        "spec.ca.secretName": [
+        "spec.ca": [
           255,
           256
         ],
-        "spec.selfSigned": [
+        "spec.ca.crlDistributionPoints": [
           257,
           258
         ],
-        "spec.selfSigned.crlDistributionPoints": [
+        "spec.ca.issuingCertificateURLs": [
           259,
           260
         ],
-        "spec.vault": [
+        "spec.ca.ocspServers": [
           261,
           262
         ],
-        "spec.vault.auth.appRole": [
+        "spec.ca.secretName": [
           263,
           264
         ],
-        "spec.vault.auth.appRole.path": [
+        "spec.selfSigned": [
           265,
           266
         ],
-        "spec.vault.auth.appRole.roleId": [
+        "spec.selfSigned.crlDistributionPoints": [
           267,
           268
         ],
-        "spec.vault.auth.appRole.secretRef": [
+        "spec.vault": [
           269,
           270
         ],
-        "spec.vault.auth.appRole.secretRef.key": [
-          107,
-          108
-        ],
-        "spec.vault.auth.appRole.secretRef.name": [
-          109,
-          110
-        ],
-        "spec.vault.auth.kubernetes": [
+        "spec.vault.auth.appRole": [
           271,
           272
         ],
-        "spec.vault.auth.kubernetes.mountPath": [
+        "spec.vault.auth.appRole.path": [
           273,
           274
         ],
-        "spec.vault.auth.kubernetes.role": [
+        "spec.vault.auth.appRole.roleId": [
           275,
           276
         ],
-        "spec.vault.auth.kubernetes.secretRef": [
+        "spec.vault.auth.appRole.secretRef": [
           277,
           278
         ],
-        "spec.vault.auth.kubernetes.secretRef.key": [
-          107,
-          108
+        "spec.vault.auth.appRole.secretRef.key": [
+          117,
+          118
         ],
-        "spec.vault.auth.kubernetes.secretRef.name": [
-          109,
-          110
+        "spec.vault.auth.appRole.secretRef.name": [
+          119,
+          120
         ],
-        "spec.vault.auth.kubernetes.serviceAccountRef": [
+        "spec.vault.auth.kubernetes": [
           279,
           280
         ],
-        "spec.vault.auth.kubernetes.serviceAccountRef.audiences": [
-          null,
-          12
-        ],
-        "spec.vault.auth.tokenSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.vault.auth.tokenSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.vault.caBundle": [
+        "spec.vault.auth.kubernetes.mountPath": [
           281,
           282
         ],
-        "spec.vault.caBundleSecretRef": [
+        "spec.vault.auth.kubernetes.role": [
           283,
           284
         ],
-        "spec.vault.caBundleSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.vault.caBundleSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.vault.clientCertSecretRef": [
-          null,
-          285
-        ],
-        "spec.vault.clientKeySecretRef": [
-          null,
+        "spec.vault.auth.kubernetes.secretRef": [
+          285,
           286
         ],
-        "spec.vault.namespace": [
+        "spec.vault.auth.kubernetes.secretRef.key": [
+          117,
+          118
+        ],
+        "spec.vault.auth.kubernetes.secretRef.name": [
+          119,
+          120
+        ],
+        "spec.vault.auth.kubernetes.serviceAccountRef": [
           287,
           288
         ],
-        "spec.vault.path": [
+        "spec.vault.auth.kubernetes.serviceAccountRef.audiences": [
+          null,
+          23
+        ],
+        "spec.vault.auth.tokenSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.vault.auth.tokenSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.vault.caBundle": [
           289,
           290
         ],
-        "spec.venafi": [
+        "spec.vault.caBundleSecretRef": [
           291,
-          14
+          292
+        ],
+        "spec.vault.caBundleSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.vault.caBundleSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.vault.clientCertSecretRef": [
+          null,
+          293
+        ],
+        "spec.vault.clientKeySecretRef": [
+          null,
+          294
+        ],
+        "spec.vault.namespace": [
+          295,
+          296
+        ],
+        "spec.vault.path": [
+          297,
+          298
+        ],
+        "spec.venafi": [
+          299,
+          25
         ],
         "spec.venafi.cloud": [
-          292,
-          16
+          300,
+          27
         ],
         "spec.venafi.cloud.apiTokenSecretRef.key": [
-          107,
-          108
+          117,
+          118
         ],
         "spec.venafi.cloud.apiTokenSecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.venafi.cloud.url": [
-          293,
-          60
+          301,
+          70
         ],
         "spec.venafi.tpp": [
-          294,
-          22
+          302,
+          33
         ],
         "spec.venafi.tpp.caBundle": [
-          295,
-          24
+          303,
+          35
         ],
         "spec.venafi.tpp.credentialsRef": [
-          296,
-          86
+          304,
+          96
         ],
         "spec.venafi.tpp.credentialsRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.venafi.tpp.url": [
-          297,
-          30
+          305,
+          41
         ],
         "spec.venafi.zone": [
-          298,
-          32
+          306,
+          43
         ],
         "status.acme": [
-          299,
-          300
-        ],
-        "status.acme.lastPrivateKeyHash": [
-          301,
-          302
-        ],
-        "status.acme.lastRegisteredEmail": [
-          303,
-          304
-        ],
-        "status.acme.uri": [
-          305,
-          306
-        ],
-        "status.conditions": [
           307,
           308
         ],
-        "status.conditions.lastTransitionTime": [
+        "status.acme.lastPrivateKeyHash": [
           309,
           310
         ],
-        "status.conditions.message": [
+        "status.acme.lastRegisteredEmail": [
           311,
           312
         ],
-        "status.conditions.observedGeneration": [
+        "status.acme.uri": [
           313,
           314
         ],
-        "status.conditions.reason": [
+        "status.conditions": [
           315,
           316
         ],
-        "": [
+        "status.conditions.lastTransitionTime": [
           317,
           318
+        ],
+        "status.conditions.message": [
+          319,
+          320
+        ],
+        "status.conditions.observedGeneration": [
+          321,
+          322
+        ],
+        "status.conditions.reason": [
+          323,
+          324
+        ],
+        "": [
+          325,
+          326
         ]
       }
     },
@@ -1578,84 +1621,84 @@
       },
       "descriptions": {
         "spec.acme.solvers.dns01.azureDNS.clientID": [
-          319,
-          126
+          327,
+          135
         ],
         "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef": [
-          320,
-          128
+          328,
+          137
         ],
         "spec.acme.solvers.dns01.azureDNS.managedIdentity": [
-          321,
-          130
+          329,
+          139
         ],
         "spec.acme.solvers.dns01.azureDNS.managedIdentity.resourceID": [
-          322,
-          132
+          330,
+          141
         ],
         "spec.acme.solvers.dns01.azureDNS.tenantID": [
-          323,
-          133
+          331,
+          142
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.namespace": [
-          324,
-          172
+          332,
+          180
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.port": [
-          325,
-          173
+          333,
+          181
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          326,
-          204
+          334,
+          212
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           null,
-          212
+          220
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
           null,
-          213
+          221
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          326,
-          204
+          334,
+          212
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
           null,
-          212
+          220
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
           null,
-          213
+          221
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          326,
-          204
+          334,
+          212
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           null,
-          212
+          220
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
           null,
-          213
+          221
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          326,
-          204
+          334,
+          212
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
           null,
-          212
+          220
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
           null,
-          213
+          221
         ],
         "spec.ca.issuingCertificateURLs": [
           null,
-          251
+          259
         ]
       }
     },
@@ -1878,852 +1921,852 @@
       "description": true,
       "descriptions": {
         "apiVersion": [
-          88,
-          87
-        ],
-        "kind": [
-          90,
-          89
-        ],
-        "spec.acme": [
-          92,
-          91
-        ],
-        "spec.acme.caBundle": [
-          94,
-          93
-        ],
-        "spec.acme.disableAccountKeyGeneration": [
-          96,
-          95
-        ],
-        "spec.acme.email": [
           98,
           97
         ],
-        "spec.acme.enableDurationFeature": [
-          327,
+        "kind": [
+          100,
           99
         ],
-        "spec.acme.externalAccountBinding": [
+        "spec.acme": [
           102,
           101
         ],
-        "spec.acme.externalAccountBinding.keyAlgorithm": [
+        "spec.acme.caBundle": [
           104,
           103
         ],
-        "spec.acme.externalAccountBinding.keySecretRef": [
+        "spec.acme.disableAccountKeyGeneration": [
           106,
           105
         ],
-        "spec.acme.externalAccountBinding.keySecretRef.key": [
+        "spec.acme.email": [
           108,
           107
         ],
-        "spec.acme.externalAccountBinding.keySecretRef.name": [
-          110,
+        "spec.acme.enableDurationFeature": [
+          335,
           109
         ],
-        "spec.acme.preferredChain": [
-          328,
+        "spec.acme.externalAccountBinding": [
+          112,
           111
         ],
+        "spec.acme.externalAccountBinding.keyAlgorithm": [
+          114,
+          113
+        ],
+        "spec.acme.externalAccountBinding.keySecretRef": [
+          116,
+          115
+        ],
+        "spec.acme.externalAccountBinding.keySecretRef.key": [
+          118,
+          117
+        ],
+        "spec.acme.externalAccountBinding.keySecretRef.name": [
+          120,
+          119
+        ],
+        "spec.acme.preferredChain": [
+          336,
+          121
+        ],
         "spec.acme.privateKeySecretRef": [
-          113,
-          112
-        ],
-        "spec.acme.privateKeySecretRef.key": [
-          108,
-          107
-        ],
-        "spec.acme.privateKeySecretRef.name": [
-          110,
-          109
-        ],
-        "spec.acme.server": [
-          115,
-          114
-        ],
-        "spec.acme.skipTLSVerify": [
-          117,
-          116
-        ],
-        "spec.acme.solvers": [
-          119,
-          118
-        ],
-        "spec.acme.solvers.dns01": [
-          121,
-          120
-        ],
-        "spec.acme.solvers.dns01.acmeDNS": [
           123,
           122
         ],
-        "spec.acme.solvers.dns01.acmeDNS.accountSecretRef": [
+        "spec.acme.privateKeySecretRef.key": [
+          118,
+          117
+        ],
+        "spec.acme.privateKeySecretRef.name": [
+          120,
+          119
+        ],
+        "spec.acme.server": [
           125,
           124
+        ],
+        "spec.acme.skipTLSVerify": [
+          127,
+          126
+        ],
+        "spec.acme.solvers": [
+          3,
+          128
+        ],
+        "spec.acme.solvers.dns01": [
+          130,
+          129
+        ],
+        "spec.acme.solvers.dns01.acmeDNS": [
+          132,
+          131
+        ],
+        "spec.acme.solvers.dns01.acmeDNS.accountSecretRef": [
+          134,
+          133
         ],
         "spec.acme.solvers.dns01.acmeDNS.accountSecretRef.key": [
-          108,
-          107
+          118,
+          117
         ],
         "spec.acme.solvers.dns01.acmeDNS.accountSecretRef.name": [
-          110,
-          109
+          120,
+          119
         ],
         "spec.acme.solvers.dns01.akamai.accessTokenSecretRef": [
-          125,
-          124
+          134,
+          133
         ],
         "spec.acme.solvers.dns01.akamai.accessTokenSecretRef.key": [
-          108,
-          107
+          118,
+          117
         ],
         "spec.acme.solvers.dns01.akamai.accessTokenSecretRef.name": [
-          110,
-          109
+          120,
+          119
         ],
         "spec.acme.solvers.dns01.akamai.clientSecretSecretRef": [
-          125,
-          124
+          134,
+          133
         ],
         "spec.acme.solvers.dns01.akamai.clientSecretSecretRef.key": [
-          108,
-          107
+          118,
+          117
         ],
         "spec.acme.solvers.dns01.akamai.clientSecretSecretRef.name": [
-          110,
-          109
+          120,
+          119
         ],
         "spec.acme.solvers.dns01.akamai.clientTokenSecretRef": [
-          125,
-          124
+          134,
+          133
         ],
         "spec.acme.solvers.dns01.akamai.clientTokenSecretRef.key": [
-          108,
-          107
+          118,
+          117
         ],
         "spec.acme.solvers.dns01.akamai.clientTokenSecretRef.name": [
-          110,
-          109
+          120,
+          119
         ],
         "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef.key": [
-          108,
-          107
+          118,
+          117
         ],
         "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef.name": [
-          110,
-          109
+          120,
+          119
         ],
         "spec.acme.solvers.dns01.cloudDNS.hostedZoneName": [
-          136,
-          135
-        ],
-        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef": [
-          125,
-          124
-        ],
-        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.key": [
-          108,
-          107
-        ],
-        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.name": [
-          110,
-          109
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef": [
-          138,
-          137
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.key": [
-          108,
-          107
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.name": [
-          110,
-          109
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.key": [
-          108,
-          107
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.name": [
-          110,
-          109
-        ],
-        "spec.acme.solvers.dns01.cnameStrategy": [
-          140,
-          139
-        ],
-        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef": [
-          125,
-          124
-        ],
-        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.key": [
-          108,
-          107
-        ],
-        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.name": [
-          110,
-          109
-        ],
-        "spec.acme.solvers.dns01.rfc2136": [
-          142,
-          141
-        ],
-        "spec.acme.solvers.dns01.rfc2136.nameserver": [
-          34,
-          143
-        ],
-        "spec.acme.solvers.dns01.rfc2136.tsigAlgorithm": [
           145,
           144
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigKeyName": [
+        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef": [
+          134,
+          133
+        ],
+        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.key": [
+          118,
+          117
+        ],
+        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.name": [
+          120,
+          119
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef": [
           147,
           146
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef": [
+        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.key": [
+          118,
+          117
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.name": [
+          120,
+          119
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.key": [
+          118,
+          117
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.name": [
+          120,
+          119
+        ],
+        "spec.acme.solvers.dns01.cnameStrategy": [
           149,
           148
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.key": [
-          108,
-          107
+        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef": [
+          134,
+          133
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.name": [
-          110,
-          109
+        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.key": [
+          118,
+          117
         ],
-        "spec.acme.solvers.dns01.route53.accessKeyID": [
-          4,
+        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.name": [
+          120,
+          119
+        ],
+        "spec.acme.solvers.dns01.rfc2136": [
+          151,
           150
         ],
-        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef": [
-          6,
-          151
+        "spec.acme.solvers.dns01.rfc2136.nameserver": [
+          45,
+          152
         ],
-        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.key": [
-          108,
-          107
-        ],
-        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.name": [
-          110,
-          109
-        ],
-        "spec.acme.solvers.dns01.route53.role": [
+        "spec.acme.solvers.dns01.rfc2136.tsigAlgorithm": [
           154,
           153
         ],
-        "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef": [
-          8,
+        "spec.acme.solvers.dns01.rfc2136.tsigKeyName": [
+          156,
           155
         ],
-        "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef.key": [
-          108,
-          107
+        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef": [
+          158,
+          157
         ],
-        "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef.name": [
-          110,
-          109
+        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.key": [
+          118,
+          117
         ],
-        "spec.acme.solvers.dns01.webhook": [
-          157,
-          156
+        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.name": [
+          120,
+          119
         ],
-        "spec.acme.solvers.dns01.webhook.config": [
-          53,
-          158
-        ],
-        "spec.acme.solvers.dns01.webhook.groupName": [
-          160,
+        "spec.acme.solvers.dns01.route53.accessKeyID": [
+          15,
           159
         ],
-        "spec.acme.solvers.dns01.webhook.solverName": [
-          55,
-          161
+        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef": [
+          17,
+          160
         ],
-        "spec.acme.solvers.http01": [
-          57,
+        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.key": [
+          118,
+          117
+        ],
+        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.name": [
+          120,
+          119
+        ],
+        "spec.acme.solvers.dns01.route53.role": [
+          163,
           162
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute": [
-          164,
-          163
+        "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef": [
+          19,
+          164
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.labels": [
+        "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef.key": [
+          118,
+          117
+        ],
+        "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef.name": [
+          120,
+          119
+        ],
+        "spec.acme.solvers.dns01.webhook": [
           166,
           165
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs": [
-          168,
+        "spec.acme.solvers.dns01.webhook.config": [
+          63,
           167
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.group": [
-          66,
-          169
+        "spec.acme.solvers.dns01.webhook.groupName": [
+          169,
+          168
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.kind": [
-          329,
+        "spec.acme.solvers.dns01.webhook.solverName": [
+          65,
           170
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.name": [
-          70,
+        "spec.acme.solvers.http01": [
+          67,
           171
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.namespace": [
-          330,
-          324
+        "spec.acme.solvers.http01.gatewayHTTPRoute": [
+          173,
+          172
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.port": [
-          331,
-          325
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.sectionName": [
-          332,
+        "spec.acme.solvers.http01.gatewayHTTPRoute.labels": [
+          175,
           174
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.serviceType": [
-          176,
-          175
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs": [
+          6,
+          176
         ],
-        "spec.acme.solvers.http01.ingress": [
-          178,
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.group": [
+          76,
           177
         ],
-        "spec.acme.solvers.http01.ingress.class": [
-          180,
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.kind": [
+          337,
+          178
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.name": [
+          80,
           179
         ],
-        "spec.acme.solvers.http01.ingress.ingressClassName": [
-          182,
-          181
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.namespace": [
+          338,
+          332
         ],
-        "spec.acme.solvers.http01.ingress.ingressTemplate": [
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.port": [
+          339,
+          333
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.sectionName": [
+          340,
+          182
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.serviceType": [
           184,
           183
         ],
-        "spec.acme.solvers.http01.ingress.ingressTemplate.metadata": [
+        "spec.acme.solvers.http01.ingress": [
           186,
           185
         ],
-        "spec.acme.solvers.http01.ingress.name": [
+        "spec.acme.solvers.http01.ingress.class": [
           188,
           187
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate": [
-          77,
+        "spec.acme.solvers.http01.ingress.ingressClassName": [
+          190,
           189
         ],
+        "spec.acme.solvers.http01.ingress.ingressTemplate": [
+          192,
+          191
+        ],
+        "spec.acme.solvers.http01.ingress.ingressTemplate.metadata": [
+          194,
+          193
+        ],
+        "spec.acme.solvers.http01.ingress.name": [
+          196,
+          195
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate": [
+          87,
+          197
+        ],
         "spec.acme.solvers.http01.ingress.podTemplate.metadata": [
-          191,
-          190
+          199,
+          198
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec": [
-          193,
-          192
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          195,
-          194
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
-          197,
-          196
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.values": [
-          199,
-          198
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
-          197,
-          196
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
-          199,
-          198
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           201,
           200
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
-          197,
-          196
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
-          199,
-          198
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
-          197,
-          196
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
-          199,
-          198
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           203,
           202
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
           205,
-          326
+          204
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.values": [
           207,
           206
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
+          205,
+          204
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
+          207,
+          206
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           209,
           208
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
+          205,
+          204
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
+          207,
+          206
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
+          205,
+          204
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
+          207,
+          206
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           211,
           210
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+          213,
+          334
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
           215,
           214
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          207,
-          206
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          209,
-          208
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          211,
-          210
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
           217,
           216
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
           219,
           218
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
-          221,
-          220
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
           223,
           222
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          205,
-          326
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          207,
-          206
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          209,
-          208
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          211,
-          210
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
           215,
           214
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          207,
-          206
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          209,
-          208
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          211,
-          210
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
           217,
           216
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
           219,
           218
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          41,
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
+          225,
           224
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          205,
-          326
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+          227,
+          226
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
-          207,
-          206
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
-          209,
-          208
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
-          211,
-          210
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          215,
-          214
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          207,
-          206
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          209,
-          208
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          211,
-          210
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          217,
-          216
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
-          219,
-          218
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
-          221,
-          220
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
-          226,
-          225
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          205,
-          326
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          207,
-          206
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          209,
-          208
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          211,
-          210
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          215,
-          214
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          207,
-          206
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          209,
-          208
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          211,
-          210
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          217,
-          216
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
-          219,
-          218
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
-          333,
-          227
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.nodeSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
           229,
           228
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.effect": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           231,
           230
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.key": [
-          233,
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          213,
+          334
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          215,
+          214
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          217,
+          216
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          219,
+          218
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          223,
+          222
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          215,
+          214
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          217,
+          216
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          219,
+          218
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          225,
+          224
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          227,
+          226
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+          52,
           232
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.operator": [
-          10,
-          234
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+          213,
+          334
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.tolerationSeconds": [
-          236,
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+          215,
+          214
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
+          217,
+          216
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
+          219,
+          218
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
+          223,
+          222
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
+          215,
+          214
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
+          217,
+          216
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
+          219,
+          218
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
+          225,
+          224
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+          227,
+          226
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+          229,
+          228
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+          234,
+          233
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          213,
+          334
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          215,
+          214
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          217,
+          216
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          219,
+          218
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          223,
+          222
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          215,
+          214
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          217,
+          216
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          219,
+          218
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          225,
+          224
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          227,
+          226
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
+          341,
           235
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.value": [
-          238,
-          237
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.nodeSelector": [
+          237,
+          236
         ],
-        "spec.acme.solvers.http01.ingress.serviceType": [
-          176,
-          175
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.effect": [
+          239,
+          238
         ],
-        "spec.acme.solvers.selector": [
-          240,
-          239
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.key": [
+          241,
+          240
         ],
-        "spec.acme.solvers.selector.dnsNames": [
-          242,
-          241
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.operator": [
+          21,
+          242
         ],
-        "spec.acme.solvers.selector.dnsZones": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.tolerationSeconds": [
           244,
           243
         ],
-        "spec.acme.solvers.selector.matchLabels": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.value": [
           246,
           245
         ],
-        "spec.ca": [
+        "spec.acme.solvers.http01.ingress.serviceType": [
+          184,
+          183
+        ],
+        "spec.acme.solvers.selector": [
           248,
           247
         ],
-        "spec.ca.crlDistributionPoints": [
+        "spec.acme.solvers.selector.dnsNames": [
           250,
           249
         ],
-        "spec.ca.ocspServers": [
+        "spec.acme.solvers.selector.dnsZones": [
+          252,
+          251
+        ],
+        "spec.acme.solvers.selector.matchLabels": [
           254,
           253
         ],
-        "spec.ca.secretName": [
+        "spec.ca": [
           256,
           255
         ],
-        "spec.selfSigned": [
+        "spec.ca.crlDistributionPoints": [
           258,
           257
         ],
-        "spec.selfSigned.crlDistributionPoints": [
-          260,
-          259
-        ],
-        "spec.vault": [
+        "spec.ca.ocspServers": [
           262,
           261
         ],
-        "spec.vault.auth.appRole": [
+        "spec.ca.secretName": [
           264,
           263
         ],
-        "spec.vault.auth.appRole.path": [
+        "spec.selfSigned": [
           266,
           265
         ],
-        "spec.vault.auth.appRole.roleId": [
+        "spec.selfSigned.crlDistributionPoints": [
           268,
           267
         ],
-        "spec.vault.auth.appRole.secretRef": [
+        "spec.vault": [
           270,
           269
         ],
-        "spec.vault.auth.appRole.secretRef.key": [
-          108,
-          107
-        ],
-        "spec.vault.auth.appRole.secretRef.name": [
-          110,
-          109
-        ],
-        "spec.vault.auth.kubernetes": [
+        "spec.vault.auth.appRole": [
           272,
           271
         ],
-        "spec.vault.auth.kubernetes.mountPath": [
+        "spec.vault.auth.appRole.path": [
           274,
           273
         ],
-        "spec.vault.auth.kubernetes.role": [
+        "spec.vault.auth.appRole.roleId": [
           276,
           275
         ],
-        "spec.vault.auth.kubernetes.secretRef": [
+        "spec.vault.auth.appRole.secretRef": [
           278,
           277
         ],
-        "spec.vault.auth.kubernetes.secretRef.key": [
-          108,
-          107
+        "spec.vault.auth.appRole.secretRef.key": [
+          118,
+          117
         ],
-        "spec.vault.auth.kubernetes.secretRef.name": [
-          110,
-          109
+        "spec.vault.auth.appRole.secretRef.name": [
+          120,
+          119
         ],
-        "spec.vault.auth.kubernetes.serviceAccountRef": [
+        "spec.vault.auth.kubernetes": [
           280,
           279
         ],
-        "spec.vault.auth.tokenSecretRef.key": [
-          108,
-          107
-        ],
-        "spec.vault.auth.tokenSecretRef.name": [
-          110,
-          109
-        ],
-        "spec.vault.caBundle": [
+        "spec.vault.auth.kubernetes.mountPath": [
           282,
           281
         ],
-        "spec.vault.caBundleSecretRef": [
+        "spec.vault.auth.kubernetes.role": [
           284,
           283
         ],
-        "spec.vault.caBundleSecretRef.key": [
-          108,
-          107
+        "spec.vault.auth.kubernetes.secretRef": [
+          286,
+          285
         ],
-        "spec.vault.caBundleSecretRef.name": [
-          110,
-          109
+        "spec.vault.auth.kubernetes.secretRef.key": [
+          118,
+          117
         ],
-        "spec.vault.namespace": [
+        "spec.vault.auth.kubernetes.secretRef.name": [
+          120,
+          119
+        ],
+        "spec.vault.auth.kubernetes.serviceAccountRef": [
           288,
           287
         ],
-        "spec.vault.path": [
+        "spec.vault.auth.tokenSecretRef.key": [
+          118,
+          117
+        ],
+        "spec.vault.auth.tokenSecretRef.name": [
+          120,
+          119
+        ],
+        "spec.vault.caBundle": [
           290,
           289
         ],
-        "spec.venafi": [
-          14,
+        "spec.vault.caBundleSecretRef": [
+          292,
           291
         ],
-        "spec.venafi.cloud": [
-          16,
-          292
+        "spec.vault.caBundleSecretRef.key": [
+          118,
+          117
         ],
-        "spec.venafi.cloud.apiTokenSecretRef.key": [
-          108,
-          107
+        "spec.vault.caBundleSecretRef.name": [
+          120,
+          119
         ],
-        "spec.venafi.cloud.apiTokenSecretRef.name": [
-          110,
-          109
-        ],
-        "spec.venafi.cloud.url": [
-          60,
-          293
-        ],
-        "spec.venafi.tpp": [
-          22,
-          294
-        ],
-        "spec.venafi.tpp.caBundle": [
-          24,
+        "spec.vault.namespace": [
+          296,
           295
         ],
-        "spec.venafi.tpp.credentialsRef": [
-          86,
-          296
-        ],
-        "spec.venafi.tpp.credentialsRef.name": [
-          110,
-          109
-        ],
-        "spec.venafi.tpp.url": [
-          30,
+        "spec.vault.path": [
+          298,
           297
         ],
-        "spec.venafi.zone": [
-          32,
-          298
-        ],
-        "status.acme": [
-          300,
+        "spec.venafi": [
+          25,
           299
         ],
-        "status.acme.lastPrivateKeyHash": [
-          302,
+        "spec.venafi.cloud": [
+          27,
+          300
+        ],
+        "spec.venafi.cloud.apiTokenSecretRef.key": [
+          118,
+          117
+        ],
+        "spec.venafi.cloud.apiTokenSecretRef.name": [
+          120,
+          119
+        ],
+        "spec.venafi.cloud.url": [
+          70,
           301
         ],
-        "status.acme.lastRegisteredEmail": [
-          304,
+        "spec.venafi.tpp": [
+          33,
+          302
+        ],
+        "spec.venafi.tpp.caBundle": [
+          35,
           303
         ],
-        "status.acme.uri": [
-          306,
+        "spec.venafi.tpp.credentialsRef": [
+          96,
+          304
+        ],
+        "spec.venafi.tpp.credentialsRef.name": [
+          120,
+          119
+        ],
+        "spec.venafi.tpp.url": [
+          41,
           305
         ],
-        "status.conditions": [
+        "spec.venafi.zone": [
+          43,
+          306
+        ],
+        "status.acme": [
           308,
           307
         ],
-        "status.conditions.lastTransitionTime": [
+        "status.acme.lastPrivateKeyHash": [
           310,
           309
         ],
-        "status.conditions.message": [
+        "status.acme.lastRegisteredEmail": [
           312,
           311
         ],
-        "status.conditions.observedGeneration": [
+        "status.acme.uri": [
           314,
           313
         ],
-        "status.conditions.reason": [
+        "status.conditions": [
           316,
           315
         ],
+        "status.conditions.lastTransitionTime": [
+          318,
+          317
+        ],
+        "status.conditions.message": [
+          320,
+          319
+        ],
+        "status.conditions.observedGeneration": [
+          322,
+          321
+        ],
+        "status.conditions.reason": [
+          324,
+          323
+        ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          334,
+          342,
           null
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          335,
+          343,
           null
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          334,
+          342,
           null
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          335,
+          343,
           null
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          334,
+          342,
           null
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          335,
+          343,
           null
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          334,
+          342,
           null
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          335,
+          343,
           null
         ],
         "": [
-          318,
-          317
+          326,
+          325
         ]
       }
     },
@@ -2944,852 +2987,852 @@
       "description": true,
       "descriptions": {
         "apiVersion": [
-          87,
-          88
-        ],
-        "kind": [
-          89,
-          90
-        ],
-        "spec.acme": [
-          91,
-          92
-        ],
-        "spec.acme.caBundle": [
-          93,
-          94
-        ],
-        "spec.acme.disableAccountKeyGeneration": [
-          95,
-          96
-        ],
-        "spec.acme.email": [
           97,
           98
         ],
-        "spec.acme.enableDurationFeature": [
+        "kind": [
           99,
-          327
+          100
         ],
-        "spec.acme.externalAccountBinding": [
+        "spec.acme": [
           101,
           102
         ],
-        "spec.acme.externalAccountBinding.keyAlgorithm": [
+        "spec.acme.caBundle": [
           103,
           104
         ],
-        "spec.acme.externalAccountBinding.keySecretRef": [
+        "spec.acme.disableAccountKeyGeneration": [
           105,
           106
         ],
-        "spec.acme.externalAccountBinding.keySecretRef.key": [
+        "spec.acme.email": [
           107,
           108
+        ],
+        "spec.acme.enableDurationFeature": [
+          109,
+          335
+        ],
+        "spec.acme.externalAccountBinding": [
+          111,
+          112
+        ],
+        "spec.acme.externalAccountBinding.keyAlgorithm": [
+          113,
+          114
+        ],
+        "spec.acme.externalAccountBinding.keySecretRef": [
+          115,
+          116
+        ],
+        "spec.acme.externalAccountBinding.keySecretRef.key": [
+          117,
+          118
         ],
         "spec.acme.externalAccountBinding.keySecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.acme.preferredChain": [
-          111,
-          328
+          121,
+          336
         ],
         "spec.acme.privateKeySecretRef": [
-          112,
-          113
-        ],
-        "spec.acme.privateKeySecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.privateKeySecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.server": [
-          114,
-          115
-        ],
-        "spec.acme.skipTLSVerify": [
-          116,
-          117
-        ],
-        "spec.acme.solvers": [
-          118,
-          119
-        ],
-        "spec.acme.solvers.dns01": [
-          120,
-          121
-        ],
-        "spec.acme.solvers.dns01.acmeDNS": [
           122,
           123
         ],
-        "spec.acme.solvers.dns01.acmeDNS.accountSecretRef": [
+        "spec.acme.privateKeySecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.privateKeySecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.server": [
           124,
           125
+        ],
+        "spec.acme.skipTLSVerify": [
+          126,
+          127
+        ],
+        "spec.acme.solvers": [
+          128,
+          3
+        ],
+        "spec.acme.solvers.dns01": [
+          129,
+          130
+        ],
+        "spec.acme.solvers.dns01.acmeDNS": [
+          131,
+          132
+        ],
+        "spec.acme.solvers.dns01.acmeDNS.accountSecretRef": [
+          133,
+          134
         ],
         "spec.acme.solvers.dns01.acmeDNS.accountSecretRef.key": [
-          107,
-          108
+          117,
+          118
         ],
         "spec.acme.solvers.dns01.acmeDNS.accountSecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.acme.solvers.dns01.akamai.accessTokenSecretRef": [
-          124,
-          125
+          133,
+          134
         ],
         "spec.acme.solvers.dns01.akamai.accessTokenSecretRef.key": [
-          107,
-          108
+          117,
+          118
         ],
         "spec.acme.solvers.dns01.akamai.accessTokenSecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.acme.solvers.dns01.akamai.clientSecretSecretRef": [
-          124,
-          125
+          133,
+          134
         ],
         "spec.acme.solvers.dns01.akamai.clientSecretSecretRef.key": [
-          107,
-          108
+          117,
+          118
         ],
         "spec.acme.solvers.dns01.akamai.clientSecretSecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.acme.solvers.dns01.akamai.clientTokenSecretRef": [
-          124,
-          125
+          133,
+          134
         ],
         "spec.acme.solvers.dns01.akamai.clientTokenSecretRef.key": [
-          107,
-          108
+          117,
+          118
         ],
         "spec.acme.solvers.dns01.akamai.clientTokenSecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef.key": [
-          107,
-          108
+          117,
+          118
         ],
         "spec.acme.solvers.dns01.azureDNS.clientSecretSecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.acme.solvers.dns01.cloudDNS.hostedZoneName": [
-          135,
-          136
-        ],
-        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef": [
-          124,
-          125
-        ],
-        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef": [
-          137,
-          138
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.cnameStrategy": [
-          139,
-          140
-        ],
-        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef": [
-          124,
-          125
-        ],
-        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.rfc2136": [
-          141,
-          142
-        ],
-        "spec.acme.solvers.dns01.rfc2136.nameserver": [
-          143,
-          34
-        ],
-        "spec.acme.solvers.dns01.rfc2136.tsigAlgorithm": [
           144,
           145
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigKeyName": [
+        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef": [
+          133,
+          134
+        ],
+        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.cloudDNS.serviceAccountSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef": [
           146,
           147
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef": [
+        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiKeySecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.cloudflare.apiTokenSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.cnameStrategy": [
           148,
           149
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.key": [
-          107,
-          108
+        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef": [
+          133,
+          134
         ],
-        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.name": [
-          109,
-          110
+        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.key": [
+          117,
+          118
         ],
-        "spec.acme.solvers.dns01.route53.accessKeyID": [
+        "spec.acme.solvers.dns01.digitalocean.tokenSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.rfc2136": [
           150,
-          4
+          151
         ],
-        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef": [
-          151,
-          6
+        "spec.acme.solvers.dns01.rfc2136.nameserver": [
+          152,
+          45
         ],
-        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.acme.solvers.dns01.route53.role": [
+        "spec.acme.solvers.dns01.rfc2136.tsigAlgorithm": [
           153,
           154
         ],
-        "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef": [
+        "spec.acme.solvers.dns01.rfc2136.tsigKeyName": [
           155,
-          8
+          156
+        ],
+        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef": [
+          157,
+          158
+        ],
+        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.rfc2136.tsigSecretSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.route53.accessKeyID": [
+          159,
+          15
+        ],
+        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef": [
+          160,
+          17
+        ],
+        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.acme.solvers.dns01.route53.role": [
+          162,
+          163
+        ],
+        "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef": [
+          164,
+          19
         ],
         "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef.key": [
-          107,
-          108
+          117,
+          118
         ],
         "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.acme.solvers.dns01.webhook": [
-          156,
-          157
-        ],
-        "spec.acme.solvers.dns01.webhook.config": [
-          158,
-          53
-        ],
-        "spec.acme.solvers.dns01.webhook.groupName": [
-          159,
-          160
-        ],
-        "spec.acme.solvers.dns01.webhook.solverName": [
-          161,
-          55
-        ],
-        "spec.acme.solvers.http01": [
-          162,
-          57
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute": [
-          163,
-          164
-        ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.labels": [
           165,
           166
         ],
-        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs": [
+        "spec.acme.solvers.dns01.webhook.config": [
           167,
-          168
+          63
+        ],
+        "spec.acme.solvers.dns01.webhook.groupName": [
+          168,
+          169
+        ],
+        "spec.acme.solvers.dns01.webhook.solverName": [
+          170,
+          65
+        ],
+        "spec.acme.solvers.http01": [
+          171,
+          67
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute": [
+          172,
+          173
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.labels": [
+          174,
+          175
+        ],
+        "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs": [
+          176,
+          6
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.group": [
-          169,
-          66
+          177,
+          76
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.kind": [
-          336,
-          329
+          344,
+          337
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.name": [
-          171,
-          70
+          179,
+          80
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.namespace": [
-          337,
-          330
+          345,
+          338
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.port": [
-          338,
-          331
+          346,
+          339
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.sectionName": [
-          339,
-          332
+          347,
+          340
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.serviceType": [
-          175,
-          176
-        ],
-        "spec.acme.solvers.http01.ingress": [
-          177,
-          178
-        ],
-        "spec.acme.solvers.http01.ingress.class": [
-          179,
-          180
-        ],
-        "spec.acme.solvers.http01.ingress.ingressClassName": [
-          181,
-          182
-        ],
-        "spec.acme.solvers.http01.ingress.ingressTemplate": [
           183,
           184
         ],
-        "spec.acme.solvers.http01.ingress.ingressTemplate.metadata": [
+        "spec.acme.solvers.http01.ingress": [
           185,
           186
         ],
-        "spec.acme.solvers.http01.ingress.name": [
+        "spec.acme.solvers.http01.ingress.class": [
           187,
           188
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate": [
+        "spec.acme.solvers.http01.ingress.ingressClassName": [
           189,
-          77
+          190
+        ],
+        "spec.acme.solvers.http01.ingress.ingressTemplate": [
+          191,
+          192
+        ],
+        "spec.acme.solvers.http01.ingress.ingressTemplate.metadata": [
+          193,
+          194
+        ],
+        "spec.acme.solvers.http01.ingress.name": [
+          195,
+          196
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate": [
+          197,
+          87
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.metadata": [
-          190,
-          191
+          198,
+          199
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec": [
-          192,
-          193
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
-          194,
-          195
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
-          196,
-          197
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.values": [
-          198,
-          199
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
-          196,
-          197
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
-          198,
-          199
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           200,
           201
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
-          196,
-          197
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
-          198,
-          199
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
-          196,
-          197
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
-          198,
-          199
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           202,
           203
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.operator": [
           204,
           205
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchExpressions.values": [
           206,
           207
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.operator": [
+          204,
+          205
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.preferredDuringSchedulingIgnoredDuringExecution.preference.matchFields.values": [
+          206,
+          207
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           208,
           209
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.operator": [
+          204,
+          205
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchExpressions.values": [
+          206,
+          207
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.operator": [
+          204,
+          205
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.nodeAffinity.requiredDuringSchedulingIgnoredDuringExecution.nodeSelectorTerms.matchFields.values": [
+          206,
+          207
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           210,
           211
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
           212,
-          334
+          213
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          213,
-          335
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
           214,
           215
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
           216,
           217
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
           218,
           219
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           220,
-          221
+          342
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
+          221,
+          343
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
           222,
           223
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          204,
-          205
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          212,
-          334
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          213,
-          335
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
           214,
           215
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
           216,
           217
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
           218,
           219
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
           224,
-          41
+          225
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          204,
-          205
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+          226,
+          227
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
-          212,
-          334
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
-          213,
-          335
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          214,
-          215
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          216,
-          217
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
-          218,
-          219
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
-          220,
-          221
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
-          225,
-          226
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          204,
-          205
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
-          212,
-          334
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
-          213,
-          335
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          214,
-          215
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
-          206,
-          207
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
-          208,
-          209
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
-          210,
-          211
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          216,
-          217
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
-          218,
-          219
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
-          227,
-          333
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.nodeSelector": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
           228,
           229
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.effect": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
           230,
           231
         ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.key": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          212,
+          213
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+          220,
+          342
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
+          221,
+          343
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          222,
+          223
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          224,
+          225
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          226,
+          227
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution": [
           232,
-          233
+          52
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
+          212,
+          213
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
+          220,
+          342
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
+          221,
+          343
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
+          222,
+          223
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
+          224,
+          225
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.topologyKey": [
+          226,
+          227
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.weight": [
+          228,
+          229
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution": [
+          233,
+          234
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
+          212,
+          213
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
+          220,
+          342
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
+          221,
+          343
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
+          222,
+          223
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.operator": [
+          214,
+          215
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchExpressions.values": [
+          216,
+          217
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector.matchLabels": [
+          218,
+          219
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
+          224,
+          225
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.topologyKey": [
+          226,
+          227
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.imagePullSecrets.name": [
+          235,
+          341
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.nodeSelector": [
+          236,
+          237
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.effect": [
+          238,
+          239
+        ],
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.key": [
+          240,
+          241
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.operator": [
-          234,
-          10
+          242,
+          21
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.tolerationSeconds": [
-          235,
-          236
-        ],
-        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.value": [
-          237,
-          238
-        ],
-        "spec.acme.solvers.http01.ingress.serviceType": [
-          175,
-          176
-        ],
-        "spec.acme.solvers.selector": [
-          239,
-          240
-        ],
-        "spec.acme.solvers.selector.dnsNames": [
-          241,
-          242
-        ],
-        "spec.acme.solvers.selector.dnsZones": [
           243,
           244
         ],
-        "spec.acme.solvers.selector.matchLabels": [
+        "spec.acme.solvers.http01.ingress.podTemplate.spec.tolerations.value": [
           245,
           246
         ],
-        "spec.ca": [
+        "spec.acme.solvers.http01.ingress.serviceType": [
+          183,
+          184
+        ],
+        "spec.acme.solvers.selector": [
           247,
           248
         ],
-        "spec.ca.crlDistributionPoints": [
+        "spec.acme.solvers.selector.dnsNames": [
           249,
           250
         ],
-        "spec.ca.ocspServers": [
+        "spec.acme.solvers.selector.dnsZones": [
+          251,
+          252
+        ],
+        "spec.acme.solvers.selector.matchLabels": [
           253,
           254
         ],
-        "spec.ca.secretName": [
+        "spec.ca": [
           255,
           256
         ],
-        "spec.selfSigned": [
+        "spec.ca.crlDistributionPoints": [
           257,
           258
         ],
-        "spec.selfSigned.crlDistributionPoints": [
-          259,
-          260
-        ],
-        "spec.vault": [
+        "spec.ca.ocspServers": [
           261,
           262
         ],
-        "spec.vault.auth.appRole": [
+        "spec.ca.secretName": [
           263,
           264
         ],
-        "spec.vault.auth.appRole.path": [
+        "spec.selfSigned": [
           265,
           266
         ],
-        "spec.vault.auth.appRole.roleId": [
+        "spec.selfSigned.crlDistributionPoints": [
           267,
           268
         ],
-        "spec.vault.auth.appRole.secretRef": [
+        "spec.vault": [
           269,
           270
         ],
-        "spec.vault.auth.appRole.secretRef.key": [
-          107,
-          108
-        ],
-        "spec.vault.auth.appRole.secretRef.name": [
-          109,
-          110
-        ],
-        "spec.vault.auth.kubernetes": [
+        "spec.vault.auth.appRole": [
           271,
           272
         ],
-        "spec.vault.auth.kubernetes.mountPath": [
+        "spec.vault.auth.appRole.path": [
           273,
           274
         ],
-        "spec.vault.auth.kubernetes.role": [
+        "spec.vault.auth.appRole.roleId": [
           275,
           276
         ],
-        "spec.vault.auth.kubernetes.secretRef": [
+        "spec.vault.auth.appRole.secretRef": [
           277,
           278
         ],
-        "spec.vault.auth.kubernetes.secretRef.key": [
-          107,
-          108
+        "spec.vault.auth.appRole.secretRef.key": [
+          117,
+          118
         ],
-        "spec.vault.auth.kubernetes.secretRef.name": [
-          109,
-          110
+        "spec.vault.auth.appRole.secretRef.name": [
+          119,
+          120
         ],
-        "spec.vault.auth.kubernetes.serviceAccountRef": [
+        "spec.vault.auth.kubernetes": [
           279,
           280
         ],
-        "spec.vault.auth.tokenSecretRef.key": [
-          107,
-          108
-        ],
-        "spec.vault.auth.tokenSecretRef.name": [
-          109,
-          110
-        ],
-        "spec.vault.caBundle": [
+        "spec.vault.auth.kubernetes.mountPath": [
           281,
           282
         ],
-        "spec.vault.caBundleSecretRef": [
+        "spec.vault.auth.kubernetes.role": [
           283,
           284
         ],
-        "spec.vault.caBundleSecretRef.key": [
-          107,
-          108
+        "spec.vault.auth.kubernetes.secretRef": [
+          285,
+          286
         ],
-        "spec.vault.caBundleSecretRef.name": [
-          109,
-          110
+        "spec.vault.auth.kubernetes.secretRef.key": [
+          117,
+          118
         ],
-        "spec.vault.namespace": [
+        "spec.vault.auth.kubernetes.secretRef.name": [
+          119,
+          120
+        ],
+        "spec.vault.auth.kubernetes.serviceAccountRef": [
           287,
           288
         ],
-        "spec.vault.path": [
+        "spec.vault.auth.tokenSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.vault.auth.tokenSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.vault.caBundle": [
           289,
           290
         ],
-        "spec.venafi": [
+        "spec.vault.caBundleSecretRef": [
           291,
-          14
+          292
+        ],
+        "spec.vault.caBundleSecretRef.key": [
+          117,
+          118
+        ],
+        "spec.vault.caBundleSecretRef.name": [
+          119,
+          120
+        ],
+        "spec.vault.namespace": [
+          295,
+          296
+        ],
+        "spec.vault.path": [
+          297,
+          298
+        ],
+        "spec.venafi": [
+          299,
+          25
         ],
         "spec.venafi.cloud": [
-          292,
-          16
+          300,
+          27
         ],
         "spec.venafi.cloud.apiTokenSecretRef.key": [
-          107,
-          108
+          117,
+          118
         ],
         "spec.venafi.cloud.apiTokenSecretRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.venafi.cloud.url": [
-          293,
-          60
+          301,
+          70
         ],
         "spec.venafi.tpp": [
-          294,
-          22
+          302,
+          33
         ],
         "spec.venafi.tpp.caBundle": [
-          295,
-          24
+          303,
+          35
         ],
         "spec.venafi.tpp.credentialsRef": [
-          296,
-          86
+          304,
+          96
         ],
         "spec.venafi.tpp.credentialsRef.name": [
-          109,
-          110
+          119,
+          120
         ],
         "spec.venafi.tpp.url": [
-          297,
-          30
+          305,
+          41
         ],
         "spec.venafi.zone": [
-          298,
-          32
+          306,
+          43
         ],
         "status.acme": [
-          299,
-          300
-        ],
-        "status.acme.lastPrivateKeyHash": [
-          301,
-          302
-        ],
-        "status.acme.lastRegisteredEmail": [
-          303,
-          304
-        ],
-        "status.acme.uri": [
-          305,
-          306
-        ],
-        "status.conditions": [
           307,
           308
         ],
-        "status.conditions.lastTransitionTime": [
+        "status.acme.lastPrivateKeyHash": [
           309,
           310
         ],
-        "status.conditions.message": [
+        "status.acme.lastRegisteredEmail": [
           311,
           312
         ],
-        "status.conditions.observedGeneration": [
+        "status.acme.uri": [
           313,
           314
         ],
-        "status.conditions.reason": [
+        "status.conditions": [
           315,
           316
         ],
-        "": [
+        "status.conditions.lastTransitionTime": [
           317,
           318
+        ],
+        "status.conditions.message": [
+          319,
+          320
+        ],
+        "status.conditions.observedGeneration": [
+          321,
+          322
+        ],
+        "status.conditions.reason": [
+          323,
+          324
+        ],
+        "": [
+          325,
+          326
         ]
       }
     },
@@ -3812,52 +3855,52 @@
       },
       "descriptions": {
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          326,
-          204
+          334,
+          212
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           null,
-          212
+          220
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
           null,
-          213
+          221
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          326,
-          204
+          334,
+          212
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
           null,
-          212
+          220
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
           null,
-          213
+          221
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.labelSelector": [
-          326,
-          204
+          334,
+          212
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.matchLabelKeys": [
           null,
-          212
+          220
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.mismatchLabelKeys": [
           null,
-          213
+          221
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.labelSelector": [
-          326,
-          204
+          334,
+          212
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.matchLabelKeys": [
           null,
-          212
+          220
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.mismatchLabelKeys": [
           null,
-          213
+          221
         ]
       }
     },
@@ -3878,36 +3921,36 @@
       ],
       "descriptions": {
         "spec.acme.solvers.http01.ingress.class": [
-          340,
-          179
+          348,
+          187
         ],
         "spec.acme.solvers.http01.ingress.ingressClassName": [
           null,
-          181
+          189
         ],
         "spec.acme.solvers.http01.ingress.name": [
-          341,
-          187
+          349,
+          195
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec": [
-          342,
-          192
+          350,
+          200
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.imagePullSecrets": [
           null,
-          343
+          351
         ],
         "spec.vault.auth.kubernetes.secretRef": [
           null,
-          277
+          285
         ],
         "spec.vault.auth.kubernetes.serviceAccountRef": [
           null,
-          279
+          287
         ],
         "status.acme.lastPrivateKeyHash": [
           null,
-          301
+          309
         ]
       }
     },
@@ -3928,39 +3971,39 @@
       "descriptions": {
         "spec.acme.caBundle": [
           null,
-          93
+          103
         ],
         "spec.acme.skipTLSVerify": [
-          344,
-          116
+          352,
+          126
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs": [
-          345,
-          167
+          353,
+          176
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.group": [
-          346,
-          169
+          354,
+          177
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.kind": [
-          347,
-          336
+          355,
+          344
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.namespace": [
-          348,
-          337
+          356,
+          345
         ],
         "spec.vault.caBundle": [
-          349,
-          281
+          357,
+          289
         ],
         "spec.vault.caBundleSecretRef": [
-          350,
-          283
+          358,
+          291
         ],
         "spec.venafi.tpp.caBundle": [
-          351,
-          295
+          359,
+          303
         ]
       }
     },
@@ -3976,24 +4019,24 @@
       },
       "descriptions": {
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.kind": [
-          352,
-          347
+          360,
+          355
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.port": [
           null,
-          338
+          346
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs.sectionName": [
-          353,
-          339
+          361,
+          347
         ],
         "spec.vault.caBundle": [
-          354,
-          349
+          362,
+          357
         ],
         "spec.vault.caBundleSecretRef": [
           null,
-          350
+          358
         ]
       }
     },
@@ -4015,48 +4058,48 @@
       },
       "descriptions": {
         "spec.acme.solvers.dns01.route53.accessKeyID": [
-          355,
-          150
+          363,
+          159
         ],
         "spec.acme.solvers.dns01.route53.accessKeyIDSecretRef": [
           null,
-          151
+          160
         ],
         "spec.acme.solvers.dns01.route53.secretAccessKeySecretRef": [
-          356,
-          155
+          364,
+          164
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          357,
-          214
+          365,
+          222
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          358,
-          216
+          366,
+          224
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          357,
-          214
+          365,
+          222
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          358,
-          216
+          366,
+          224
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          357,
-          214
+          365,
+          222
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          358,
-          216
+          366,
+          224
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          357,
-          214
+          365,
+          222
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          358,
-          216
+          366,
+          224
         ]
       }
     },
@@ -4069,12 +4112,12 @@
       },
       "descriptions": {
         "spec.acme.solvers.http01.gatewayHTTPRoute.labels": [
-          359,
-          165
+          367,
+          174
         ],
         "spec.acme.solvers.http01.gatewayHTTPRoute.parentRefs": [
           null,
-          345
+          353
         ]
       }
     },
@@ -4095,39 +4138,39 @@
       "descriptions": {
         "spec.acme.solvers.dns01.azureDNS.environment": [
           null,
-          360
+          368
         ],
         "spec.acme.solvers.dns01.azureDNS.hostedZoneName": [
           null,
-          361
+          369
         ],
         "spec.acme.solvers.dns01.azureDNS.managedIdentity": [
           null,
-          321
+          329
         ],
         "spec.acme.solvers.dns01.azureDNS.resourceGroupName": [
           null,
-          362
+          370
         ],
         "spec.acme.solvers.dns01.azureDNS.subscriptionID": [
           null,
-          363
+          371
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          364,
-          357
+          372,
+          365
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          364,
-          357
+          372,
+          365
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
-          364,
-          357
+          372,
+          365
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
-          364,
-          357
+          372,
+          365
         ]
       }
     },
@@ -4138,12 +4181,12 @@
       ],
       "descriptions": {
         "spec.acme.solvers.http01.gatewayHTTPRoute.serviceType": [
-          365,
-          175
+          373,
+          183
         ],
         "spec.acme.solvers.http01.ingress.serviceType": [
-          365,
-          175
+          373,
+          183
         ]
       }
     },
@@ -4160,23 +4203,23 @@
       "descriptions": {
         "spec.acme.solvers.http01.gatewayHTTPRoute": [
           null,
-          163
+          172
         ],
         "spec.acme.solvers.http01.ingress.ingressTemplate": [
-          366,
-          183
+          374,
+          191
         ],
         "spec.acme.solvers.http01.ingress.podTemplate": [
-          367,
-          189
+          375,
+          197
         ],
         "spec.acme.solvers.http01.ingress.serviceType": [
-          368,
-          365
+          376,
+          373
         ],
         "spec.vault.caBundle": [
-          369,
-          354
+          377,
+          362
         ]
       }
     },
@@ -4199,40 +4242,40 @@
       },
       "descriptions": {
         "spec.acme.externalAccountBinding.keyAlgorithm": [
-          370,
-          103
+          378,
+          113
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
           null,
-          364
+          372
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          371,
-          358
+          379,
+          366
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
           null,
-          364
+          372
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          371,
-          358
+          379,
+          366
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaceSelector": [
           null,
-          364
+          372
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.preferredDuringSchedulingIgnoredDuringExecution.podAffinityTerm.namespaces": [
-          371,
-          358
+          379,
+          366
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaceSelector": [
           null,
-          364
+          372
         ],
         "spec.acme.solvers.http01.ingress.podTemplate.spec.affinity.podAntiAffinity.requiredDuringSchedulingIgnoredDuringExecution.namespaces": [
-          371,
-          358
+          379,
+          366
         ]
       }
     },
@@ -4245,12 +4288,12 @@
       },
       "descriptions": {
         "spec.ca.ocspServers": [
-          372,
-          253
+          380,
+          261
         ],
         "status.conditions.observedGeneration": [
           null,
-          313
+          321
         ]
       }
     },
@@ -4265,15 +4308,15 @@
       "descriptions": {
         "spec.ca.ocspServers": [
           null,
-          372
+          380
         ],
         "status.conditions.status": [
-          373,
-          374
+          381,
+          382
         ],
         "status.conditions.type": [
-          375,
-          376
+          383,
+          384
         ]
       }
     },
@@ -4284,12 +4327,23 @@
       "descriptions": {
         "spec.acme.enableDurationFeature": [
           null,
-          99
+          109
         ]
       }
     }
   },
   "texts": [
+    "PreferredChain is the chain to use if the ACME server outputs multiple.\nPreferredChain is no guarantee that this one gets delivered by the ACME\nendpoint.\nFor example, for Let's Encrypt's DST cross-sign you would use:\n\"DST Root CA X3\" or \"ISRG Root X1\" for the newer Let's Encrypt root CA.\nThis value picks the first certificate bundle in the combined set of\nACME default and alternative chains that has a root-most certificate with\nthis value as its issuer's commonname.",
+    "PreferredChain is the chain to use if the ACME server outputs multiple.\nPreferredChain is no guarantee that this one gets delivered by the ACME\nendpoint.\nFor example, for Let's Encrypt's DST cross-sign you would use:\n\"DST Root CA X3\" or \"ISRG Root X1\" for the newer Let's Encrypt root CA.\nThis value picks the first certificate bundle in the combined set of\nACME default and alternative chains that has a root-most certificate with\nthis value as its issuer's common name.",
+    "RenewalInformationSource allows fetching ACME Renewal Information from the ACME CA\nserver. Default is `ARI`.",
+    "Solvers is a list of challenge solvers that will be used to solve\nACME challenges for the matching domains.\nSolver configurations must be provided in order to obtain certificates\nfrom an ACME server.\nFor more information, see: https://cert-manager.io/docs/configuration/acme/",
+    "Solvers is a list of challenge solvers that will be used to solve\nACME challenges for the matching domains.\nSolver configurations must be provided in order to obtain certificates\nfrom an ACME server, unless the ACME server pre-authorizes every\nidentifier on every order, including renewals, out of band\n(e.g. pre-validated domains), in which case solvers may be omitted\nand no Challenge resources will be created. If any identifier on an\norder is not pre-authorized and no solver matches it, the order will\nremain pending indefinitely, with only a Warning event recorded\nagainst it.\nFor more information, see: https://cert-manager.io/docs/configuration/acme/",
+    "Nameservers defines a list of DNS nameservers to use for DNS01 propagation\nchecks. Each entry must be in the format `<host>:<port>` for plain DNS,\nwhere host may be an IP address or hostname, or\n`https://<DoH RFC 8484 server address>` for DNS over HTTPS. If not set,\nthe controller's configured global DNS01 recursive nameservers are used.\nWhen specified, this overrides the global nameservers for this solver\nonly, and disables the authoritative nameserver check.",
+    "When solving an HTTP-01 challenge, cert-manager creates an HTTPRoute.\ncert-manager needs to know which parentRefs should be used when creating\nthe HTTPRoute. Usually, the parentRef references a Gateway. See:\nhttps://gateway-api.sigs.k8s.io/api-types/httproute/#attaching-to-gateways",
+    "When solving an HTTP-01 challenge, cert-manager creates an HTTPRoute.\ncert-manager needs to know which parentRefs should be used when creating\nthe HTTPRoute. Usually, the parentRef references a Gateway. See:\nhttps://gateway-api.sigs.k8s.io/reference/api-types/httproute/#attaching-to-gateways",
+    "TSGID is the Tenant Service Group ID used to scope the OAuth 2.0 access token,\nfor example \"1234567890\". The tsg_id: prefix is added automatically.\nThis field is required.",
+    "TSGID is the Tenant Service Group ID used to scope the OAuth 2.0 access token,\nfor example \"1234567890\". The tsg_id: prefix is added automatically.\nIt must be the 10-digit TSG ID of the tenant, not a workspace ID. If it is\nshorter than 10 digits, for example because a workspace ID was used by\nmistake, the Issuer does not become Ready and reports that the scope is\nnot in the format \"tsg_id:<TSG_ID>\". To issue certificates in a\nworkspace, set WorkspaceID as well.\nThis field is required.",
+    "WorkspaceID is the ID of the NGTS workspace to send requests to,\nfor example \"1001\". When set, it is sent as the workspace_id query\nparameter on every NGTS API request. It does not replace TSGID: the\naccess token is still scoped to the tenant, so TSGID must remain the\ntenant's 10-digit TSG ID. If not set, no workspace is sent.",
     "WaitInsteadOfSelfCheck, if set, skips cert-manager's self-check and\ninstead waits this long after presentation before asking the ACME server\nto validate the challenge.\n\nThis is an advanced escape hatch for environments where cert-manager's\nself-check cannot succeed from its own network or DNS viewpoint even\nthough the ACME server can still validate successfully, for example due\nto split-horizon DNS or NAT hairpinning.\n\nA value of 0 skips the self-check and asks the ACME server to validate\nimmediately after presentation, relying on the ACME server's own\nvalidation retries (RFC 8555 section 8.2) to succeed once the challenge\nhas propagated. A negative duration is rejected.\nValue must be in units accepted by Go time.ParseDuration https://golang.org/pkg/time/#ParseDuration,\nfor example `30s` or `2m`.",
     "AWS authenticates with Vault using AWS IAM authentication.\nThis allows authentication using IAM roles for service accounts (IRSA),\nEKS Pod Identity (PIA), or ambient credentials (EC2 instance profiles, ECS task role).",
     "NGTS specifies Palo Alto Networks Next Generation Trust Services (NGTS) configuration\nusing OAuth 2.0 Client Credentials. Only one of tpp, cloud, or ngts may be specified.",
@@ -4335,7 +4389,6 @@
     "The scheduler will prefer to schedule pods to nodes that satisfy\nthe anti-affinity expressions specified by this field, but it may choose\na node that violates one or more of the expressions. The node that is\nmost preferred is the one with the greatest sum of weights, i.e.\nfor each node that meets all of the scheduling requirements (resource\nrequest, requiredDuringScheduling anti-affinity expressions, etc.),\ncompute a sum by iterating through the elements of this field and subtracting\n\"weight\" from the sum if the node has pods which matches the corresponding podAffinityTerm; the\nnode(s) with the highest sum are the most preferred.",
     "If specified, the pod's resource requirements.\nThese values override the global resource configuration flags.\nNote that when only specifying resource limits, ensure they are greater than or equal\nto the corresponding global resource requests configured via controller flags\n(--acme-http01-solver-resource-request-cpu, --acme-http01-solver-resource-request-memory).\nKubernetes will reject pod creation if limits are lower than requests, causing challenge failures.",
     "PreferredChain is the chain to use if the ACME server outputs multiple.\nPreferredChain is no guarantee that this one gets delivered by the ACME\nendpoint.\nFor example, for Let's Encrypt's DST crosssign you would use:\n\"DST Root CA X3\" or \"ISRG Root X1\" for the newer Let's Encrypt root CA.\nThis value picks the first certificate bundle in the combined set of\nACME default and alternative chains that has a root-most certificate with\nthis value as its issuer's commonname.",
-    "PreferredChain is the chain to use if the ACME server outputs multiple.\nPreferredChain is no guarantee that this one gets delivered by the ACME\nendpoint.\nFor example, for Let's Encrypt's DST cross-sign you would use:\n\"DST Root CA X3\" or \"ISRG Root X1\" for the newer Let's Encrypt root CA.\nThis value picks the first certificate bundle in the combined set of\nACME default and alternative chains that has a root-most certificate with\nthis value as its issuer's commonname.",
     "Profile allows requesting a certificate profile from the ACME server.\nSupported profiles are listed by the server's ACME directory URL.",
     "client ID of the managed identity, can not be used at the same time as resourceID",
     "client ID of the managed identity, cannot be used at the same time as resourceID",
@@ -4409,7 +4462,6 @@
     "INSECURE: Enables or disables validation of the ACME server TLS certificate. If true, requests to the ACME server will not have the TLS certificate chain validated. Mutually exclusive with CABundle; prefer using CABundle to prevent various kinds of security vulnerabilities. Only enable this option in development environments. If CABundle and SkipTLSVerify are unset, the system certificate bundle inside the container is used to validate the TLS connection. Defaults to false.",
     "INSECURE: Enables or disables validation of the ACME server TLS certificate.\nIf true, requests to the ACME server will not have the TLS certificate chain\nvalidated.\nMutually exclusive with CABundle; prefer using CABundle to prevent various\nkinds of security vulnerabilities.\nOnly enable this option in development environments.\nIf CABundle and SkipTLSVerify are unset, the system certificate bundle inside\nthe container is used to validate the TLS connection.\nDefaults to false.",
     "Solvers is a list of challenge solvers that will be used to solve ACME challenges for the matching domains. Solver configurations must be provided in order to obtain certificates from an ACME server. For more information, see: https://cert-manager.io/docs/configuration/acme/",
-    "Solvers is a list of challenge solvers that will be used to solve\nACME challenges for the matching domains.\nSolver configurations must be provided in order to obtain certificates\nfrom an ACME server.\nFor more information, see: https://cert-manager.io/docs/configuration/acme/",
     "Configures cert-manager to attempt to complete authorizations by performing the DNS01 challenge flow.",
     "Configures cert-manager to attempt to complete authorizations by\nperforming the DNS01 challenge flow.",
     "Use the 'ACME DNS' (https://github.com/joohoi/acme-dns) API to manage DNS01 challenge records.",
@@ -4458,7 +4510,6 @@
     "Custom labels that will be applied to HTTPRoutes created by cert-manager while solving HTTP-01 challenges.",
     "Custom labels that will be applied to HTTPRoutes created by cert-manager\nwhile solving HTTP-01 challenges.",
     "When solving an HTTP-01 challenge, cert-manager creates an HTTPRoute. cert-manager needs to know which parentRefs should be used when creating the HTTPRoute. Usually, the parentRef references a Gateway. See: https://gateway-api.sigs.k8s.io/api-types/httproute/#attaching-to-gateways",
-    "When solving an HTTP-01 challenge, cert-manager creates an HTTPRoute.\ncert-manager needs to know which parentRefs should be used when creating\nthe HTTPRoute. Usually, the parentRef references a Gateway. See:\nhttps://gateway-api.sigs.k8s.io/api-types/httproute/#attaching-to-gateways",
     "Group is the group of the referent. When unspecified, \"gateway.networking.k8s.io\" is inferred. To set the core API group (such as for a \"Service\" kind referent), Group must be explicitly set to \"\" (empty string). \n Support: Core",
     "Kind is kind of the referent. \n There are two kinds of parent resources with \"Core\" support: \n * Gateway (Gateway conformance profile) * Service (Mesh conformance profile, experimental, ClusterIP Services only) \n Support for other resources is Implementation-Specific.",
     "Name is the name of the referent. \n Support: Core",

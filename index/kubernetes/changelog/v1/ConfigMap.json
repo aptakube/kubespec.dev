@@ -1,13 +1,39 @@
 {
   "versions": {
+    "v1.38.0": {
+      "descriptionChanged": [
+        "binaryData",
+        "data",
+        "immutable",
+        "metadata"
+      ],
+      "descriptions": {
+        "binaryData": [
+          0,
+          1
+        ],
+        "data": [
+          2,
+          3
+        ],
+        "immutable": [
+          4,
+          5
+        ],
+        "metadata": [
+          6,
+          7
+        ]
+      }
+    },
     "v1.37.0": {
       "descriptionChanged": [
         "binaryData"
       ],
       "descriptions": {
         "binaryData": [
-          0,
-          1
+          8,
+          0
         ]
       }
     },
@@ -23,32 +49,32 @@
       ],
       "descriptions": {
         "metadata.annotations": [
-          2,
-          3
+          9,
+          10
         ],
         "metadata.labels": [
-          4,
-          5
+          11,
+          12
         ],
         "metadata.name": [
-          6,
-          7
+          13,
+          14
         ],
         "metadata.namespace": [
-          8,
-          9
+          15,
+          16
         ],
         "metadata.ownerReferences.name": [
-          10,
-          11
+          17,
+          18
         ],
         "metadata.ownerReferences.uid": [
-          12,
-          13
+          19,
+          20
         ],
         "metadata.uid": [
-          14,
-          15
+          21,
+          22
         ]
       }
     },
@@ -58,7 +84,7 @@
       },
       "descriptions": {
         "metadata.clusterName": [
-          16,
+          23,
           null
         ]
       }
@@ -73,24 +99,24 @@
       ],
       "descriptions": {
         "metadata.clusterName": [
-          17,
-          16
-        ],
-        "metadata.generateName": [
-          18,
-          19
-        ],
-        "metadata.managedFields.time": [
-          20,
-          21
-        ],
-        "metadata.ownerReferences.blockOwnerDeletion": [
-          22,
+          24,
           23
         ],
+        "metadata.generateName": [
+          25,
+          26
+        ],
+        "metadata.managedFields.time": [
+          27,
+          28
+        ],
+        "metadata.ownerReferences.blockOwnerDeletion": [
+          29,
+          30
+        ],
         "metadata.selfLink": [
-          24,
-          25
+          31,
+          32
         ]
       }
     },
@@ -101,7 +127,7 @@
       "descriptions": {
         "metadata.managedFields.subresource": [
           null,
-          26
+          33
         ]
       }
     },
@@ -111,8 +137,8 @@
       ],
       "descriptions": {
         "immutable": [
-          27,
-          28
+          34,
+          4
         ]
       }
     },
@@ -123,12 +149,12 @@
       ],
       "descriptions": {
         "immutable": [
-          29,
-          27
+          35,
+          34
         ],
         "metadata.namespace": [
-          30,
-          8
+          36,
+          15
         ]
       }
     },
@@ -139,7 +165,7 @@
       "descriptions": {
         "immutable": [
           null,
-          29
+          35
         ]
       }
     },
@@ -149,8 +175,8 @@
       ],
       "descriptions": {
         "metadata.finalizers": [
-          31,
-          32
+          37,
+          38
         ]
       }
     },
@@ -177,59 +203,59 @@
       },
       "descriptions": {
         "apiVersion": [
-          33,
-          34
-        ],
-        "kind": [
-          35,
-          36
-        ],
-        "metadata": [
-          37,
-          38
-        ],
-        "metadata.creationTimestamp": [
           39,
           40
         ],
-        "metadata.deletionTimestamp": [
+        "kind": [
           41,
           42
         ],
-        "metadata.generateName": [
+        "metadata": [
           43,
-          18
+          6
         ],
-        "metadata.managedFields": [
+        "metadata.creationTimestamp": [
           44,
           45
         ],
+        "metadata.deletionTimestamp": [
+          46,
+          47
+        ],
+        "metadata.generateName": [
+          48,
+          25
+        ],
+        "metadata.managedFields": [
+          49,
+          50
+        ],
         "metadata.managedFields.fieldsType": [
           null,
-          46
+          51
         ],
         "metadata.managedFields.fieldsV1": [
           null,
-          47
+          52
         ],
         "metadata.ownerReferences.kind": [
-          48,
-          49
+          53,
+          54
         ],
         "metadata.resourceVersion": [
-          50,
-          51
+          55,
+          56
         ],
         "metadata.selfLink": [
-          52,
-          24
+          57,
+          31
         ],
         "metadata.initializers": [
-          53,
+          58,
           null
         ],
         "metadata.managedFields.fields": [
-          54,
+          59,
           null
         ]
       }
@@ -241,7 +267,7 @@
       "descriptions": {
         "metadata.initializers.result.metadata.remainingItemCount": [
           null,
-          55
+          60
         ]
       }
     },
@@ -254,12 +280,12 @@
       },
       "descriptions": {
         "metadata.initializers": [
-          56,
-          53
+          61,
+          58
         ],
         "metadata.managedFields": [
           null,
-          44
+          49
         ]
       }
     },
@@ -269,15 +295,22 @@
       ],
       "descriptions": {
         "metadata.initializers.result.metadata.continue": [
-          57,
-          58
+          62,
+          63
         ]
       }
     }
   },
   "texts": [
-    "BinaryData contains the binary data. Each key must consist of alphanumeric characters, '-', '_' or '.'. BinaryData can contain byte sequences that are not in the UTF-8 range. The keys stored in BinaryData must not overlap with the ones in the Data field, this is enforced during validation process. Using this field will require 1.10+ apiserver and kubelet.",
     "BinaryData contains the binary data. Each key must consist of alphanumeric characters, '-', '_' or '.'. BinaryData can contain byte sequences that are not in the UTF-8 range. The keys stored in BinaryData must not overlap with the ones in the Data field, this is enforced during validation process. Using this field will require 1.10+ apiserver and kubelet. Note: BinaryData keys are not currently propagated to container env vars via ConfigMapKeyRef or ConfigMapRef env sources; only Data keys are used.",
+    "binaryData contains the binary data. Each key must consist of alphanumeric characters, '-', '_' or '.'. BinaryData can contain byte sequences that are not in the UTF-8 range. The keys stored in BinaryData must not overlap with the ones in the Data field, this is enforced during validation process. Using this field will require 1.10+ apiserver and kubelet. Note: BinaryData keys are not currently propagated to container env vars via ConfigMapKeyRef or ConfigMapRef env sources; only Data keys are used.",
+    "Data contains the configuration data. Each key must consist of alphanumeric characters, '-', '_' or '.'. Values with non-UTF-8 byte sequences must use the BinaryData field. The keys stored in Data must not overlap with the keys in the BinaryData field, this is enforced during validation process.",
+    "data contains the configuration data. Each key must consist of alphanumeric characters, '-', '_' or '.'. Values with non-UTF-8 byte sequences must use the BinaryData field. The keys stored in Data must not overlap with the keys in the BinaryData field, this is enforced during validation process.",
+    "Immutable, if set to true, ensures that data stored in the ConfigMap cannot be updated (only object metadata can be modified). If not set to true, the field can be modified at any time. Defaulted to nil.",
+    "immutable if set to true, ensures that data stored in the ConfigMap cannot be updated (only object metadata can be modified). If not set to true, the field can be modified at any time. Defaulted to nil.",
+    "Standard object's metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
+    "metadata is the standard object's metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
+    "BinaryData contains the binary data. Each key must consist of alphanumeric characters, '-', '_' or '.'. BinaryData can contain byte sequences that are not in the UTF-8 range. The keys stored in BinaryData must not overlap with the ones in the Data field, this is enforced during validation process. Using this field will require 1.10+ apiserver and kubelet.",
     "Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects. More info: http://kubernetes.io/docs/user-guide/annotations",
     "Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations",
     "Map of string keys and values that can be used to organize and categorize (scope and select) objects. May match selectors of replication controllers and services. More info: http://kubernetes.io/docs/user-guide/labels",
@@ -304,7 +337,6 @@
     "Deprecated: selfLink is a legacy read-only field that is no longer populated by the system.",
     "Subresource is the name of the subresource used to update that object, or empty string if the object was updated through the main resource. The value of this field is used to distinguish between managers, even if they share the same name. For example, a status update will be distinct from a regular update using the same manager name. Note that the APIVersion field is not related to the Subresource field and it always corresponds to the version of the main resource.",
     "Immutable, if set to true, ensures that data stored in the ConfigMap cannot be updated (only object metadata can be modified). If not set to true, the field can be modified at any time. Defaulted to nil. This is a beta field enabled by ImmutableEphemeralVolumes feature gate.",
-    "Immutable, if set to true, ensures that data stored in the ConfigMap cannot be updated (only object metadata can be modified). If not set to true, the field can be modified at any time. Defaulted to nil.",
     "Immutable, if set to true, ensures that data stored in the ConfigMap cannot be updated (only object metadata can be modified). If not set to true, the field can be modified at any time. Defaulted to nil. This is an alpha field enabled by ImmutableEphemeralVolumes feature gate.",
     "Namespace defines the space within each name must be unique. An empty namespace is equivalent to the \"default\" namespace, but \"default\" is the canonical representation. Not all objects are required to be scoped to a namespace - the value of this field for those objects will be empty.\n\nMust be a DNS_LABEL. Cannot be updated. More info: http://kubernetes.io/docs/user-guide/namespaces",
     "Must be empty before the object is deleted from the registry. Each entry is an identifier for the responsible component that will remove the entry from the list. If the deletionTimestamp of the object is non-nil, entries in this list can only be removed.",
@@ -314,7 +346,6 @@
     "Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#types-kinds",
     "Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
     "Standard object's metadata. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#metadata",
-    "Standard object's metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "CreationTimestamp is a timestamp representing the server time when this object was created. It is not guaranteed to be set in happens-before order across separate operations. Clients may not set this value. It is represented in RFC3339 form and is in UTC.\n\nPopulated by the system. Read-only. Null for lists. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#metadata",
     "CreationTimestamp is a timestamp representing the server time when this object was created. It is not guaranteed to be set in happens-before order across separate operations. Clients may not set this value. It is represented in RFC3339 form and is in UTC.\n\nPopulated by the system. Read-only. Null for lists. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "DeletionTimestamp is RFC 3339 date and time at which this resource will be deleted. This field is set by the server when a graceful deletion is requested by the user, and is not directly settable by a client. The resource is expected to be deleted (no longer visible from resource lists, and not reachable by name) after the time in this field, once the finalizers list is empty. As long as the finalizers list contains items, deletion is blocked. Once the deletionTimestamp is set, this value may not be unset or be set further into the future, although it may be shortened or the resource may be deleted prior to this time. For example, a user may request that a pod is deleted in 30 seconds. The Kubelet will react by sending a graceful termination signal to the containers in the pod. After that 30 seconds, the Kubelet will send a hard termination signal (SIGKILL) to the container and after cleanup, remove the pod from the API. In the presence of network partitions, this object may still exist after this timestamp, until an administrator or automated process can determine the resource is fully terminated. If not set, graceful deletion of the object has not been requested.\n\nPopulated by the system when a graceful deletion is requested. Read-only. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#metadata",

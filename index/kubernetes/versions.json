@@ -5,6 +5,44 @@
   "logo": "https://avatars.githubusercontent.com/u/13629408?s=48&v=4",
   "versions": [
     {
+      "version": "v1.38",
+      "tag": "v1.38.0",
+      "date": "2026-12-16",
+      "urls": [
+        "https://raw.githubusercontent.com/kubernetes/kubernetes/v1.38.0/api/openapi-spec/swagger.json"
+      ],
+      "changelogBase": "v1.37.0",
+      "added": [
+        {
+          "apiVersion": "scheduling.k8s.io/v1beta1",
+          "kind": "CompositePodGroup",
+          "scope": "Namespaced"
+        }
+      ],
+      "removed": [
+        {
+          "apiVersion": "resource.k8s.io/v1beta1",
+          "kind": "DeviceClass",
+          "scope": "Cluster"
+        },
+        {
+          "apiVersion": "resource.k8s.io/v1beta1",
+          "kind": "ResourceClaim",
+          "scope": "Namespaced"
+        },
+        {
+          "apiVersion": "resource.k8s.io/v1beta1",
+          "kind": "ResourceClaimTemplate",
+          "scope": "Namespaced"
+        },
+        {
+          "apiVersion": "resource.k8s.io/v1beta1",
+          "kind": "ResourceSlice",
+          "scope": "Cluster"
+        }
+      ]
+    },
+    {
       "version": "v1.37",
       "tag": "v1.37.0",
       "date": "2026-08-26",

@@ -1,5 +1,71 @@
 {
   "versions": {
+    "v1.38.0": {
+      "optional": [
+        "spec",
+        "spec.drivers"
+      ],
+      "added": {
+        "spec.driverRegistrations": "CSINodeDriverRegistration[]"
+      },
+      "descriptionChanged": [
+        "spec.drivers",
+        "spec.drivers.topologyKeys",
+        "status.storageHealth",
+        "status.storageHealth.healthConditions",
+        "status.storageHealth.healthConditions.lastTransitionTime",
+        "status.storageHealth.healthConditions.message",
+        "status.storageHealth.healthConditions.reason",
+        "status.storageHealth.healthConditions.status"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec": [
+          null,
+          0
+        ],
+        "spec.driverRegistrations": [
+          null,
+          1
+        ],
+        "spec.drivers": [
+          2,
+          3
+        ],
+        "spec.drivers.topologyKeys": [
+          4,
+          5
+        ],
+        "status.storageHealth": [
+          6,
+          7
+        ],
+        "status.storageHealth.healthConditions": [
+          8,
+          9
+        ],
+        "status.storageHealth.healthConditions.lastTransitionTime": [
+          10,
+          11
+        ],
+        "status.storageHealth.healthConditions.message": [
+          12,
+          13
+        ],
+        "status.storageHealth.healthConditions.reason": [
+          14,
+          15
+        ],
+        "status.storageHealth.healthConditions.status": [
+          16,
+          17
+        ],
+        "": [
+          18,
+          19
+        ]
+      }
+    },
     "v1.37.0": {
       "descriptionChanged": [
         "metadata"
@@ -9,12 +75,12 @@
       },
       "descriptions": {
         "metadata": [
-          0,
-          1
+          20,
+          21
         ],
         "status": [
           null,
-          2
+          22
         ]
       }
     },
@@ -33,44 +99,44 @@
       ],
       "descriptions": {
         "metadata": [
-          3,
-          0
+          23,
+          20
         ],
         "metadata.annotations": [
-          4,
-          5
+          24,
+          25
         ],
         "metadata.labels": [
-          6,
-          7
+          26,
+          27
         ],
         "metadata.name": [
-          8,
-          9
+          28,
+          29
         ],
         "metadata.namespace": [
-          10,
-          11
+          30,
+          31
         ],
         "metadata.ownerReferences.name": [
-          12,
-          13
+          32,
+          33
         ],
         "metadata.ownerReferences.uid": [
-          14,
-          15
+          34,
+          35
         ],
         "metadata.uid": [
-          16,
-          17
+          36,
+          37
         ],
         "spec.drivers.allocatable.count": [
-          18,
-          19
+          38,
+          39
         ],
         "spec.drivers.name": [
-          20,
-          21
+          40,
+          41
         ]
       }
     },
@@ -80,7 +146,7 @@
       },
       "descriptions": {
         "metadata.clusterName": [
-          22,
+          42,
           null
         ]
       }
@@ -95,24 +161,24 @@
       ],
       "descriptions": {
         "metadata.clusterName": [
-          23,
-          22
+          43,
+          42
         ],
         "metadata.generateName": [
-          24,
-          25
+          44,
+          45
         ],
         "metadata.managedFields.time": [
-          26,
-          27
+          46,
+          47
         ],
         "metadata.ownerReferences.blockOwnerDeletion": [
-          28,
-          29
+          48,
+          49
         ],
         "metadata.selfLink": [
-          30,
-          31
+          50,
+          51
         ]
       }
     },
@@ -123,7 +189,7 @@
       "descriptions": {
         "metadata.managedFields.subresource": [
           null,
-          32
+          52
         ]
       }
     },
@@ -133,13 +199,33 @@
       ],
       "descriptions": {
         "metadata.namespace": [
-          33,
-          10
+          53,
+          30
         ]
       }
     }
   },
   "texts": [
+    "spec is the specification of CSINode",
+    "driverRegistrations lists CSI drivers on this node whose topology and volume attachment limit are reported by the CSI controller instead of the node. kubelet adds an entry with the node ID returned by the driver's NodeGetInfo call, and external-attacher then adds the driver to drivers using ControllerGetNodeInfo. An entry's nodeID must match the nodeID of the drivers entry with the same name, if one exists. This is an alpha field and requires enabling the CSIControllerGetNodeInfo feature gate.",
+    "drivers is a list of information of all CSI Drivers existing on a node. If all drivers in the list are uninstalled, this can become empty.",
+    "drivers is a list of information of all CSI Drivers existing on a node. If all drivers in the list are uninstalled, this can become empty. A driver in driverRegistrations may be missing from this list until external-attacher adds it.",
+    "topologyKeys is the list of keys supported by the driver. When a driver is initialized on a cluster, it provides a set of topology keys that it understands (e.g. \"company.com/zone\", \"company.com/region\"). When a driver is initialized on a node, it provides the same topology keys along with values. Kubelet will expose these topology keys as labels on its own node object. When Kubernetes does topology aware provisioning, it can use this list to determine which labels it should retrieve from the node object and pass back to the driver. It is possible for different nodes to use different topology keys. This can be empty if driver does not support topology.",
+    "topologyKeys is the list of keys supported by the driver. When a driver is initialized on a cluster, it provides a set of topology keys that it understands (e.g. \"company.com/zone\", \"company.com/region\"). When a driver is initialized on a node, it provides the same topology keys along with values. Kubelet will expose these topology keys as labels on its own node object. For a driver in spec.driverRegistrations, external-attacher adds these labels instead. When Kubernetes does topology aware provisioning, it can use this list to determine which labels it should retrieve from the node object and pass back to the driver. It is possible for different nodes to use different topology keys. This can be empty if driver does not support topology.",
+    "storageHealth contains backend health reports for CSI drivers registered on the node.",
+    "storageHealth contains backend health reports for CSI drivers registered on the node. This is an alpha field and requires enabling the CSIVolumeHealth feature gate.",
+    "healthConditions are the adverse storage backend conditions reported by the CSI driver. At most 16 conditions may be reported.",
+    "healthConditions are the storage backend conditions reported by the CSI driver. At most 16 conditions may be reported. An empty list means the CSI driver either does not support storage health or has not reported it yet. If the driver supports storage health and its storage backend is healthy, the kubelet reports a StorageHealthy condition.",
+    "lastTransitionTime is when this condition first appeared at its current state.",
+    "lastTransitionTime is when this condition first appeared at its current state. lastTransitionTime remains unchanged when only the message changes.",
+    "message is a human-readable description. Maximum permitted length of a message is 1024 characters.",
+    "message is a human-readable description. Maximum permitted length of a message is 1024 bytes.",
+    "reason is a brief CamelCase machine-parseable reason. Maximum permitted length of a reason is 256 characters.",
+    "reason is a brief CamelCase machine-parseable reason. Maximum permitted length of a reason is 256 bytes.",
+    "status is the health status category. One of \"StorageUnreachable\", \"StorageDegraded\".",
+    "status is the health status category. Possible values are: - \"StorageHealthUnknown\": the driver reported an unknown health status, or a status Kubernetes does not recognize; the backend must not be considered healthy. - \"StorageUnreachable\": the storage backend is unreachable. - \"StorageDegraded\": the storage backend is functioning with reduced capability. - \"StorageHealthy\": the storage backend is healthy as seen from this node.\n\nAdditional values may be introduced as the CSI specification evolves. Writers that do not recognize a status may classify it as StorageHealthUnknown. Readers that do not recognize a status must use it only for health reporting and observability.",
+    "CSINode holds information about all CSI drivers installed on a node. CSI drivers do not need to create the CSINode object directly. As long as they use the node-driver-registrar sidecar container, the kubelet will automatically populate the CSINode object for the CSI driver as part of kubelet plugin registration. CSINode has the same name as a node. If the object is missing, it means either there are no CSI Drivers available on the node, or the Kubelet version is low enough that it doesn't create this object. CSINode has an OwnerReference that points to the corresponding node object.",
+    "CSINode holds information about all CSI drivers installed on a node. CSI drivers do not need to create the CSINode object directly. As long as they use the node-driver-registrar sidecar container, the kubelet will automatically populate the CSINode object for the CSI driver as part of kubelet plugin registration. For a driver in spec.driverRegistrations, the kubelet only adds the registration, and external-attacher populates its spec.drivers entry. CSINode has the same name as a node. If the object is missing, it means either there are no CSI Drivers available on the node, or the Kubelet version is low enough that it doesn't create this object. CSINode has an OwnerReference that points to the corresponding node object.",
     "Standard object's metadata. metadata.name must be the Kubernetes node name.",
     "metadata is the standard object metadata. metadata.name must be the Kubernetes node name.",
     "status contains health and status information for the node's storage.",

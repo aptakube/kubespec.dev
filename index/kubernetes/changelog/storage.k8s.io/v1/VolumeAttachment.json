@@ -1,13 +1,258 @@
 {
   "versions": {
+    "v1.38.0": {
+      "descriptionChanged": [
+        "spec.source.inlineVolumeSpec.awsElasticBlockStore",
+        "spec.source.inlineVolumeSpec.azureDisk",
+        "spec.source.inlineVolumeSpec.azureFile",
+        "spec.source.inlineVolumeSpec.cephfs",
+        "spec.source.inlineVolumeSpec.cinder",
+        "spec.source.inlineVolumeSpec.claimRef.apiVersion",
+        "spec.source.inlineVolumeSpec.claimRef.fieldPath",
+        "spec.source.inlineVolumeSpec.claimRef.kind",
+        "spec.source.inlineVolumeSpec.claimRef.name",
+        "spec.source.inlineVolumeSpec.claimRef.namespace",
+        "spec.source.inlineVolumeSpec.claimRef.resourceVersion",
+        "spec.source.inlineVolumeSpec.claimRef.uid",
+        "spec.source.inlineVolumeSpec.flexVolume",
+        "spec.source.inlineVolumeSpec.flocker",
+        "spec.source.inlineVolumeSpec.gcePersistentDisk",
+        "spec.source.inlineVolumeSpec.glusterfs",
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms",
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions",
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions.key",
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions.operator",
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions.values",
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields",
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields.key",
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields.operator",
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields.values",
+        "spec.source.inlineVolumeSpec.photonPersistentDisk",
+        "spec.source.inlineVolumeSpec.portworxVolume",
+        "spec.source.inlineVolumeSpec.portworxVolume.fsType",
+        "spec.source.inlineVolumeSpec.quobyte",
+        "spec.source.inlineVolumeSpec.rbd",
+        "spec.source.inlineVolumeSpec.scaleIO",
+        "spec.source.inlineVolumeSpec.storageos",
+        "spec.source.inlineVolumeSpec.storageos.secretRef.apiVersion",
+        "spec.source.inlineVolumeSpec.storageos.secretRef.fieldPath",
+        "spec.source.inlineVolumeSpec.storageos.secretRef.kind",
+        "spec.source.inlineVolumeSpec.storageos.secretRef.name",
+        "spec.source.inlineVolumeSpec.storageos.secretRef.namespace",
+        "spec.source.inlineVolumeSpec.storageos.secretRef.resourceVersion",
+        "spec.source.inlineVolumeSpec.storageos.secretRef.uid",
+        "spec.source.inlineVolumeSpec.volumeAttributesClassName",
+        "spec.source.inlineVolumeSpec.vsphereVolume"
+      ],
+      "optional": [
+        "spec.source.inlineVolumeSpec.iscsi.lun",
+        "spec.source.inlineVolumeSpec.scaleIO.secretRef",
+        "status.attached"
+      ],
+      "required": [
+        "spec.source.inlineVolumeSpec.nodeAffinity.required",
+        "spec.source.inlineVolumeSpec.scaleIO.volumeName",
+        "spec.source.inlineVolumeSpec.storageos.volumeName"
+      ],
+      "descriptions": {
+        "spec.source.inlineVolumeSpec.awsElasticBlockStore": [
+          0,
+          1
+        ],
+        "spec.source.inlineVolumeSpec.azureDisk": [
+          2,
+          3
+        ],
+        "spec.source.inlineVolumeSpec.azureFile": [
+          4,
+          5
+        ],
+        "spec.source.inlineVolumeSpec.cephfs": [
+          6,
+          7
+        ],
+        "spec.source.inlineVolumeSpec.cinder": [
+          8,
+          9
+        ],
+        "spec.source.inlineVolumeSpec.claimRef.apiVersion": [
+          10,
+          11
+        ],
+        "spec.source.inlineVolumeSpec.claimRef.fieldPath": [
+          12,
+          13
+        ],
+        "spec.source.inlineVolumeSpec.claimRef.kind": [
+          14,
+          15
+        ],
+        "spec.source.inlineVolumeSpec.claimRef.name": [
+          16,
+          17
+        ],
+        "spec.source.inlineVolumeSpec.claimRef.namespace": [
+          18,
+          19
+        ],
+        "spec.source.inlineVolumeSpec.claimRef.resourceVersion": [
+          20,
+          21
+        ],
+        "spec.source.inlineVolumeSpec.claimRef.uid": [
+          22,
+          23
+        ],
+        "spec.source.inlineVolumeSpec.flexVolume": [
+          24,
+          25
+        ],
+        "spec.source.inlineVolumeSpec.flocker": [
+          26,
+          27
+        ],
+        "spec.source.inlineVolumeSpec.gcePersistentDisk": [
+          28,
+          29
+        ],
+        "spec.source.inlineVolumeSpec.glusterfs": [
+          30,
+          31
+        ],
+        "spec.source.inlineVolumeSpec.iscsi.lun": [
+          null,
+          32
+        ],
+        "spec.source.inlineVolumeSpec.nodeAffinity.required": [
+          null,
+          33
+        ],
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms": [
+          34,
+          35
+        ],
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions": [
+          36,
+          37
+        ],
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions.key": [
+          38,
+          39
+        ],
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions.operator": [
+          40,
+          41
+        ],
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions.values": [
+          42,
+          43
+        ],
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields": [
+          44,
+          45
+        ],
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields.key": [
+          38,
+          39
+        ],
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields.operator": [
+          40,
+          41
+        ],
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields.values": [
+          42,
+          43
+        ],
+        "spec.source.inlineVolumeSpec.photonPersistentDisk": [
+          46,
+          47
+        ],
+        "spec.source.inlineVolumeSpec.portworxVolume": [
+          48,
+          49
+        ],
+        "spec.source.inlineVolumeSpec.portworxVolume.fsType": [
+          50,
+          51
+        ],
+        "spec.source.inlineVolumeSpec.quobyte": [
+          52,
+          53
+        ],
+        "spec.source.inlineVolumeSpec.rbd": [
+          54,
+          55
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO": [
+          56,
+          57
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.secretRef": [
+          null,
+          58
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.volumeName": [
+          null,
+          59
+        ],
+        "spec.source.inlineVolumeSpec.storageos": [
+          60,
+          61
+        ],
+        "spec.source.inlineVolumeSpec.storageos.secretRef.apiVersion": [
+          10,
+          11
+        ],
+        "spec.source.inlineVolumeSpec.storageos.secretRef.fieldPath": [
+          12,
+          13
+        ],
+        "spec.source.inlineVolumeSpec.storageos.secretRef.kind": [
+          14,
+          15
+        ],
+        "spec.source.inlineVolumeSpec.storageos.secretRef.name": [
+          16,
+          17
+        ],
+        "spec.source.inlineVolumeSpec.storageos.secretRef.namespace": [
+          18,
+          19
+        ],
+        "spec.source.inlineVolumeSpec.storageos.secretRef.resourceVersion": [
+          20,
+          21
+        ],
+        "spec.source.inlineVolumeSpec.storageos.secretRef.uid": [
+          22,
+          23
+        ],
+        "spec.source.inlineVolumeSpec.storageos.volumeName": [
+          null,
+          62
+        ],
+        "spec.source.inlineVolumeSpec.volumeAttributesClassName": [
+          63,
+          64
+        ],
+        "spec.source.inlineVolumeSpec.vsphereVolume": [
+          65,
+          66
+        ],
+        "status.attached": [
+          null,
+          67
+        ]
+      }
+    },
     "v1.37.0": {
       "descriptionChanged": [
         "metadata"
       ],
       "descriptions": {
         "metadata": [
-          0,
-          1
+          68,
+          69
         ]
       }
     },
@@ -19,16 +264,16 @@
       ],
       "descriptions": {
         "spec.source.inlineVolumeSpec.portworxVolume": [
-          2,
-          3
+          70,
+          48
         ],
         "status.attachError.errorCode": [
-          4,
-          5
+          71,
+          72
         ],
         "status.detachError.errorCode": [
-          4,
-          5
+          71,
+          72
         ]
       }
     },
@@ -38,8 +283,8 @@
       ],
       "descriptions": {
         "spec.source.inlineVolumeSpec.nodeAffinity": [
-          6,
-          7
+          73,
+          74
         ]
       }
     },
@@ -51,16 +296,16 @@
       ],
       "descriptions": {
         "spec.source.inlineVolumeSpec.volumeAttributesClassName": [
-          8,
-          9
+          75,
+          63
         ],
         "status.attachError.errorCode": [
-          10,
-          4
+          76,
+          71
         ],
         "status.detachError.errorCode": [
-          10,
-          4
+          76,
+          71
         ]
       }
     },
@@ -72,11 +317,11 @@
       "descriptions": {
         "status.attachError.errorCode": [
           null,
-          10
+          76
         ],
         "status.detachError.errorCode": [
           null,
-          10
+          76
         ]
       }
     },
@@ -102,72 +347,72 @@
       ],
       "descriptions": {
         "spec.source.inlineVolumeSpec.awsElasticBlockStore": [
-          11,
-          12
+          77,
+          0
         ],
         "spec.source.inlineVolumeSpec.azureDisk": [
-          13,
-          14
+          78,
+          2
         ],
         "spec.source.inlineVolumeSpec.azureFile": [
-          15,
-          16
+          79,
+          4
         ],
         "spec.source.inlineVolumeSpec.cephfs": [
-          17,
-          18
+          80,
+          6
         ],
         "spec.source.inlineVolumeSpec.cinder": [
-          19,
-          20
+          81,
+          8
         ],
         "spec.source.inlineVolumeSpec.csi": [
-          21,
-          22
+          82,
+          83
         ],
         "spec.source.inlineVolumeSpec.flexVolume": [
-          23,
+          84,
           24
         ],
         "spec.source.inlineVolumeSpec.flocker": [
-          25,
+          85,
           26
         ],
         "spec.source.inlineVolumeSpec.gcePersistentDisk": [
-          27,
+          86,
           28
         ],
         "spec.source.inlineVolumeSpec.glusterfs": [
-          29,
+          87,
           30
         ],
         "spec.source.inlineVolumeSpec.photonPersistentDisk": [
-          31,
-          32
+          88,
+          46
         ],
         "spec.source.inlineVolumeSpec.portworxVolume": [
-          33,
-          2
+          89,
+          70
         ],
         "spec.source.inlineVolumeSpec.quobyte": [
-          34,
-          35
+          90,
+          52
         ],
         "spec.source.inlineVolumeSpec.rbd": [
-          36,
-          37
+          91,
+          54
         ],
         "spec.source.inlineVolumeSpec.scaleIO": [
-          38,
-          39
+          92,
+          56
         ],
         "spec.source.inlineVolumeSpec.storageos": [
-          40,
-          41
+          93,
+          60
         ],
         "spec.source.inlineVolumeSpec.vsphereVolume": [
-          42,
-          43
+          94,
+          65
         ]
       }
     },
@@ -177,8 +422,8 @@
       ],
       "descriptions": {
         "spec.source.inlineVolumeSpec.volumeAttributesClassName": [
-          44,
-          8
+          95,
+          75
         ]
       }
     },
@@ -191,12 +436,12 @@
       },
       "descriptions": {
         "spec.source.inlineVolumeSpec.csi.nodeExpandSecretRef": [
-          45,
-          46
+          96,
+          97
         ],
         "spec.source.inlineVolumeSpec.volumeAttributesClassName": [
           null,
-          44
+          95
         ]
       }
     },
@@ -231,108 +476,108 @@
       ],
       "descriptions": {
         "metadata.annotations": [
-          47,
-          48
+          98,
+          99
         ],
         "metadata.labels": [
-          49,
-          50
+          100,
+          101
         ],
         "metadata.name": [
-          51,
-          52
+          102,
+          103
         ],
         "metadata.namespace": [
-          53,
-          54
+          104,
+          105
         ],
         "metadata.ownerReferences.name": [
-          55,
-          56
+          106,
+          107
         ],
         "metadata.ownerReferences.uid": [
-          57,
-          58
+          108,
+          109
         ],
         "metadata.uid": [
-          59,
-          60
+          110,
+          111
         ],
         "spec": [
-          61,
-          62
+          112,
+          113
         ],
         "spec.attacher": [
-          63,
-          64
+          114,
+          115
         ],
         "spec.nodeName": [
-          65,
-          66
+          116,
+          117
         ],
         "spec.source": [
-          67,
-          68
+          118,
+          119
         ],
         "spec.source.inlineVolumeSpec.csi.controllerExpandSecretRef": [
-          69,
-          70
+          120,
+          121
         ],
         "spec.source.inlineVolumeSpec.csi.nodeExpandSecretRef": [
-          71,
-          45
+          122,
+          96
         ],
         "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions.operator": [
-          72,
-          73
+          123,
+          40
         ],
         "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields.operator": [
-          72,
-          73
+          123,
+          40
         ],
         "spec.source.inlineVolumeSpec.persistentVolumeReclaimPolicy": [
-          74,
-          75
+          124,
+          125
         ],
         "spec.source.persistentVolumeName": [
-          76,
-          77
+          126,
+          127
         ],
         "status": [
-          78,
-          79
+          128,
+          129
         ],
         "status.attachError": [
-          80,
-          81
+          130,
+          131
         ],
         "status.attachError.message": [
-          82,
-          83
+          132,
+          133
         ],
         "status.attachError.time": [
-          84,
-          85
+          134,
+          135
         ],
         "status.attached": [
-          86,
-          87
+          136,
+          67
         ],
         "status.attachmentMetadata": [
-          88,
-          89
+          137,
+          138
         ],
         "status.detachError": [
-          90,
-          91
+          139,
+          140
         ],
         "status.detachError.message": [
-          82,
-          83
+          132,
+          133
         ],
         "status.detachError.time": [
-          84,
-          85
+          134,
+          135
         ]
       }
     },
@@ -348,15 +593,15 @@
       },
       "descriptions": {
         "spec.source.inlineVolumeSpec.csi.controllerExpandSecretRef": [
-          92,
-          69
+          141,
+          120
         ],
         "spec.source.inlineVolumeSpec.csi.nodeExpandSecretRef": [
           null,
-          71
+          122
         ],
         "metadata.clusterName": [
-          93,
+          142,
           null
         ]
       }
@@ -532,668 +777,668 @@
       ],
       "descriptions": {
         "metadata.clusterName": [
-          94,
-          93
+          143,
+          142
         ],
         "metadata.generateName": [
-          95,
-          96
-        ],
-        "metadata.managedFields.time": [
-          97,
-          98
-        ],
-        "metadata.ownerReferences.blockOwnerDeletion": [
-          99,
-          100
-        ],
-        "metadata.selfLink": [
-          101,
-          102
-        ],
-        "spec.source.inlineVolumeSpec.accessModes": [
-          103,
-          104
-        ],
-        "spec.source.inlineVolumeSpec.awsElasticBlockStore": [
-          105,
-          11
-        ],
-        "spec.source.inlineVolumeSpec.awsElasticBlockStore.fsType": [
-          106,
-          107
-        ],
-        "spec.source.inlineVolumeSpec.awsElasticBlockStore.partition": [
-          108,
-          109
-        ],
-        "spec.source.inlineVolumeSpec.awsElasticBlockStore.readOnly": [
-          110,
-          111
-        ],
-        "spec.source.inlineVolumeSpec.awsElasticBlockStore.volumeID": [
-          112,
-          113
-        ],
-        "spec.source.inlineVolumeSpec.azureDisk": [
-          114,
-          13
-        ],
-        "spec.source.inlineVolumeSpec.azureDisk.cachingMode": [
-          115,
-          116
-        ],
-        "spec.source.inlineVolumeSpec.azureDisk.diskName": [
-          117,
-          118
-        ],
-        "spec.source.inlineVolumeSpec.azureDisk.diskURI": [
-          119,
-          120
-        ],
-        "spec.source.inlineVolumeSpec.azureDisk.fsType": [
-          121,
-          122
-        ],
-        "spec.source.inlineVolumeSpec.azureDisk.kind": [
-          123,
-          124
-        ],
-        "spec.source.inlineVolumeSpec.azureDisk.readOnly": [
-          125,
-          126
-        ],
-        "spec.source.inlineVolumeSpec.azureFile": [
-          127,
-          15
-        ],
-        "spec.source.inlineVolumeSpec.azureFile.readOnly": [
-          125,
-          128
-        ],
-        "spec.source.inlineVolumeSpec.azureFile.secretName": [
-          129,
-          130
-        ],
-        "spec.source.inlineVolumeSpec.azureFile.secretNamespace": [
-          131,
-          132
-        ],
-        "spec.source.inlineVolumeSpec.azureFile.shareName": [
-          133,
-          134
-        ],
-        "spec.source.inlineVolumeSpec.capacity": [
-          135,
-          136
-        ],
-        "spec.source.inlineVolumeSpec.cephfs": [
-          137,
-          17
-        ],
-        "spec.source.inlineVolumeSpec.cephfs.monitors": [
-          138,
-          139
-        ],
-        "spec.source.inlineVolumeSpec.cephfs.path": [
-          140,
-          141
-        ],
-        "spec.source.inlineVolumeSpec.cephfs.readOnly": [
-          142,
-          143
-        ],
-        "spec.source.inlineVolumeSpec.cephfs.secretFile": [
           144,
           145
         ],
-        "spec.source.inlineVolumeSpec.cephfs.secretRef": [
+        "metadata.managedFields.time": [
           146,
           147
         ],
-        "spec.source.inlineVolumeSpec.cephfs.secretRef.name": [
+        "metadata.ownerReferences.blockOwnerDeletion": [
           148,
           149
         ],
-        "spec.source.inlineVolumeSpec.cephfs.secretRef.namespace": [
+        "metadata.selfLink": [
           150,
           151
         ],
-        "spec.source.inlineVolumeSpec.cephfs.user": [
+        "spec.source.inlineVolumeSpec.accessModes": [
           152,
           153
         ],
-        "spec.source.inlineVolumeSpec.cinder": [
+        "spec.source.inlineVolumeSpec.awsElasticBlockStore": [
           154,
-          19
+          77
         ],
-        "spec.source.inlineVolumeSpec.cinder.fsType": [
+        "spec.source.inlineVolumeSpec.awsElasticBlockStore.fsType": [
           155,
           156
         ],
-        "spec.source.inlineVolumeSpec.cinder.readOnly": [
+        "spec.source.inlineVolumeSpec.awsElasticBlockStore.partition": [
           157,
           158
         ],
-        "spec.source.inlineVolumeSpec.cinder.secretRef": [
+        "spec.source.inlineVolumeSpec.awsElasticBlockStore.readOnly": [
           159,
           160
         ],
-        "spec.source.inlineVolumeSpec.cinder.secretRef.name": [
-          148,
-          149
-        ],
-        "spec.source.inlineVolumeSpec.cinder.secretRef.namespace": [
-          150,
-          151
-        ],
-        "spec.source.inlineVolumeSpec.cinder.volumeID": [
+        "spec.source.inlineVolumeSpec.awsElasticBlockStore.volumeID": [
           161,
           162
         ],
-        "spec.source.inlineVolumeSpec.claimRef": [
+        "spec.source.inlineVolumeSpec.azureDisk": [
           163,
-          164
+          78
         ],
-        "spec.source.inlineVolumeSpec.csi": [
-          165,
-          21
+        "spec.source.inlineVolumeSpec.azureDisk.cachingMode": [
+          164,
+          165
         ],
-        "spec.source.inlineVolumeSpec.csi.controllerExpandSecretRef": [
+        "spec.source.inlineVolumeSpec.azureDisk.diskName": [
           166,
-          92
+          167
         ],
-        "spec.source.inlineVolumeSpec.csi.controllerExpandSecretRef.name": [
-          148,
-          149
+        "spec.source.inlineVolumeSpec.azureDisk.diskURI": [
+          168,
+          169
         ],
-        "spec.source.inlineVolumeSpec.csi.controllerExpandSecretRef.namespace": [
-          150,
-          151
+        "spec.source.inlineVolumeSpec.azureDisk.fsType": [
+          170,
+          171
         ],
-        "spec.source.inlineVolumeSpec.csi.controllerPublishSecretRef": [
-          167,
-          168
+        "spec.source.inlineVolumeSpec.azureDisk.kind": [
+          172,
+          173
         ],
-        "spec.source.inlineVolumeSpec.csi.controllerPublishSecretRef.name": [
-          148,
-          149
+        "spec.source.inlineVolumeSpec.azureDisk.readOnly": [
+          174,
+          175
         ],
-        "spec.source.inlineVolumeSpec.csi.controllerPublishSecretRef.namespace": [
-          150,
-          151
+        "spec.source.inlineVolumeSpec.azureFile": [
+          176,
+          79
         ],
-        "spec.source.inlineVolumeSpec.csi.driver": [
-          169,
-          170
+        "spec.source.inlineVolumeSpec.azureFile.readOnly": [
+          174,
+          177
         ],
-        "spec.source.inlineVolumeSpec.csi.fsType": [
-          171,
-          172
+        "spec.source.inlineVolumeSpec.azureFile.secretName": [
+          178,
+          179
         ],
-        "spec.source.inlineVolumeSpec.csi.nodePublishSecretRef": [
-          173,
-          174
+        "spec.source.inlineVolumeSpec.azureFile.secretNamespace": [
+          180,
+          181
         ],
-        "spec.source.inlineVolumeSpec.csi.nodePublishSecretRef.name": [
-          148,
-          149
+        "spec.source.inlineVolumeSpec.azureFile.shareName": [
+          182,
+          183
         ],
-        "spec.source.inlineVolumeSpec.csi.nodePublishSecretRef.namespace": [
-          150,
-          151
-        ],
-        "spec.source.inlineVolumeSpec.csi.nodeStageSecretRef": [
-          175,
-          176
-        ],
-        "spec.source.inlineVolumeSpec.csi.nodeStageSecretRef.name": [
-          148,
-          149
-        ],
-        "spec.source.inlineVolumeSpec.csi.nodeStageSecretRef.namespace": [
-          150,
-          151
-        ],
-        "spec.source.inlineVolumeSpec.csi.readOnly": [
-          177,
-          178
-        ],
-        "spec.source.inlineVolumeSpec.csi.volumeAttributes": [
-          179,
-          180
-        ],
-        "spec.source.inlineVolumeSpec.csi.volumeHandle": [
-          181,
-          182
-        ],
-        "spec.source.inlineVolumeSpec.fc": [
-          183,
-          184
-        ],
-        "spec.source.inlineVolumeSpec.fc.fsType": [
-          121,
+        "spec.source.inlineVolumeSpec.capacity": [
+          184,
           185
         ],
-        "spec.source.inlineVolumeSpec.fc.lun": [
+        "spec.source.inlineVolumeSpec.cephfs": [
           186,
-          187
+          80
         ],
-        "spec.source.inlineVolumeSpec.fc.readOnly": [
-          188,
-          189
+        "spec.source.inlineVolumeSpec.cephfs.monitors": [
+          187,
+          188
         ],
-        "spec.source.inlineVolumeSpec.fc.targetWWNs": [
-          190,
-          191
+        "spec.source.inlineVolumeSpec.cephfs.path": [
+          189,
+          190
         ],
-        "spec.source.inlineVolumeSpec.fc.wwids": [
-          192,
-          193
+        "spec.source.inlineVolumeSpec.cephfs.readOnly": [
+          191,
+          192
         ],
-        "spec.source.inlineVolumeSpec.flexVolume": [
-          194,
-          23
+        "spec.source.inlineVolumeSpec.cephfs.secretFile": [
+          193,
+          194
         ],
-        "spec.source.inlineVolumeSpec.flexVolume.driver": [
+        "spec.source.inlineVolumeSpec.cephfs.secretRef": [
           195,
           196
         ],
-        "spec.source.inlineVolumeSpec.flexVolume.fsType": [
+        "spec.source.inlineVolumeSpec.cephfs.secretRef.name": [
           197,
           198
         ],
-        "spec.source.inlineVolumeSpec.flexVolume.options": [
+        "spec.source.inlineVolumeSpec.cephfs.secretRef.namespace": [
           199,
           200
         ],
-        "spec.source.inlineVolumeSpec.flexVolume.readOnly": [
-          188,
-          201
+        "spec.source.inlineVolumeSpec.cephfs.user": [
+          201,
+          202
         ],
-        "spec.source.inlineVolumeSpec.flexVolume.secretRef": [
-          202,
-          203
+        "spec.source.inlineVolumeSpec.cinder": [
+          203,
+          81
         ],
-        "spec.source.inlineVolumeSpec.flexVolume.secretRef.name": [
-          148,
-          149
-        ],
-        "spec.source.inlineVolumeSpec.flexVolume.secretRef.namespace": [
-          150,
-          151
-        ],
-        "spec.source.inlineVolumeSpec.flocker": [
+        "spec.source.inlineVolumeSpec.cinder.fsType": [
           204,
-          25
+          205
         ],
-        "spec.source.inlineVolumeSpec.flocker.datasetName": [
-          205,
-          206
+        "spec.source.inlineVolumeSpec.cinder.readOnly": [
+          206,
+          207
         ],
-        "spec.source.inlineVolumeSpec.flocker.datasetUUID": [
-          207,
-          208
+        "spec.source.inlineVolumeSpec.cinder.secretRef": [
+          208,
+          209
         ],
-        "spec.source.inlineVolumeSpec.gcePersistentDisk": [
-          209,
-          27
+        "spec.source.inlineVolumeSpec.cinder.secretRef.name": [
+          197,
+          198
         ],
-        "spec.source.inlineVolumeSpec.gcePersistentDisk.fsType": [
+        "spec.source.inlineVolumeSpec.cinder.secretRef.namespace": [
+          199,
+          200
+        ],
+        "spec.source.inlineVolumeSpec.cinder.volumeID": [
           210,
           211
         ],
-        "spec.source.inlineVolumeSpec.gcePersistentDisk.partition": [
+        "spec.source.inlineVolumeSpec.claimRef": [
           212,
           213
         ],
-        "spec.source.inlineVolumeSpec.gcePersistentDisk.pdName": [
+        "spec.source.inlineVolumeSpec.csi": [
           214,
-          215
+          82
         ],
-        "spec.source.inlineVolumeSpec.gcePersistentDisk.readOnly": [
+        "spec.source.inlineVolumeSpec.csi.controllerExpandSecretRef": [
+          215,
+          141
+        ],
+        "spec.source.inlineVolumeSpec.csi.controllerExpandSecretRef.name": [
+          197,
+          198
+        ],
+        "spec.source.inlineVolumeSpec.csi.controllerExpandSecretRef.namespace": [
+          199,
+          200
+        ],
+        "spec.source.inlineVolumeSpec.csi.controllerPublishSecretRef": [
           216,
           217
         ],
-        "spec.source.inlineVolumeSpec.glusterfs": [
+        "spec.source.inlineVolumeSpec.csi.controllerPublishSecretRef.name": [
+          197,
+          198
+        ],
+        "spec.source.inlineVolumeSpec.csi.controllerPublishSecretRef.namespace": [
+          199,
+          200
+        ],
+        "spec.source.inlineVolumeSpec.csi.driver": [
           218,
-          29
+          219
         ],
-        "spec.source.inlineVolumeSpec.glusterfs.endpoints": [
-          219,
-          220
+        "spec.source.inlineVolumeSpec.csi.fsType": [
+          220,
+          221
         ],
-        "spec.source.inlineVolumeSpec.glusterfs.endpointsNamespace": [
-          221,
-          222
+        "spec.source.inlineVolumeSpec.csi.nodePublishSecretRef": [
+          222,
+          223
         ],
-        "spec.source.inlineVolumeSpec.glusterfs.path": [
-          223,
-          224
+        "spec.source.inlineVolumeSpec.csi.nodePublishSecretRef.name": [
+          197,
+          198
         ],
-        "spec.source.inlineVolumeSpec.glusterfs.readOnly": [
-          225,
-          226
+        "spec.source.inlineVolumeSpec.csi.nodePublishSecretRef.namespace": [
+          199,
+          200
         ],
-        "spec.source.inlineVolumeSpec.hostPath": [
-          227,
-          228
+        "spec.source.inlineVolumeSpec.csi.nodeStageSecretRef": [
+          224,
+          225
         ],
-        "spec.source.inlineVolumeSpec.hostPath.path": [
-          229,
-          230
+        "spec.source.inlineVolumeSpec.csi.nodeStageSecretRef.name": [
+          197,
+          198
         ],
-        "spec.source.inlineVolumeSpec.hostPath.type": [
-          231,
-          232
+        "spec.source.inlineVolumeSpec.csi.nodeStageSecretRef.namespace": [
+          199,
+          200
         ],
-        "spec.source.inlineVolumeSpec.iscsi": [
-          233,
+        "spec.source.inlineVolumeSpec.csi.readOnly": [
+          226,
+          227
+        ],
+        "spec.source.inlineVolumeSpec.csi.volumeAttributes": [
+          228,
+          229
+        ],
+        "spec.source.inlineVolumeSpec.csi.volumeHandle": [
+          230,
+          231
+        ],
+        "spec.source.inlineVolumeSpec.fc": [
+          232,
+          233
+        ],
+        "spec.source.inlineVolumeSpec.fc.fsType": [
+          170,
           234
         ],
-        "spec.source.inlineVolumeSpec.iscsi.chapAuthDiscovery": [
+        "spec.source.inlineVolumeSpec.fc.lun": [
           235,
           236
         ],
-        "spec.source.inlineVolumeSpec.iscsi.chapAuthSession": [
+        "spec.source.inlineVolumeSpec.fc.readOnly": [
           237,
           238
         ],
-        "spec.source.inlineVolumeSpec.iscsi.fsType": [
+        "spec.source.inlineVolumeSpec.fc.targetWWNs": [
           239,
           240
         ],
-        "spec.source.inlineVolumeSpec.iscsi.initiatorName": [
+        "spec.source.inlineVolumeSpec.fc.wwids": [
           241,
           242
         ],
-        "spec.source.inlineVolumeSpec.iscsi.iqn": [
+        "spec.source.inlineVolumeSpec.flexVolume": [
           243,
-          244
+          84
         ],
-        "spec.source.inlineVolumeSpec.iscsi.iscsiInterface": [
-          245,
-          246
+        "spec.source.inlineVolumeSpec.flexVolume.driver": [
+          244,
+          245
         ],
-        "spec.source.inlineVolumeSpec.iscsi.lun": [
-          247,
-          248
+        "spec.source.inlineVolumeSpec.flexVolume.fsType": [
+          246,
+          247
         ],
-        "spec.source.inlineVolumeSpec.iscsi.portals": [
-          249,
+        "spec.source.inlineVolumeSpec.flexVolume.options": [
+          248,
+          249
+        ],
+        "spec.source.inlineVolumeSpec.flexVolume.readOnly": [
+          237,
           250
         ],
-        "spec.source.inlineVolumeSpec.iscsi.readOnly": [
+        "spec.source.inlineVolumeSpec.flexVolume.secretRef": [
           251,
           252
         ],
-        "spec.source.inlineVolumeSpec.iscsi.secretRef": [
+        "spec.source.inlineVolumeSpec.flexVolume.secretRef.name": [
+          197,
+          198
+        ],
+        "spec.source.inlineVolumeSpec.flexVolume.secretRef.namespace": [
+          199,
+          200
+        ],
+        "spec.source.inlineVolumeSpec.flocker": [
           253,
-          254
+          85
         ],
-        "spec.source.inlineVolumeSpec.iscsi.secretRef.name": [
-          148,
-          149
+        "spec.source.inlineVolumeSpec.flocker.datasetName": [
+          254,
+          255
         ],
-        "spec.source.inlineVolumeSpec.iscsi.secretRef.namespace": [
-          150,
-          151
+        "spec.source.inlineVolumeSpec.flocker.datasetUUID": [
+          256,
+          257
         ],
-        "spec.source.inlineVolumeSpec.iscsi.targetPortal": [
-          255,
-          256
+        "spec.source.inlineVolumeSpec.gcePersistentDisk": [
+          258,
+          86
         ],
-        "spec.source.inlineVolumeSpec.local": [
-          257,
-          258
-        ],
-        "spec.source.inlineVolumeSpec.local.fsType": [
+        "spec.source.inlineVolumeSpec.gcePersistentDisk.fsType": [
           259,
           260
         ],
-        "spec.source.inlineVolumeSpec.local.path": [
+        "spec.source.inlineVolumeSpec.gcePersistentDisk.partition": [
           261,
           262
         ],
-        "spec.source.inlineVolumeSpec.mountOptions": [
+        "spec.source.inlineVolumeSpec.gcePersistentDisk.pdName": [
           263,
           264
         ],
-        "spec.source.inlineVolumeSpec.nfs": [
+        "spec.source.inlineVolumeSpec.gcePersistentDisk.readOnly": [
           265,
           266
         ],
-        "spec.source.inlineVolumeSpec.nfs.path": [
+        "spec.source.inlineVolumeSpec.glusterfs": [
           267,
-          268
+          87
         ],
-        "spec.source.inlineVolumeSpec.nfs.readOnly": [
-          269,
-          270
+        "spec.source.inlineVolumeSpec.glusterfs.endpoints": [
+          268,
+          269
         ],
-        "spec.source.inlineVolumeSpec.nfs.server": [
-          271,
-          272
+        "spec.source.inlineVolumeSpec.glusterfs.endpointsNamespace": [
+          270,
+          271
         ],
-        "spec.source.inlineVolumeSpec.nodeAffinity": [
-          273,
-          6
+        "spec.source.inlineVolumeSpec.glusterfs.path": [
+          272,
+          273
         ],
-        "spec.source.inlineVolumeSpec.nodeAffinity.required": [
+        "spec.source.inlineVolumeSpec.glusterfs.readOnly": [
           274,
           275
         ],
-        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions.operator": [
+        "spec.source.inlineVolumeSpec.hostPath": [
           276,
-          72
+          277
         ],
-        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields.operator": [
-          276,
-          72
-        ],
-        "spec.source.inlineVolumeSpec.persistentVolumeReclaimPolicy": [
-          277,
-          74
-        ],
-        "spec.source.inlineVolumeSpec.photonPersistentDisk": [
+        "spec.source.inlineVolumeSpec.hostPath.path": [
           278,
-          31
+          279
         ],
-        "spec.source.inlineVolumeSpec.photonPersistentDisk.fsType": [
-          121,
-          185
+        "spec.source.inlineVolumeSpec.hostPath.type": [
+          280,
+          281
         ],
-        "spec.source.inlineVolumeSpec.photonPersistentDisk.pdID": [
-          279,
-          280
-        ],
-        "spec.source.inlineVolumeSpec.portworxVolume": [
-          281,
-          33
-        ],
-        "spec.source.inlineVolumeSpec.portworxVolume.fsType": [
+        "spec.source.inlineVolumeSpec.iscsi": [
           282,
           283
         ],
-        "spec.source.inlineVolumeSpec.portworxVolume.readOnly": [
-          125,
-          128
-        ],
-        "spec.source.inlineVolumeSpec.portworxVolume.volumeID": [
+        "spec.source.inlineVolumeSpec.iscsi.chapAuthDiscovery": [
           284,
           285
         ],
-        "spec.source.inlineVolumeSpec.quobyte": [
+        "spec.source.inlineVolumeSpec.iscsi.chapAuthSession": [
           286,
-          34
+          287
         ],
-        "spec.source.inlineVolumeSpec.quobyte.group": [
-          287,
-          288
+        "spec.source.inlineVolumeSpec.iscsi.fsType": [
+          288,
+          289
         ],
-        "spec.source.inlineVolumeSpec.quobyte.readOnly": [
-          289,
-          290
+        "spec.source.inlineVolumeSpec.iscsi.initiatorName": [
+          290,
+          291
         ],
-        "spec.source.inlineVolumeSpec.quobyte.registry": [
-          291,
-          292
+        "spec.source.inlineVolumeSpec.iscsi.iqn": [
+          292,
+          293
         ],
-        "spec.source.inlineVolumeSpec.quobyte.tenant": [
-          293,
-          294
+        "spec.source.inlineVolumeSpec.iscsi.iscsiInterface": [
+          294,
+          295
         ],
-        "spec.source.inlineVolumeSpec.quobyte.user": [
-          295,
-          296
+        "spec.source.inlineVolumeSpec.iscsi.lun": [
+          296,
+          32
         ],
-        "spec.source.inlineVolumeSpec.quobyte.volume": [
+        "spec.source.inlineVolumeSpec.iscsi.portals": [
           297,
           298
         ],
-        "spec.source.inlineVolumeSpec.rbd": [
+        "spec.source.inlineVolumeSpec.iscsi.readOnly": [
           299,
-          36
+          300
         ],
-        "spec.source.inlineVolumeSpec.rbd.fsType": [
-          300,
-          301
+        "spec.source.inlineVolumeSpec.iscsi.secretRef": [
+          301,
+          302
         ],
-        "spec.source.inlineVolumeSpec.rbd.image": [
-          302,
-          303
+        "spec.source.inlineVolumeSpec.iscsi.secretRef.name": [
+          197,
+          198
         ],
-        "spec.source.inlineVolumeSpec.rbd.keyring": [
-          304,
-          305
+        "spec.source.inlineVolumeSpec.iscsi.secretRef.namespace": [
+          199,
+          200
         ],
-        "spec.source.inlineVolumeSpec.rbd.monitors": [
-          306,
-          307
+        "spec.source.inlineVolumeSpec.iscsi.targetPortal": [
+          303,
+          304
         ],
-        "spec.source.inlineVolumeSpec.rbd.pool": [
-          308,
-          309
+        "spec.source.inlineVolumeSpec.local": [
+          305,
+          306
         ],
-        "spec.source.inlineVolumeSpec.rbd.readOnly": [
-          310,
-          311
+        "spec.source.inlineVolumeSpec.local.fsType": [
+          307,
+          308
         ],
-        "spec.source.inlineVolumeSpec.rbd.secretRef": [
-          312,
-          313
+        "spec.source.inlineVolumeSpec.local.path": [
+          309,
+          310
         ],
-        "spec.source.inlineVolumeSpec.rbd.secretRef.name": [
-          148,
-          149
+        "spec.source.inlineVolumeSpec.mountOptions": [
+          311,
+          312
         ],
-        "spec.source.inlineVolumeSpec.rbd.secretRef.namespace": [
-          150,
-          151
+        "spec.source.inlineVolumeSpec.nfs": [
+          313,
+          314
         ],
-        "spec.source.inlineVolumeSpec.rbd.user": [
-          314,
-          315
+        "spec.source.inlineVolumeSpec.nfs.path": [
+          315,
+          316
         ],
-        "spec.source.inlineVolumeSpec.scaleIO": [
-          316,
-          38
-        ],
-        "spec.source.inlineVolumeSpec.scaleIO.fsType": [
+        "spec.source.inlineVolumeSpec.nfs.readOnly": [
           317,
           318
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.gateway": [
+        "spec.source.inlineVolumeSpec.nfs.server": [
           319,
           320
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.protectionDomain": [
+        "spec.source.inlineVolumeSpec.nodeAffinity": [
           321,
-          322
+          73
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.readOnly": [
-          125,
-          128
+        "spec.source.inlineVolumeSpec.nodeAffinity.required": [
+          322,
+          33
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.secretRef": [
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions.operator": [
           323,
-          324
+          123
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.secretRef.name": [
-          148,
-          149
+        "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields.operator": [
+          323,
+          123
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.secretRef.namespace": [
-          150,
-          151
+        "spec.source.inlineVolumeSpec.persistentVolumeReclaimPolicy": [
+          324,
+          124
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.sslEnabled": [
+        "spec.source.inlineVolumeSpec.photonPersistentDisk": [
           325,
-          326
+          88
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.storageMode": [
-          327,
-          328
+        "spec.source.inlineVolumeSpec.photonPersistentDisk.fsType": [
+          170,
+          234
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.storagePool": [
+        "spec.source.inlineVolumeSpec.photonPersistentDisk.pdID": [
+          326,
+          327
+        ],
+        "spec.source.inlineVolumeSpec.portworxVolume": [
+          328,
+          89
+        ],
+        "spec.source.inlineVolumeSpec.portworxVolume.fsType": [
           329,
-          330
+          50
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.system": [
-          331,
-          332
+        "spec.source.inlineVolumeSpec.portworxVolume.readOnly": [
+          174,
+          177
         ],
-        "spec.source.inlineVolumeSpec.scaleIO.volumeName": [
+        "spec.source.inlineVolumeSpec.portworxVolume.volumeID": [
+          330,
+          331
+        ],
+        "spec.source.inlineVolumeSpec.quobyte": [
+          332,
+          90
+        ],
+        "spec.source.inlineVolumeSpec.quobyte.group": [
           333,
           334
         ],
-        "spec.source.inlineVolumeSpec.storageClassName": [
+        "spec.source.inlineVolumeSpec.quobyte.readOnly": [
           335,
           336
         ],
-        "spec.source.inlineVolumeSpec.storageos": [
+        "spec.source.inlineVolumeSpec.quobyte.registry": [
           337,
-          40
+          338
         ],
-        "spec.source.inlineVolumeSpec.storageos.fsType": [
-          121,
-          185
+        "spec.source.inlineVolumeSpec.quobyte.tenant": [
+          339,
+          340
         ],
-        "spec.source.inlineVolumeSpec.storageos.readOnly": [
-          125,
-          128
+        "spec.source.inlineVolumeSpec.quobyte.user": [
+          341,
+          342
         ],
-        "spec.source.inlineVolumeSpec.storageos.secretRef": [
-          338,
-          339
+        "spec.source.inlineVolumeSpec.quobyte.volume": [
+          343,
+          344
         ],
-        "spec.source.inlineVolumeSpec.storageos.volumeName": [
-          340,
-          341
+        "spec.source.inlineVolumeSpec.rbd": [
+          345,
+          91
         ],
-        "spec.source.inlineVolumeSpec.storageos.volumeNamespace": [
-          342,
-          343
-        ],
-        "spec.source.inlineVolumeSpec.vsphereVolume": [
-          344,
-          42
-        ],
-        "spec.source.inlineVolumeSpec.vsphereVolume.fsType": [
-          121,
-          345
-        ],
-        "spec.source.inlineVolumeSpec.vsphereVolume.storagePolicyID": [
+        "spec.source.inlineVolumeSpec.rbd.fsType": [
           346,
           347
         ],
-        "spec.source.inlineVolumeSpec.vsphereVolume.storagePolicyName": [
+        "spec.source.inlineVolumeSpec.rbd.image": [
           348,
           349
         ],
-        "spec.source.inlineVolumeSpec.vsphereVolume.volumePath": [
+        "spec.source.inlineVolumeSpec.rbd.keyring": [
           350,
           351
+        ],
+        "spec.source.inlineVolumeSpec.rbd.monitors": [
+          352,
+          353
+        ],
+        "spec.source.inlineVolumeSpec.rbd.pool": [
+          354,
+          355
+        ],
+        "spec.source.inlineVolumeSpec.rbd.readOnly": [
+          356,
+          357
+        ],
+        "spec.source.inlineVolumeSpec.rbd.secretRef": [
+          358,
+          359
+        ],
+        "spec.source.inlineVolumeSpec.rbd.secretRef.name": [
+          197,
+          198
+        ],
+        "spec.source.inlineVolumeSpec.rbd.secretRef.namespace": [
+          199,
+          200
+        ],
+        "spec.source.inlineVolumeSpec.rbd.user": [
+          360,
+          361
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO": [
+          362,
+          92
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.fsType": [
+          363,
+          364
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.gateway": [
+          365,
+          366
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.protectionDomain": [
+          367,
+          368
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.readOnly": [
+          174,
+          177
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.secretRef": [
+          369,
+          58
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.secretRef.name": [
+          197,
+          198
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.secretRef.namespace": [
+          199,
+          200
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.sslEnabled": [
+          370,
+          371
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.storageMode": [
+          372,
+          373
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.storagePool": [
+          374,
+          375
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.system": [
+          376,
+          377
+        ],
+        "spec.source.inlineVolumeSpec.scaleIO.volumeName": [
+          378,
+          59
+        ],
+        "spec.source.inlineVolumeSpec.storageClassName": [
+          379,
+          380
+        ],
+        "spec.source.inlineVolumeSpec.storageos": [
+          381,
+          93
+        ],
+        "spec.source.inlineVolumeSpec.storageos.fsType": [
+          170,
+          234
+        ],
+        "spec.source.inlineVolumeSpec.storageos.readOnly": [
+          174,
+          177
+        ],
+        "spec.source.inlineVolumeSpec.storageos.secretRef": [
+          382,
+          383
+        ],
+        "spec.source.inlineVolumeSpec.storageos.volumeName": [
+          384,
+          62
+        ],
+        "spec.source.inlineVolumeSpec.storageos.volumeNamespace": [
+          385,
+          386
+        ],
+        "spec.source.inlineVolumeSpec.vsphereVolume": [
+          387,
+          94
+        ],
+        "spec.source.inlineVolumeSpec.vsphereVolume.fsType": [
+          170,
+          388
+        ],
+        "spec.source.inlineVolumeSpec.vsphereVolume.storagePolicyID": [
+          389,
+          390
+        ],
+        "spec.source.inlineVolumeSpec.vsphereVolume.storagePolicyName": [
+          391,
+          392
+        ],
+        "spec.source.inlineVolumeSpec.vsphereVolume.volumePath": [
+          393,
+          394
         ]
       }
     },
@@ -1206,20 +1451,20 @@
       ],
       "descriptions": {
         "spec.source.inlineVolumeSpec.local.fsType": [
-          352,
-          259
+          395,
+          307
         ],
         "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchExpressions.operator": [
-          73,
-          276
+          40,
+          323
         ],
         "spec.source.inlineVolumeSpec.nodeAffinity.required.nodeSelectorTerms.matchFields.operator": [
-          73,
-          276
+          40,
+          323
         ],
         "spec.source.inlineVolumeSpec.persistentVolumeReclaimPolicy": [
-          353,
-          277
+          396,
+          324
         ]
       }
     },
@@ -1230,7 +1475,7 @@
       "descriptions": {
         "metadata.managedFields.subresource": [
           null,
-          354
+          397
         ]
       }
     },
@@ -1240,8 +1485,8 @@
       ],
       "descriptions": {
         "spec.source.inlineVolumeSpec": [
-          355,
-          356
+          398,
+          399
         ]
       }
     },
@@ -1251,8 +1496,8 @@
       ],
       "descriptions": {
         "metadata.namespace": [
-          357,
-          53
+          400,
+          104
         ]
       }
     },
@@ -1262,8 +1507,8 @@
       ],
       "descriptions": {
         "spec.source.inlineVolumeSpec.volumeMode": [
-          358,
-          359
+          401,
+          402
         ]
       }
     },
@@ -1273,8 +1518,8 @@
       ],
       "descriptions": {
         "metadata.finalizers": [
-          360,
-          361
+          403,
+          404
         ]
       }
     },
@@ -1328,167 +1573,167 @@
       },
       "descriptions": {
         "apiVersion": [
-          362,
-          363
+          405,
+          406
         ],
         "kind": [
-          364,
-          365
+          407,
+          408
         ],
         "metadata": [
-          366,
-          0
+          409,
+          68
         ],
         "metadata.creationTimestamp": [
-          367,
-          368
+          410,
+          411
         ],
         "metadata.deletionTimestamp": [
-          369,
-          370
+          412,
+          413
         ],
         "metadata.generateName": [
-          371,
-          95
+          414,
+          144
         ],
         "metadata.managedFields": [
-          372,
-          373
+          415,
+          416
         ],
         "metadata.managedFields.fieldsType": [
           null,
-          374
+          417
         ],
         "metadata.managedFields.fieldsV1": [
           null,
-          375
+          418
         ],
         "metadata.ownerReferences.kind": [
-          376,
-          377
+          419,
+          14
         ],
         "metadata.resourceVersion": [
-          378,
-          379
+          420,
+          421
         ],
         "metadata.selfLink": [
-          380,
-          101
+          422,
+          150
         ],
         "spec.source.inlineVolumeSpec.cephfs.monitors": [
-          381,
-          138
+          423,
+          187
         ],
         "spec.source.inlineVolumeSpec.cephfs.readOnly": [
-          382,
-          142
+          424,
+          191
         ],
         "spec.source.inlineVolumeSpec.cephfs.secretFile": [
-          383,
-          144
+          425,
+          193
         ],
         "spec.source.inlineVolumeSpec.cephfs.secretRef": [
-          384,
-          146
+          426,
+          195
         ],
         "spec.source.inlineVolumeSpec.cephfs.user": [
-          385,
-          152
+          427,
+          201
         ],
         "spec.source.inlineVolumeSpec.cinder": [
-          386,
-          154
+          428,
+          203
         ],
         "spec.source.inlineVolumeSpec.cinder.fsType": [
-          387,
-          155
+          429,
+          204
         ],
         "spec.source.inlineVolumeSpec.cinder.readOnly": [
-          388,
-          157
+          430,
+          206
         ],
         "spec.source.inlineVolumeSpec.cinder.volumeID": [
-          389,
-          161
+          431,
+          210
         ],
         "spec.source.inlineVolumeSpec.claimRef.kind": [
-          376,
-          377
+          419,
+          14
         ],
         "spec.source.inlineVolumeSpec.claimRef.resourceVersion": [
-          390,
-          391
+          432,
+          20
         ],
         "spec.source.inlineVolumeSpec.glusterfs": [
-          392,
-          218
+          433,
+          267
         ],
         "spec.source.inlineVolumeSpec.glusterfs.endpoints": [
-          393,
-          219
+          434,
+          268
         ],
         "spec.source.inlineVolumeSpec.glusterfs.endpointsNamespace": [
-          394,
-          221
+          435,
+          270
         ],
         "spec.source.inlineVolumeSpec.glusterfs.path": [
-          395,
-          223
+          436,
+          272
         ],
         "spec.source.inlineVolumeSpec.glusterfs.readOnly": [
-          396,
-          225
+          437,
+          274
         ],
         "spec.source.inlineVolumeSpec.rbd": [
-          397,
-          299
+          438,
+          345
         ],
         "spec.source.inlineVolumeSpec.rbd.image": [
-          398,
-          302
+          439,
+          348
         ],
         "spec.source.inlineVolumeSpec.rbd.keyring": [
-          399,
-          304
+          440,
+          350
         ],
         "spec.source.inlineVolumeSpec.rbd.monitors": [
-          400,
-          306
+          441,
+          352
         ],
         "spec.source.inlineVolumeSpec.rbd.pool": [
-          401,
-          308
+          442,
+          354
         ],
         "spec.source.inlineVolumeSpec.rbd.readOnly": [
-          402,
-          310
+          443,
+          356
         ],
         "spec.source.inlineVolumeSpec.rbd.secretRef": [
-          403,
-          312
+          444,
+          358
         ],
         "spec.source.inlineVolumeSpec.rbd.user": [
-          404,
-          314
+          445,
+          360
         ],
         "spec.source.inlineVolumeSpec.storageos": [
-          405,
-          337
+          446,
+          381
         ],
         "spec.source.inlineVolumeSpec.storageos.secretRef.kind": [
-          376,
-          377
+          419,
+          14
         ],
         "spec.source.inlineVolumeSpec.storageos.secretRef.resourceVersion": [
-          390,
-          391
+          432,
+          20
         ],
         "metadata.initializers": [
-          406,
+          447,
           null
         ],
         "metadata.managedFields.fields": [
-          407,
+          448,
           null
         ]
       }
@@ -1501,11 +1746,11 @@
       "descriptions": {
         "metadata.initializers.result.metadata.remainingItemCount": [
           null,
-          408
+          449
         ],
         "spec.source.inlineVolumeSpec": [
           null,
-          355
+          398
         ]
       }
     },
@@ -1520,69 +1765,120 @@
       },
       "descriptions": {
         "metadata.initializers": [
-          409,
-          406
+          450,
+          447
         ],
         "metadata.managedFields": [
           null,
-          372
+          415
         ],
         "status.attachError.message": [
-          410,
-          82
+          451,
+          132
         ],
         "status.detachError.message": [
-          410,
-          82
+          451,
+          132
         ]
       }
     }
   },
   "texts": [
+    "awsElasticBlockStore represents an AWS Disk resource that is attached to a kubelet's host machine and then exposed to the pod. Deprecated: AWSElasticBlockStore is deprecated. All operations for the in-tree awsElasticBlockStore type are redirected to the ebs.csi.aws.com CSI driver. More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore",
+    "awsElasticBlockStore represents an AWS Disk resource that is attached to a kubelet's host machine and then exposed to the pod.\n\nDeprecated: AWSElasticBlockStore is deprecated. All operations for the in-tree awsElasticBlockStore type are redirected to the ebs.csi.aws.com CSI driver. More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore",
+    "azureDisk represents an Azure Data Disk mount on the host and bind mount to the pod. Deprecated: AzureDisk is deprecated. All operations for the in-tree azureDisk type are redirected to the disk.csi.azure.com CSI driver.",
+    "azureDisk represents an Azure Data Disk mount on the host and bind mount to the pod.\n\nDeprecated: AzureDisk is deprecated. All operations for the in-tree azureDisk type are redirected to the disk.csi.azure.com CSI driver.",
+    "azureFile represents an Azure File Service mount on the host and bind mount to the pod. Deprecated: AzureFile is deprecated. All operations for the in-tree azureFile type are redirected to the file.csi.azure.com CSI driver.",
+    "azureFile represents an Azure File Service mount on the host and bind mount to the pod.\n\nDeprecated: AzureFile is deprecated. All operations for the in-tree azureFile type are redirected to the file.csi.azure.com CSI driver.",
+    "cephFS represents a Ceph FS mount on the host that shares a pod's lifetime. Deprecated: CephFS is deprecated and the in-tree cephfs type is no longer supported.",
+    "cephfs represents a Ceph FS mount on the host that shares a pod's lifetime.\n\nDeprecated: CephFS is deprecated and the in-tree cephfs type is no longer supported.",
+    "cinder represents a cinder volume attached and mounted on kubelets host machine. Deprecated: Cinder is deprecated. All operations for the in-tree cinder type are redirected to the cinder.csi.openstack.org CSI driver. More info: https://examples.k8s.io/mysql-cinder-pd/README.md",
+    "cinder represents a cinder volume attached and mounted on kubelets host machine.\n\nDeprecated: Cinder is deprecated. All operations for the in-tree cinder type are redirected to the cinder.csi.openstack.org CSI driver. More info: https://examples.k8s.io/mysql-cinder-pd/README.md",
+    "API version of the referent.",
+    "apiVersion is API version of the referent.",
+    "If referring to a piece of an object instead of an entire object, this string should contain a valid JSON/Go field access statement, such as desiredState.manifest.containers[2]. For example, if the object reference is to a container within a pod, this would take on a value like: \"spec.containers{name}\" (where \"name\" refers to the name of the container that triggered the event) or if no container name is specified \"spec.containers[2]\" (container with index 2 in this pod). This syntax is chosen only to have some well-defined way of referencing a part of an object.",
+    "fieldPath if referring to a piece of an object instead of an entire object, this string should contain a valid JSON/Go field access statement, such as desiredState.manifest.containers[2]. For example, if the object reference is to a container within a pod, this would take on a value like: \"spec.containers{name}\" (where \"name\" refers to the name of the container that triggered the event) or if no container name is specified \"spec.containers[2]\" (container with index 2 in this pod). This syntax is chosen only to have some well-defined way of referencing a part of an object.",
+    "Kind of the referent. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "kind of the referent. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names",
+    "name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names",
+    "Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/",
+    "namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/",
+    "Specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency",
+    "resourceVersion is the specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency",
+    "UID of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#uids",
+    "uid of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#uids",
+    "flexVolume represents a generic volume resource that is provisioned/attached using an exec based plugin. Deprecated: FlexVolume is deprecated. Consider using a CSIDriver instead.",
+    "flexVolume represents a generic volume resource that is provisioned/attached using an exec based plugin.\n\nDeprecated: FlexVolume is deprecated. Consider using a CSIDriver instead.",
+    "flocker represents a Flocker volume attached to a kubelet's host machine and exposed to the pod for its usage. This depends on the Flocker control service being running. Deprecated: Flocker is deprecated and the in-tree flocker type is no longer supported.",
+    "flocker represents a Flocker volume attached to a kubelet's host machine and exposed to the pod for its usage. This depends on the Flocker control service being running.\n\nDeprecated: Flocker is deprecated and the in-tree flocker type is no longer supported.",
+    "gcePersistentDisk represents a GCE Disk resource that is attached to a kubelet's host machine and then exposed to the pod. Provisioned by an admin. Deprecated: GCEPersistentDisk is deprecated. All operations for the in-tree gcePersistentDisk type are redirected to the pd.csi.storage.gke.io CSI driver. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk",
+    "gcePersistentDisk represents a GCE Disk resource that is attached to a kubelet's host machine and then exposed to the pod. Provisioned by an admin.\n\nDeprecated: GCEPersistentDisk is deprecated. All operations for the in-tree gcePersistentDisk type are redirected to the pd.csi.storage.gke.io CSI driver. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk",
+    "glusterfs represents a Glusterfs volume that is attached to a host and exposed to the pod. Provisioned by an admin. Deprecated: Glusterfs is deprecated and the in-tree glusterfs type is no longer supported. More info: https://examples.k8s.io/volumes/glusterfs/README.md",
+    "glusterfs represents a Glusterfs volume that is attached to a host and exposed to the pod. Provisioned by an admin.\n\nDeprecated: Glusterfs is deprecated and the in-tree glusterfs type is no longer supported. More info: https://examples.k8s.io/volumes/glusterfs/README.md",
+    "lun is iSCSI Target Lun number.",
+    "required specifies hard node constraints that must be met.",
+    "Required. A list of node selector terms. The terms are ORed.",
+    "nodeSelectorTerms is a list of node selector terms. The terms are ORed. Required. A list of node selector terms. The terms are ORed.",
+    "A list of node selector requirements by node's labels.",
+    "matchExpressions is a list of node selector requirements by node's labels.",
+    "The label key that the selector applies to.",
+    "key is the label key that the selector applies to.",
+    "Represents a key's relationship to a set of values. Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.",
+    "operator represents a key's relationship to a set of values. Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.",
+    "An array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.",
+    "values is an array of string values. If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.",
+    "A list of node selector requirements by node's fields.",
+    "matchFields is a list of node selector requirements by node's fields.",
+    "photonPersistentDisk represents a PhotonController persistent disk attached and mounted on kubelets host machine. Deprecated: PhotonPersistentDisk is deprecated and the in-tree photonPersistentDisk type is no longer supported.",
+    "photonPersistentDisk represents a PhotonController persistent disk attached and mounted on kubelets host machine.\n\nDeprecated: PhotonPersistentDisk is deprecated and the in-tree photonPersistentDisk type is no longer supported.",
+    "portworxVolume represents a portworx volume attached and mounted on kubelets host machine. Deprecated: PortworxVolume is deprecated. All operations for the in-tree portworxVolume type are redirected to the pxd.portworx.com CSI driver.",
+    "portworxVolume represents a portworx volume attached and mounted on kubelets host machine.\n\nDeprecated: PortworxVolume is deprecated. All operations for the in-tree portworxVolume type are redirected to the pxd.portworx.com CSI driver.",
+    "fSType represents the filesystem type to mount Must be a filesystem type supported by the host operating system. Ex. \"ext4\", \"xfs\". Implicitly inferred to be \"ext4\" if unspecified.",
+    "fsType represents the filesystem type to mount Must be a filesystem type supported by the host operating system. Ex. \"ext4\", \"xfs\". Implicitly inferred to be \"ext4\" if unspecified.",
+    "quobyte represents a Quobyte mount on the host that shares a pod's lifetime. Deprecated: Quobyte is deprecated and the in-tree quobyte type is no longer supported.",
+    "quobyte represents a Quobyte mount on the host that shares a pod's lifetime.\n\nDeprecated: Quobyte is deprecated and the in-tree quobyte type is no longer supported.",
+    "rbd represents a Rados Block Device mount on the host that shares a pod's lifetime. Deprecated: RBD is deprecated and the in-tree rbd type is no longer supported. More info: https://examples.k8s.io/volumes/rbd/README.md",
+    "rbd represents a Rados Block Device mount on the host that shares a pod's lifetime.\n\nDeprecated: RBD is deprecated and the in-tree rbd type is no longer supported. More info: https://examples.k8s.io/volumes/rbd/README.md",
+    "scaleIO represents a ScaleIO persistent volume attached and mounted on Kubernetes nodes. Deprecated: ScaleIO is deprecated and the in-tree scaleIO type is no longer supported.",
+    "scaleIO represents a ScaleIO persistent volume attached and mounted on Kubernetes nodes.\n\nDeprecated: ScaleIO is deprecated and the in-tree scaleIO type is no longer supported.",
+    "secretRef references to the secret for ScaleIO user and other sensitive information. If this is not provided, Login operation will fail.",
+    "volumeName is the name of a volume already created in the ScaleIO system that is associated with this volume source.",
+    "storageOS represents a StorageOS volume that is attached to the kubelet's host machine and mounted into the pod. Deprecated: StorageOS is deprecated and the in-tree storageos type is no longer supported. More info: https://examples.k8s.io/volumes/storageos/README.md",
+    "storageos represents a StorageOS volume that is attached to the kubelet's host machine and mounted into the pod.\n\nDeprecated: StorageOS is deprecated and the in-tree storageos type is no longer supported. More info: https://examples.k8s.io/volumes/storageos/README.md",
+    "volumeName is the human-readable name of the StorageOS volume.  Volume names are only unique within a namespace.",
+    "Name of VolumeAttributesClass to which this persistent volume belongs. Empty value is not allowed. When this field is not set, it indicates that this volume does not belong to any VolumeAttributesClass. This field is mutable and can be changed by the CSI driver after a volume has been updated successfully to a new class. For an unbound PersistentVolume, the volumeAttributesClassName will be matched with unbound PersistentVolumeClaims during the binding process.",
+    "volumeAttributesClassName is the name of VolumeAttributesClass to which this persistent volume belongs. Empty value is not allowed. When this field is not set, it indicates that this volume does not belong to any VolumeAttributesClass. This field is mutable and can be changed by the CSI driver after a volume has been updated successfully to a new class. For an unbound PersistentVolume, the volumeAttributesClassName will be matched with unbound PersistentVolumeClaims during the binding process.",
+    "vsphereVolume represents a vSphere volume attached and mounted on kubelets host machine. Deprecated: VsphereVolume is deprecated. All operations for the in-tree vsphereVolume type are redirected to the csi.vsphere.vmware.com CSI driver.",
+    "vsphereVolume represents a vSphere volume attached and mounted on kubelets host machine.\n\nDeprecated: VsphereVolume is deprecated. All operations for the in-tree vsphereVolume type are redirected to the csi.vsphere.vmware.com CSI driver.",
+    "attached indicates the volume is successfully attached. This field must only be set by the entity completing the attach operation, i.e. the external-attacher.",
     "Standard object metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "metadata is the standard object metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata",
     "portworxVolume represents a portworx volume attached and mounted on kubelets host machine. Deprecated: PortworxVolume is deprecated. All operations for the in-tree portworxVolume type are redirected to the pxd.portworx.com CSI driver when the CSIMigrationPortworx feature-gate is on.",
-    "portworxVolume represents a portworx volume attached and mounted on kubelets host machine. Deprecated: PortworxVolume is deprecated. All operations for the in-tree portworxVolume type are redirected to the pxd.portworx.com CSI driver.",
     "errorCode is a numeric gRPC code representing the error encountered during Attach or Detach operations.\n\nThis is an optional, beta field that requires the MutableCSINodeAllocatableCount feature gate being enabled to be set.",
     "errorCode is a numeric gRPC code representing the error encountered during Attach or Detach operations.\n\nThis field requires the MutableCSINodeAllocatableCount feature gate being enabled to be set.",
     "nodeAffinity defines constraints that limit what nodes this volume can be accessed from. This field influences the scheduling of pods that use this volume.",
     "nodeAffinity defines constraints that limit what nodes this volume can be accessed from. This field influences the scheduling of pods that use this volume. This field is mutable if MutablePVNodeAffinity feature gate is enabled.",
     "Name of VolumeAttributesClass to which this persistent volume belongs. Empty value is not allowed. When this field is not set, it indicates that this volume does not belong to any VolumeAttributesClass. This field is mutable and can be changed by the CSI driver after a volume has been updated successfully to a new class. For an unbound PersistentVolume, the volumeAttributesClassName will be matched with unbound PersistentVolumeClaims during the binding process. This is a beta field and requires enabling VolumeAttributesClass feature (off by default).",
-    "Name of VolumeAttributesClass to which this persistent volume belongs. Empty value is not allowed. When this field is not set, it indicates that this volume does not belong to any VolumeAttributesClass. This field is mutable and can be changed by the CSI driver after a volume has been updated successfully to a new class. For an unbound PersistentVolume, the volumeAttributesClassName will be matched with unbound PersistentVolumeClaims during the binding process.",
     "errorCode is a numeric gRPC code representing the error encountered during Attach or Detach operations.\n\nThis is an optional, alpha field that requires the MutableCSINodeAllocatableCount feature gate being enabled to be set.",
     "awsElasticBlockStore represents an AWS Disk resource that is attached to a kubelet's host machine and then exposed to the pod. More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore",
-    "awsElasticBlockStore represents an AWS Disk resource that is attached to a kubelet's host machine and then exposed to the pod. Deprecated: AWSElasticBlockStore is deprecated. All operations for the in-tree awsElasticBlockStore type are redirected to the ebs.csi.aws.com CSI driver. More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore",
     "azureDisk represents an Azure Data Disk mount on the host and bind mount to the pod.",
-    "azureDisk represents an Azure Data Disk mount on the host and bind mount to the pod. Deprecated: AzureDisk is deprecated. All operations for the in-tree azureDisk type are redirected to the disk.csi.azure.com CSI driver.",
     "azureFile represents an Azure File Service mount on the host and bind mount to the pod.",
-    "azureFile represents an Azure File Service mount on the host and bind mount to the pod. Deprecated: AzureFile is deprecated. All operations for the in-tree azureFile type are redirected to the file.csi.azure.com CSI driver.",
     "cephFS represents a Ceph FS mount on the host that shares a pod's lifetime",
-    "cephFS represents a Ceph FS mount on the host that shares a pod's lifetime. Deprecated: CephFS is deprecated and the in-tree cephfs type is no longer supported.",
     "cinder represents a cinder volume attached and mounted on kubelets host machine. More info: https://examples.k8s.io/mysql-cinder-pd/README.md",
-    "cinder represents a cinder volume attached and mounted on kubelets host machine. Deprecated: Cinder is deprecated. All operations for the in-tree cinder type are redirected to the cinder.csi.openstack.org CSI driver. More info: https://examples.k8s.io/mysql-cinder-pd/README.md",
     "csi represents storage that is handled by an external CSI driver (Beta feature).",
     "csi represents storage that is handled by an external CSI driver.",
     "flexVolume represents a generic volume resource that is provisioned/attached using an exec based plugin.",
-    "flexVolume represents a generic volume resource that is provisioned/attached using an exec based plugin. Deprecated: FlexVolume is deprecated. Consider using a CSIDriver instead.",
     "flocker represents a Flocker volume attached to a kubelet's host machine and exposed to the pod for its usage. This depends on the Flocker control service being running",
-    "flocker represents a Flocker volume attached to a kubelet's host machine and exposed to the pod for its usage. This depends on the Flocker control service being running. Deprecated: Flocker is deprecated and the in-tree flocker type is no longer supported.",
     "gcePersistentDisk represents a GCE Disk resource that is attached to a kubelet's host machine and then exposed to the pod. Provisioned by an admin. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk",
-    "gcePersistentDisk represents a GCE Disk resource that is attached to a kubelet's host machine and then exposed to the pod. Provisioned by an admin. Deprecated: GCEPersistentDisk is deprecated. All operations for the in-tree gcePersistentDisk type are redirected to the pd.csi.storage.gke.io CSI driver. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk",
     "glusterfs represents a Glusterfs volume that is attached to a host and exposed to the pod. Provisioned by an admin. More info: https://examples.k8s.io/volumes/glusterfs/README.md",
-    "glusterfs represents a Glusterfs volume that is attached to a host and exposed to the pod. Provisioned by an admin. Deprecated: Glusterfs is deprecated and the in-tree glusterfs type is no longer supported. More info: https://examples.k8s.io/volumes/glusterfs/README.md",
     "photonPersistentDisk represents a PhotonController persistent disk attached and mounted on kubelets host machine",
-    "photonPersistentDisk represents a PhotonController persistent disk attached and mounted on kubelets host machine. Deprecated: PhotonPersistentDisk is deprecated and the in-tree photonPersistentDisk type is no longer supported.",
     "portworxVolume represents a portworx volume attached and mounted on kubelets host machine",
     "quobyte represents a Quobyte mount on the host that shares a pod's lifetime",
-    "quobyte represents a Quobyte mount on the host that shares a pod's lifetime. Deprecated: Quobyte is deprecated and the in-tree quobyte type is no longer supported.",
     "rbd represents a Rados Block Device mount on the host that shares a pod's lifetime. More info: https://examples.k8s.io/volumes/rbd/README.md",
-    "rbd represents a Rados Block Device mount on the host that shares a pod's lifetime. Deprecated: RBD is deprecated and the in-tree rbd type is no longer supported. More info: https://examples.k8s.io/volumes/rbd/README.md",
     "scaleIO represents a ScaleIO persistent volume attached and mounted on Kubernetes nodes.",
-    "scaleIO represents a ScaleIO persistent volume attached and mounted on Kubernetes nodes. Deprecated: ScaleIO is deprecated and the in-tree scaleIO type is no longer supported.",
     "storageOS represents a StorageOS volume that is attached to the kubelet's host machine and mounted into the pod More info: https://examples.k8s.io/volumes/storageos/README.md",
-    "storageOS represents a StorageOS volume that is attached to the kubelet's host machine and mounted into the pod. Deprecated: StorageOS is deprecated and the in-tree storageos type is no longer supported. More info: https://examples.k8s.io/volumes/storageos/README.md",
     "vsphereVolume represents a vSphere volume attached and mounted on kubelets host machine",
-    "vsphereVolume represents a vSphere volume attached and mounted on kubelets host machine. Deprecated: VsphereVolume is deprecated. All operations for the in-tree vsphereVolume type are redirected to the csi.vsphere.vmware.com CSI driver.",
     "Name of VolumeAttributesClass to which this persistent volume belongs. Empty value is not allowed. When this field is not set, it indicates that this volume does not belong to any VolumeAttributesClass. This field is mutable and can be changed by the CSI driver after a volume has been updated successfully to a new class. For an unbound PersistentVolume, the volumeAttributesClassName will be matched with unbound PersistentVolumeClaims during the binding process. This is an alpha field and requires enabling VolumeAttributesClass feature.",
     "nodeExpandSecretRef is a reference to the secret object containing sensitive information to pass to the CSI driver to complete the CSI NodeExpandVolume call. This is a beta field which is enabled default by CSINodeExpandSecret feature gate. This field is optional, may be omitted if no secret is required. If the secret object contains more than one secret, all secrets are passed.",
     "nodeExpandSecretRef is a reference to the secret object containing sensitive information to pass to the CSI driver to complete the CSI NodeExpandVolume call. This field is optional, may be omitted if no secret is required. If the secret object contains more than one secret, all secrets are passed.",
@@ -1612,7 +1908,6 @@
     "controllerExpandSecretRef is a reference to the secret object containing sensitive information to pass to the CSI driver to complete the CSI ControllerExpandVolume call. This field is optional, and may be empty if no secret is required. If the secret object contains more than one secret, all secrets are passed.",
     "nodeExpandSecretRef is a reference to the secret object containing sensitive information to pass to the CSI driver to complete the CSI NodeExpandVolume call. This is an alpha field and requires enabling CSINodeExpandSecret feature gate. This field is optional, may be omitted if no secret is required. If the secret object contains more than one secret, all secrets are passed.",
     "Represents a key's relationship to a set of values. Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.\n\n",
-    "Represents a key's relationship to a set of values. Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.",
     "persistentVolumeReclaimPolicy defines what happens to a persistent volume when released from its claim. Valid options are Retain (default for manually created PersistentVolumes), Delete (default for dynamically provisioned PersistentVolumes), and Recycle (deprecated). Recycle must be supported by the volume plugin underlying this PersistentVolume. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes#reclaiming\n\n",
     "persistentVolumeReclaimPolicy defines what happens to a persistent volume when released from its claim. Valid options are Retain (default for manually created PersistentVolumes), Delete (default for dynamically provisioned PersistentVolumes), and Recycle (deprecated). Recycle must be supported by the volume plugin underlying this PersistentVolume. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes#reclaiming",
     "Name of the persistent volume to attach.",
@@ -1626,7 +1921,6 @@
     "Time the error was encountered.",
     "time represents the time the error was encountered.",
     "Indicates the volume is successfully attached. This field must only be set by the entity completing the attach operation, i.e. the external-attacher.",
-    "attached indicates the volume is successfully attached. This field must only be set by the entity completing the attach operation, i.e. the external-attacher.",
     "Upon successful attach, this field is populated with any information returned by the attach operation that must be passed into subsequent WaitForAttach or Mount calls. This field must only be set by the entity completing the attach operation, i.e. the external-attacher.",
     "attachmentMetadata is populated with any information returned by the attach operation, upon successful attach, that must be passed into subsequent WaitForAttach or Mount calls. This field must only be set by the entity completing the attach operation, i.e. the external-attacher.",
     "The last error encountered during detach operation, if any. This field must only be set by the entity completing the detach operation, i.e. the external-attacher.",
@@ -1787,7 +2081,6 @@
     "iSCSI Interface Name that uses an iSCSI transport. Defaults to 'default' (tcp).",
     "iscsiInterface is the interface Name that uses an iSCSI transport. Defaults to 'default' (tcp).",
     "iSCSI Target Lun number.",
-    "lun is iSCSI Target Lun number.",
     "iSCSI Target Portal List. The Portal is either an IP or ip_addr:port if the port is other than default (typically TCP ports 860 and 3260).",
     "portals is the iSCSI Target Portal List. The Portal is either an IP or ip_addr:port if the port is other than default (typically TCP ports 860 and 3260).",
     "ReadOnly here will force the ReadOnly setting in VolumeMounts. Defaults to false.",
@@ -1814,7 +2107,6 @@
     "server is the hostname or IP address of the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs",
     "NodeAffinity defines constraints that limit what nodes this volume can be accessed from. This field influences the scheduling of pods that use this volume.",
     "Required specifies hard node constraints that must be met.",
-    "required specifies hard node constraints that must be met.",
     "Represents a key's relationship to a set of values. Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.\n\nPossible enum values:\n - `\"DoesNotExist\"`\n - `\"Exists\"`\n - `\"Gt\"`\n - `\"In\"`\n - `\"Lt\"`\n - `\"NotIn\"`",
     "What happens to a persistent volume when released from its claim. Valid options are Retain (default for manually created PersistentVolumes), Delete (default for dynamically provisioned PersistentVolumes), and Recycle (deprecated). Recycle must be supported by the volume plugin underlying this PersistentVolume. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes#reclaiming\n\nPossible enum values:\n - `\"Delete\"` means the volume will be deleted from Kubernetes on release from its claim. The volume plugin must support Deletion.\n - `\"Recycle\"` means the volume will be recycled back into the pool of unbound persistent volumes on release from its claim. The volume plugin must support Recycling.\n - `\"Retain\"` means the volume will be left in its current phase (Released) for manual reclamation by the administrator. The default policy is Retain.",
     "PhotonPersistentDisk represents a PhotonController persistent disk attached and mounted on kubelets host machine",
@@ -1822,7 +2114,6 @@
     "pdID is the ID that identifies Photon Controller persistent disk",
     "PortworxVolume represents a portworx volume attached and mounted on kubelets host machine",
     "FSType represents the filesystem type to mount Must be a filesystem type supported by the host operating system. Ex. \"ext4\", \"xfs\". Implicitly inferred to be \"ext4\" if unspecified.",
-    "fSType represents the filesystem type to mount Must be a filesystem type supported by the host operating system. Ex. \"ext4\", \"xfs\". Implicitly inferred to be \"ext4\" if unspecified.",
     "VolumeID uniquely identifies a Portworx volume",
     "volumeID uniquely identifies a Portworx volume",
     "Quobyte represents a Quobyte mount on the host that shares a pod's lifetime",
@@ -1863,7 +2154,6 @@
     "The name of the ScaleIO Protection Domain for the configured storage.",
     "protectionDomain is the name of the ScaleIO Protection Domain for the configured storage.",
     "SecretRef references to the secret for ScaleIO user and other sensitive information. If this is not provided, Login operation will fail.",
-    "secretRef references to the secret for ScaleIO user and other sensitive information. If this is not provided, Login operation will fail.",
     "Flag to enable/disable SSL communication with Gateway, default false",
     "sslEnabled is the flag to enable/disable SSL communication with Gateway, default false",
     "Indicates whether the storage for a volume should be ThickProvisioned or ThinProvisioned. Default is ThinProvisioned.",
@@ -1873,14 +2163,12 @@
     "The name of the storage system as configured in ScaleIO.",
     "system is the name of the storage system as configured in ScaleIO.",
     "The name of a volume already created in the ScaleIO system that is associated with this volume source.",
-    "volumeName is the name of a volume already created in the ScaleIO system that is associated with this volume source.",
     "Name of StorageClass to which this persistent volume belongs. Empty value means that this volume does not belong to any StorageClass.",
     "storageClassName is the name of StorageClass to which this persistent volume belongs. Empty value means that this volume does not belong to any StorageClass.",
     "StorageOS represents a StorageOS volume that is attached to the kubelet's host machine and mounted into the pod More info: https://examples.k8s.io/volumes/storageos/README.md",
     "SecretRef specifies the secret to use for obtaining the StorageOS API credentials.  If not specified, default values will be attempted.",
     "secretRef specifies the secret to use for obtaining the StorageOS API credentials.  If not specified, default values will be attempted.",
     "VolumeName is the human-readable name of the StorageOS volume.  Volume names are only unique within a namespace.",
-    "volumeName is the human-readable name of the StorageOS volume.  Volume names are only unique within a namespace.",
     "VolumeNamespace specifies the scope of the volume within StorageOS.  If no namespace is specified then the Pod's namespace will be used.  This allows the Kubernetes name scoping to be mirrored within StorageOS for tighter integration. Set VolumeName to any name to override the default behaviour. Set to \"default\" if you are not using namespaces within StorageOS. Namespaces that do not pre-exist within StorageOS will be created.",
     "volumeNamespace specifies the scope of the volume within StorageOS.  If no namespace is specified then the Pod's namespace will be used.  This allows the Kubernetes name scoping to be mirrored within StorageOS for tighter integration. Set VolumeName to any name to override the default behaviour. Set to \"default\" if you are not using namespaces within StorageOS. Namespaces that do not pre-exist within StorageOS will be created.",
     "VsphereVolume represents a vSphere volume attached and mounted on kubelets host machine",
@@ -1916,7 +2204,6 @@
     "FieldsType is the discriminator for the different fields format and version. There is currently only one possible value: \"FieldsV1\"",
     "FieldsV1 holds the first JSON version format as described in the \"FieldsV1\" type.",
     "Kind of the referent. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#types-kinds",
-    "Kind of the referent. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
     "An opaque value that represents the internal version of this object that can be used by clients to determine when objects have changed. May be used for optimistic concurrency, change detection, and the watch operation on a resource or set of resources. Clients must treat these values as opaque and passed unmodified back to the server. They may only be valid for a particular resource or set of resources.\n\nPopulated by the system. Read-only. Value must be treated as opaque by clients and . More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#concurrency-control-and-consistency",
     "An opaque value that represents the internal version of this object that can be used by clients to determine when objects have changed. May be used for optimistic concurrency, change detection, and the watch operation on a resource or set of resources. Clients must treat these values as opaque and passed unmodified back to the server. They may only be valid for a particular resource or set of resources.\n\nPopulated by the system. Read-only. Value must be treated as opaque by clients and . More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency",
     "SelfLink is a URL representing this object. Populated by the system. Read-only.",
@@ -1930,7 +2217,6 @@
     "Optional: Defaults to false (read/write). ReadOnly here will force the ReadOnly setting in VolumeMounts. More info: https://releases.k8s.io/HEAD/examples/mysql-cinder-pd/README.md",
     "volume id used to identify the volume in cinder More info: https://releases.k8s.io/HEAD/examples/mysql-cinder-pd/README.md",
     "Specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#concurrency-control-and-consistency",
-    "Specific resourceVersion to which this reference is made, if any. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency",
     "Glusterfs represents a Glusterfs volume that is attached to a host and exposed to the pod. Provisioned by an admin. More info: https://releases.k8s.io/HEAD/examples/volumes/glusterfs/README.md",
     "EndpointsName is the endpoint name that details Glusterfs topology. More info: https://releases.k8s.io/HEAD/examples/volumes/glusterfs/README.md#create-a-pod",
     "EndpointsNamespace is the namespace that contains Glusterfs endpoint. If this field is empty, the EndpointNamespace defaults to the same namespace as the bound PVC. More info: https://releases.k8s.io/HEAD/examples/volumes/glusterfs/README.md#create-a-pod",

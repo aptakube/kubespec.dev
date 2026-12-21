@@ -1,5 +1,94 @@
 {
   "versions": {
+    "v1.38.0": {
+      "optional": [
+        "status.conditions.status",
+        "status.conditions.type",
+        "status.currentMetrics.containerResource.container",
+        "status.currentMetrics.containerResource.current",
+        "status.currentMetrics.containerResource.name",
+        "status.currentMetrics.external.current",
+        "status.currentMetrics.external.metric",
+        "status.currentMetrics.object.current",
+        "status.currentMetrics.object.describedObject",
+        "status.currentMetrics.object.metric",
+        "status.currentMetrics.pods.current",
+        "status.currentMetrics.pods.metric",
+        "status.currentMetrics.resource.current",
+        "status.currentMetrics.resource.name",
+        "status.currentMetrics.type",
+        "status.desiredReplicas"
+      ],
+      "descriptionChanged": [
+        "status.conditions.status"
+      ],
+      "descriptions": {
+        "status.conditions.status": [
+          0,
+          1
+        ],
+        "status.conditions.type": [
+          null,
+          2
+        ],
+        "status.currentMetrics.containerResource.container": [
+          null,
+          3
+        ],
+        "status.currentMetrics.containerResource.current": [
+          null,
+          4
+        ],
+        "status.currentMetrics.containerResource.name": [
+          null,
+          5
+        ],
+        "status.currentMetrics.external.current": [
+          null,
+          4
+        ],
+        "status.currentMetrics.external.metric": [
+          null,
+          6
+        ],
+        "status.currentMetrics.object.current": [
+          null,
+          4
+        ],
+        "status.currentMetrics.object.describedObject": [
+          null,
+          7
+        ],
+        "status.currentMetrics.object.metric": [
+          null,
+          6
+        ],
+        "status.currentMetrics.pods.current": [
+          null,
+          4
+        ],
+        "status.currentMetrics.pods.metric": [
+          null,
+          6
+        ],
+        "status.currentMetrics.resource.current": [
+          null,
+          4
+        ],
+        "status.currentMetrics.resource.name": [
+          null,
+          5
+        ],
+        "status.currentMetrics.type": [
+          null,
+          8
+        ],
+        "status.desiredReplicas": [
+          null,
+          9
+        ]
+      }
+    },
     "v1.37.0": {
       "descriptionChanged": [
         "spec.behavior.scaleDown.tolerance",
@@ -17,44 +106,44 @@
       },
       "descriptions": {
         "spec.behavior.scaleDown.tolerance": [
-          0,
-          1
+          10,
+          11
         ],
         "spec.behavior.scaleUp.tolerance": [
-          0,
-          1
+          10,
+          11
         ],
         "status.conditions.observedGeneration": [
           null,
-          2
+          12
         ],
         "status.currentMetrics.containerResource": [
-          3,
-          4
+          13,
+          14
         ],
         "status.currentMetrics.containerResource.current.averageUtilization": [
-          5,
-          6
+          15,
+          16
         ],
         "status.currentMetrics.external.current.averageUtilization": [
-          5,
-          6
+          15,
+          16
         ],
         "status.currentMetrics.object.current.averageUtilization": [
-          5,
-          6
+          15,
+          16
         ],
         "status.currentMetrics.object.describedObject": [
-          7,
-          8
+          17,
+          7
         ],
         "status.currentMetrics.pods.current.averageUtilization": [
-          5,
-          6
+          15,
+          16
         ],
         "status.currentMetrics.resource.current.averageUtilization": [
-          5,
-          6
+          15,
+          16
         ]
       }
     },
@@ -65,7 +154,7 @@
       "descriptions": {
         "spec": [
           null,
-          9
+          18
         ]
       }
     },
@@ -76,12 +165,12 @@
       ],
       "descriptions": {
         "spec.behavior.scaleDown.tolerance": [
-          10,
-          0
+          19,
+          10
         ],
         "spec.behavior.scaleUp.tolerance": [
-          10,
-          0
+          19,
+          10
         ]
       }
     },
@@ -96,20 +185,20 @@
       },
       "descriptions": {
         "spec.behavior.scaleDown.policies": [
-          11,
-          12
+          20,
+          21
         ],
         "spec.behavior.scaleDown.tolerance": [
           null,
-          10
+          19
         ],
         "spec.behavior.scaleUp.policies": [
-          11,
-          12
+          20,
+          21
         ],
         "spec.behavior.scaleUp.tolerance": [
           null,
-          10
+          19
         ]
       }
     },
@@ -121,16 +210,16 @@
       ],
       "descriptions": {
         "spec.metrics.containerResource": [
-          13,
-          14
+          22,
+          23
         ],
         "spec.metrics.type": [
-          15,
-          16
+          24,
+          25
         ],
         "status.currentMetrics.type": [
-          17,
-          18
+          26,
+          8
         ]
       }
     },
@@ -166,112 +255,112 @@
       ],
       "descriptions": {
         "metadata.annotations": [
-          19,
-          20
-        ],
-        "metadata.labels": [
-          21,
-          22
-        ],
-        "metadata.name": [
-          23,
-          24
-        ],
-        "metadata.namespace": [
-          25,
-          26
-        ],
-        "metadata.ownerReferences.name": [
           27,
           28
         ],
-        "metadata.ownerReferences.uid": [
+        "metadata.labels": [
           29,
           30
         ],
-        "metadata.uid": [
+        "metadata.name": [
           31,
           32
         ],
-        "spec.behavior.scaleDown.policies.periodSeconds": [
+        "metadata.namespace": [
           33,
           34
+        ],
+        "metadata.ownerReferences.name": [
+          35,
+          36
+        ],
+        "metadata.ownerReferences.uid": [
+          37,
+          38
+        ],
+        "metadata.uid": [
+          39,
+          40
+        ],
+        "spec.behavior.scaleDown.policies.periodSeconds": [
+          41,
+          42
         ],
         "spec.behavior.scaleDown.policies.type": [
-          35,
-          36
+          43,
+          44
         ],
         "spec.behavior.scaleDown.policies.value": [
-          37,
-          38
+          45,
+          46
         ],
         "spec.behavior.scaleDown.stabilizationWindowSeconds": [
-          39,
-          40
-        ],
-        "spec.behavior.scaleUp.policies.periodSeconds": [
-          33,
-          34
-        ],
-        "spec.behavior.scaleUp.policies.type": [
-          35,
-          36
-        ],
-        "spec.behavior.scaleUp.policies.value": [
-          37,
-          38
-        ],
-        "spec.behavior.scaleUp.stabilizationWindowSeconds": [
-          39,
-          40
-        ],
-        "spec.metrics.object.describedObject.apiVersion": [
-          41,
-          42
-        ],
-        "spec.metrics.object.describedObject.kind": [
-          43,
-          44
-        ],
-        "spec.metrics.object.describedObject.name": [
-          45,
-          46
-        ],
-        "spec.scaleTargetRef.apiVersion": [
-          41,
-          42
-        ],
-        "spec.scaleTargetRef.kind": [
-          43,
-          44
-        ],
-        "spec.scaleTargetRef.name": [
-          45,
-          46
-        ],
-        "status.currentMetrics.containerResource.container": [
           47,
           48
         ],
-        "status.currentMetrics.containerResource.name": [
-          49,
-          50
-        ],
-        "status.currentMetrics.object.describedObject.apiVersion": [
+        "spec.behavior.scaleUp.policies.periodSeconds": [
           41,
           42
         ],
-        "status.currentMetrics.object.describedObject.kind": [
+        "spec.behavior.scaleUp.policies.type": [
           43,
           44
         ],
-        "status.currentMetrics.object.describedObject.name": [
+        "spec.behavior.scaleUp.policies.value": [
           45,
           46
         ],
-        "status.currentMetrics.resource.name": [
+        "spec.behavior.scaleUp.stabilizationWindowSeconds": [
+          47,
+          48
+        ],
+        "spec.metrics.object.describedObject.apiVersion": [
           49,
           50
+        ],
+        "spec.metrics.object.describedObject.kind": [
+          51,
+          52
+        ],
+        "spec.metrics.object.describedObject.name": [
+          53,
+          54
+        ],
+        "spec.scaleTargetRef.apiVersion": [
+          49,
+          50
+        ],
+        "spec.scaleTargetRef.kind": [
+          51,
+          52
+        ],
+        "spec.scaleTargetRef.name": [
+          53,
+          54
+        ],
+        "status.currentMetrics.containerResource.container": [
+          55,
+          3
+        ],
+        "status.currentMetrics.containerResource.name": [
+          56,
+          5
+        ],
+        "status.currentMetrics.object.describedObject.apiVersion": [
+          49,
+          50
+        ],
+        "status.currentMetrics.object.describedObject.kind": [
+          51,
+          52
+        ],
+        "status.currentMetrics.object.describedObject.name": [
+          53,
+          54
+        ],
+        "status.currentMetrics.resource.name": [
+          56,
+          5
         ]
       }
     },
@@ -283,16 +372,16 @@
       ],
       "descriptions": {
         "spec.metrics.object.describedObject.kind": [
-          51,
-          43
+          57,
+          51
         ],
         "spec.scaleTargetRef.kind": [
-          51,
-          43
+          57,
+          51
         ],
         "status.currentMetrics.object.describedObject.kind": [
-          51,
-          43
+          57,
+          51
         ]
       }
     },
@@ -302,7 +391,7 @@
       },
       "descriptions": {
         "metadata.clusterName": [
-          52,
+          58,
           null
         ]
       }
@@ -317,29 +406,39 @@
       ],
       "descriptions": {
         "metadata.clusterName": [
-          53,
-          52
+          59,
+          58
         ],
         "metadata.generateName": [
-          54,
-          55
-        ],
-        "metadata.managedFields.time": [
-          56,
-          57
-        ],
-        "metadata.ownerReferences.blockOwnerDeletion": [
-          58,
-          59
-        ],
-        "metadata.selfLink": [
           60,
           61
+        ],
+        "metadata.managedFields.time": [
+          62,
+          63
+        ],
+        "metadata.ownerReferences.blockOwnerDeletion": [
+          64,
+          65
+        ],
+        "metadata.selfLink": [
+          66,
+          67
         ]
       }
     }
   },
   "texts": [
+    "status is the status of the condition (True, False, Unknown)",
+    "status is the status of the condition, should be one of True, False, Unknown",
+    "type describes the current condition",
+    "container is the name of the container in the pods of the scaling target",
+    "current contains the current value for the given metric",
+    "name is the name of the resource in question.",
+    "metric identifies the target metric by name and selector",
+    "describedObject specifies the descriptions of a object,such as kind,name apiVersion",
+    "type is the type of metric source.  It will be one of \"ContainerResource\", \"External\", \"Object\", \"Pods\" or \"Resource\", each corresponds to a matching field in the object.",
+    "desiredReplicas is the desired number of replicas of pods managed by this autoscaler, as last calculated by the autoscaler.",
     "tolerance is the tolerance on the ratio between the current and desired metric value under which no updates are made to the desired number of replicas (e.g. 0.01 for 1%). Must be greater than or equal to zero. If not set, the default cluster-wide tolerance is applied (by default 10%).\n\nFor example, if autoscaling is configured with a memory consumption target of 100Mi, and scale-down and scale-up tolerances of 5% and 1% respectively, scaling will be triggered when the actual consumption falls below 95Mi or exceeds 101Mi.\n\nThis is an beta field and requires the HPAConfigurableTolerance feature gate to be enabled.",
     "tolerance is the tolerance on the ratio between the current and desired metric value under which no updates are made to the desired number of replicas (e.g. 0.01 for 1%). Must be greater than or equal to zero. If not set, the default cluster-wide tolerance is applied (by default 10%).\n\nFor example, if autoscaling is configured with a memory consumption target of 100Mi, and scale-down and scale-up tolerances of 5% and 1% respectively, scaling will be triggered when the actual consumption falls below 95Mi or exceeds 101Mi.",
     "observedGeneration represents the .metadata.generation that the condition was set based upon. For instance, if .metadata.generation is currently 12, but the .status.conditions[x].observedGeneration is 9, the condition is out of date with respect to the current state of the instance.",
@@ -348,7 +447,6 @@
     "currentAverageUtilization is the current value of the average of the resource metric across all relevant pods, represented as a percentage of the requested value of the resource for the pods.",
     "averageUtilization is the current value of the average of the resource metric across all relevant pods, represented as a percentage of the requested value of the resource for the pods.",
     "DescribedObject specifies the descriptions of a object,such as kind,name apiVersion",
-    "describedObject specifies the descriptions of a object,such as kind,name apiVersion",
     "spec is the specification for the behaviour of the autoscaler. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#spec-and-status.",
     "tolerance is the tolerance on the ratio between the current and desired metric value under which no updates are made to the desired number of replicas (e.g. 0.01 for 1%). Must be greater than or equal to zero. If not set, the default cluster-wide tolerance is applied (by default 10%).\n\nFor example, if autoscaling is configured with a memory consumption target of 100Mi, and scale-down and scale-up tolerances of 5% and 1% respectively, scaling will be triggered when the actual consumption falls below 95Mi or exceeds 101Mi.\n\nThis is an alpha field and requires enabling the HPAConfigurableTolerance feature gate.",
     "policies is a list of potential scaling polices which can be used during scaling. At least one policy must be specified, otherwise the HPAScalingRules will be discarded as invalid",
@@ -358,7 +456,6 @@
     "type is the type of metric source.  It should be one of \"ContainerResource\", \"External\", \"Object\", \"Pods\" or \"Resource\", each mapping to a matching field in the object. Note: \"ContainerResource\" type is available on when the feature-gate HPAContainerMetrics is enabled",
     "type is the type of metric source.  It should be one of \"ContainerResource\", \"External\", \"Object\", \"Pods\" or \"Resource\", each mapping to a matching field in the object.",
     "type is the type of metric source.  It will be one of \"ContainerResource\", \"External\", \"Object\", \"Pods\" or \"Resource\", each corresponds to a matching field in the object. Note: \"ContainerResource\" type is available on when the feature-gate HPAContainerMetrics is enabled",
-    "type is the type of metric source.  It will be one of \"ContainerResource\", \"External\", \"Object\", \"Pods\" or \"Resource\", each corresponds to a matching field in the object.",
     "Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects. More info: http://kubernetes.io/docs/user-guide/annotations",
     "Annotations is an unstructured key value map stored with a resource that may be set by external tools to store and retrieve arbitrary metadata. They are not queryable and should be preserved when modifying objects. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations",
     "Map of string keys and values that can be used to organize and categorize (scope and select) objects. May match selectors of replication controllers and services. More info: http://kubernetes.io/docs/user-guide/labels",
@@ -388,9 +485,7 @@
     "Name of the referent; More info: http://kubernetes.io/docs/user-guide/identifiers#names",
     "name is the name of the referent; More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names",
     "Container is the name of the container in the pods of the scaling target",
-    "container is the name of the container in the pods of the scaling target",
     "Name is the name of the resource in question.",
-    "name is the name of the resource in question.",
     "Kind of the referent; More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds\"",
     "Deprecated: ClusterName is a legacy field that was always cleared by the system and never used; it will be removed completely in 1.25.\n\nThe name in the go struct is changed to help clients detect accidental use.",
     "The name of the cluster which the object belongs to. This is used to distinguish resources with same name and namespace in different clusters. This field is not set anywhere right now and apiserver is going to ignore it if set in create or update request.",

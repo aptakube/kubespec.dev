@@ -1,5 +1,16 @@
 {
   "versions": {
+    "v1.38.0": {
+      "required": [
+        "spec.paramRef.parameterNotFoundAction"
+      ],
+      "descriptions": {
+        "spec.paramRef.parameterNotFoundAction": [
+          null,
+          0
+        ]
+      }
+    },
     "v1.36.0": {
       "descriptionChanged": [
         "metadata",
@@ -29,76 +40,76 @@
       ],
       "descriptions": {
         "metadata": [
-          0,
-          1
+          1,
+          2
         ],
         "spec": [
-          2,
-          3
+          3,
+          4
         ],
         "spec.matchResources": [
-          4,
-          5
+          5,
+          6
         ],
         "spec.matchResources.excludeResourceRules": [
-          6,
-          7
+          7,
+          8
         ],
         "spec.matchResources.excludeResourceRules.apiGroups": [
-          8,
-          9
+          9,
+          10
         ],
         "spec.matchResources.excludeResourceRules.apiVersions": [
-          10,
-          11
+          11,
+          12
         ],
         "spec.matchResources.excludeResourceRules.operations": [
-          12,
-          13
+          13,
+          14
         ],
         "spec.matchResources.excludeResourceRules.resourceNames": [
-          14,
-          15
+          15,
+          16
         ],
         "spec.matchResources.excludeResourceRules.resources": [
-          16,
-          17
+          17,
+          18
         ],
         "spec.matchResources.namespaceSelector": [
-          18,
-          19
+          19,
+          20
         ],
         "spec.matchResources.objectSelector": [
-          20,
-          21
+          21,
+          22
         ],
         "spec.matchResources.resourceRules": [
-          22,
-          23
+          23,
+          24
         ],
         "spec.matchResources.resourceRules.apiGroups": [
-          8,
-          9
+          9,
+          10
         ],
         "spec.matchResources.resourceRules.apiVersions": [
-          10,
-          11
+          11,
+          12
         ],
         "spec.matchResources.resourceRules.operations": [
-          12,
-          13
+          13,
+          14
         ],
         "spec.matchResources.resourceRules.resourceNames": [
-          14,
-          15
+          15,
+          16
         ],
         "spec.matchResources.resourceRules.resources": [
-          16,
-          17
+          17,
+          18
         ],
         "spec.paramRef.parameterNotFoundAction": [
-          24,
-          25
+          25,
+          0
         ],
         "spec.policyName": [
           26,
@@ -123,6 +134,7 @@
     }
   },
   "texts": [
+    "parameterNotFoundAction controls the behavior of the binding when the resource exists, and name or selector is valid, but there are no parameters matched by the binding. If the value is set to `Allow`, then no matched parameters will be treated as successful validation by the binding. If set to `Deny`, then no matched parameters will be subject to the `failurePolicy` of the policy.\n\nAllowed values are `Allow` or `Deny`\n\nRequired",
     "Standard object metadata; More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata.",
     "metadata is the standard object metadata; More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata.",
     "Specification of the desired behavior of the ValidatingAdmissionPolicyBinding.",
@@ -148,7 +160,6 @@
     "ResourceRules describes what operations on what resources/subresources the ValidatingAdmissionPolicy matches. The policy cares about an operation if it matches _any_ Rule.",
     "resourceRules describes what operations on what resources/subresources the ValidatingAdmissionPolicy matches. The policy cares about an operation if it matches _any_ Rule.",
     "`parameterNotFoundAction` controls the behavior of the binding when the resource exists, and name or selector is valid, but there are no parameters matched by the binding. If the value is set to `Allow`, then no matched parameters will be treated as successful validation by the binding. If set to `Deny`, then no matched parameters will be subject to the `failurePolicy` of the policy.\n\nAllowed values are `Allow` or `Deny`\n\nRequired",
-    "parameterNotFoundAction controls the behavior of the binding when the resource exists, and name or selector is valid, but there are no parameters matched by the binding. If the value is set to `Allow`, then no matched parameters will be treated as successful validation by the binding. If set to `Deny`, then no matched parameters will be subject to the `failurePolicy` of the policy.\n\nAllowed values are `Allow` or `Deny`\n\nRequired",
     "PolicyName references a ValidatingAdmissionPolicy name which the ValidatingAdmissionPolicyBinding binds to. If the referenced resource does not exist, this binding is considered invalid and will be ignored Required.",
     "policyName references a ValidatingAdmissionPolicy name which the ValidatingAdmissionPolicyBinding binds to. If the referenced resource does not exist, this binding is considered invalid and will be ignored Required.",
     "validationActions declares how Validations of the referenced ValidatingAdmissionPolicy are enforced. If a validation evaluates to false it is always enforced according to these actions.\n\nFailures defined by the ValidatingAdmissionPolicy's FailurePolicy are enforced according to these actions only if the FailurePolicy is set to Fail, otherwise the failures are ignored. This includes compilation errors, runtime errors and misconfigurations of the policy.\n\nvalidationActions is declared as a set of action values. Order does not matter. validationActions may not contain duplicates of the same action.\n\nThe supported actions values are:\n\n\"Deny\" specifies that a validation failure results in a denied request.\n\n\"Warn\" specifies that a validation failure is reported to the request client in HTTP Warning headers, with a warning code of 299. Warnings can be sent both for allowed or denied admission responses.\n\n\"Audit\" specifies that a validation failure is included in the published audit event for the request. The audit event will contain a `validation.policy.admission.k8s.io/validation_failure` audit annotation with a value containing the details of the validation failures, formatted as a JSON list of objects, each with the following fields: - message: The validation failure message string - policy: The resource name of the ValidatingAdmissionPolicy - binding: The resource name of the ValidatingAdmissionPolicyBinding - expressionIndex: The index of the failed validations in the ValidatingAdmissionPolicy - validationActions: The enforcement actions enacted for the validation failure Example audit annotation: `\"validation.policy.admission.k8s.io/validation_failure\": \"[{\\\"message\\\": \\\"Invalid value\\\", {\\\"policy\\\": \\\"policy.example.com\\\", {\\\"binding\\\": \\\"policybinding.example.com\\\", {\\\"expressionIndex\\\": \\\"1\\\", {\\\"validationActions\\\": [\\\"Audit\\\"]}]\"`\n\nClients should expect to handle additional values by ignoring any values not recognized.\n\n\"Deny\" and \"Warn\" may not be used together since this combination needlessly duplicates the validation failure both in the API response body and the HTTP warning headers.\n\nRequired.",

@@ -1,5 +1,57 @@
 {
   "versions": {
+    "v1.22.0": {
+      "descriptionChanged": [
+        "spec.dnsNames",
+        "spec.ipAddresses",
+        "spec.privateKey.algorithm",
+        "spec.privateKey.encoding",
+        "spec.privateKey.size",
+        "spec.signatureAlgorithm",
+        "spec.usages"
+      ],
+      "descriptions": {
+        "spec.dnsNames": [
+          0,
+          1
+        ],
+        "spec.ipAddresses": [
+          2,
+          3
+        ],
+        "spec.privateKey.algorithm": [
+          4,
+          5
+        ],
+        "spec.privateKey.encoding": [
+          6,
+          7
+        ],
+        "spec.privateKey.size": [
+          8,
+          9
+        ],
+        "spec.signatureAlgorithm": [
+          10,
+          11
+        ],
+        "spec.usages": [
+          12,
+          13
+        ]
+      }
+    },
+    "v1.21.4": {
+      "descriptionChanged": [
+        "spec.privateKey.size"
+      ],
+      "descriptions": {
+        "spec.privateKey.size": [
+          14,
+          8
+        ]
+      }
+    },
     "v1.21.3": {
       "added": {
         "status.acme.ari.certID": "string"
@@ -7,7 +59,7 @@
       "descriptions": {
         "status.acme.ari.certID": [
           null,
-          0
+          15
         ]
       }
     },
@@ -21,16 +73,16 @@
       },
       "descriptions": {
         "spec.keystores.pkcs12.profile": [
-          1,
-          2
+          16,
+          17
         ],
         "spec.renewal": [
           null,
-          3
+          18
         ],
         "status.acme": [
           null,
-          4
+          19
         ]
       }
     },
@@ -40,8 +92,8 @@
       ],
       "descriptions": {
         "spec.privateKey.rotationPolicy": [
-          5,
-          6
+          20,
+          21
         ]
       }
     },
@@ -52,12 +104,12 @@
       ],
       "descriptions": {
         "spec.issuerRef.group": [
-          7,
-          8
+          22,
+          23
         ],
         "spec.issuerRef.kind": [
-          9,
-          10
+          24,
+          25
         ]
       }
     },
@@ -69,16 +121,16 @@
       ],
       "descriptions": {
         "spec.issuerRef.group": [
-          11,
-          7
+          26,
+          22
         ],
         "spec.issuerRef.kind": [
-          12,
-          9
+          27,
+          24
         ],
         "spec.issuerRef.name": [
-          13,
-          14
+          28,
+          29
         ]
       }
     },
@@ -94,24 +146,24 @@
       },
       "descriptions": {
         "spec.additionalOutputFormats": [
-          15,
-          16
+          30,
+          31
         ],
         "spec.keystores.pkcs12.profile": [
-          17,
-          1
+          32,
+          16
         ],
         "spec.privateKey.rotationPolicy": [
-          18,
-          5
+          33,
+          20
         ],
         "spec.revisionHistoryLimit": [
-          19,
-          20
+          34,
+          35
         ],
         "spec.signatureAlgorithm": [
           null,
-          21
+          10
         ]
       }
     },
@@ -132,28 +184,28 @@
       ],
       "descriptions": {
         "spec.keystores.jks.create": [
-          22,
-          23
+          36,
+          37
         ],
         "spec.keystores.jks.password": [
           null,
-          24
+          38
         ],
         "spec.keystores.jks.passwordSecretRef": [
-          25,
-          26
+          39,
+          40
         ],
         "spec.keystores.pkcs12.create": [
-          27,
-          28
+          41,
+          42
         ],
         "spec.keystores.pkcs12.password": [
           null,
-          29
+          43
         ],
         "spec.keystores.pkcs12.passwordSecretRef": [
-          30,
-          31
+          44,
+          45
         ]
       }
     },
@@ -185,88 +237,88 @@
       "description": true,
       "descriptions": {
         "spec.additionalOutputFormats": [
-          32,
-          15
+          46,
+          30
         ],
         "spec.commonName": [
-          33,
-          34
+          47,
+          48
         ],
         "spec.duration": [
-          35,
-          36
+          49,
+          50
         ],
         "spec.encodeUsagesInRequest": [
-          37,
-          38
+          51,
+          52
         ],
         "spec.isCA": [
-          39,
-          40
-        ],
-        "spec.issuerRef": [
-          41,
-          42
-        ],
-        "spec.keystores.pkcs12.profile": [
-          43,
-          17
-        ],
-        "spec.literalSubject": [
-          44,
-          45
-        ],
-        "spec.nameConstraints": [
-          46,
-          47
-        ],
-        "spec.privateKey.algorithm": [
-          48,
-          49
-        ],
-        "spec.privateKey.encoding": [
-          50,
-          51
-        ],
-        "spec.privateKey.rotationPolicy": [
-          52,
-          18
-        ],
-        "spec.privateKey.size": [
           53,
           54
         ],
-        "spec.renewBefore": [
+        "spec.issuerRef": [
           55,
           56
         ],
+        "spec.keystores.pkcs12.profile": [
+          57,
+          32
+        ],
+        "spec.literalSubject": [
+          58,
+          59
+        ],
+        "spec.nameConstraints": [
+          60,
+          61
+        ],
+        "spec.privateKey.algorithm": [
+          62,
+          4
+        ],
+        "spec.privateKey.encoding": [
+          63,
+          6
+        ],
+        "spec.privateKey.rotationPolicy": [
+          64,
+          33
+        ],
+        "spec.privateKey.size": [
+          65,
+          14
+        ],
+        "spec.renewBefore": [
+          66,
+          67
+        ],
         "spec.renewBeforePercentage": [
           null,
-          57
+          68
         ],
         "spec.revisionHistoryLimit": [
-          58,
-          19
+          69,
+          34
         ],
         "spec.subject": [
-          59,
-          60
+          70,
+          71
         ],
         "spec.usages": [
-          61,
-          62
+          72,
+          12
         ],
         "status.lastFailureTime": [
-          63,
-          64
+          73,
+          74
         ],
         "status.revision": [
-          65,
-          66
+          75,
+          76
         ],
         "": [
-          67,
-          68
+          77,
+          78
         ]
       }
     },
@@ -332,224 +384,224 @@
       "description": true,
       "descriptions": {
         "apiVersion": [
-          69,
-          70
+          79,
+          80
         ],
         "kind": [
-          71,
-          72
+          81,
+          82
         ],
         "spec": [
-          73,
-          74
-        ],
-        "spec.additionalOutputFormats": [
-          75,
-          32
-        ],
-        "spec.additionalOutputFormats.type": [
-          76,
-          77
-        ],
-        "spec.commonName": [
-          78,
-          33
-        ],
-        "spec.duration": [
-          79,
-          35
-        ],
-        "spec.encodeUsagesInRequest": [
-          80,
-          37
-        ],
-        "spec.isCA": [
-          81,
-          39
-        ],
-        "spec.issuerRef": [
-          82,
-          41
-        ],
-        "spec.keystores.jks": [
           83,
           84
         ],
-        "spec.keystores.jks.alias": [
-          null,
-          85
-        ],
-        "spec.keystores.jks.create": [
-          86,
-          22
-        ],
-        "spec.keystores.jks.passwordSecretRef": [
-          87,
-          25
-        ],
-        "spec.keystores.jks.passwordSecretRef.key": [
-          88,
-          89
-        ],
-        "spec.keystores.jks.passwordSecretRef.name": [
-          90,
-          91
-        ],
-        "spec.keystores.pkcs12": [
-          92,
-          93
-        ],
-        "spec.keystores.pkcs12.create": [
-          94,
-          27
-        ],
-        "spec.keystores.pkcs12.passwordSecretRef": [
-          95,
-          30
-        ],
-        "spec.keystores.pkcs12.passwordSecretRef.key": [
-          88,
-          89
-        ],
-        "spec.keystores.pkcs12.passwordSecretRef.name": [
-          90,
-          91
-        ],
-        "spec.keystores.pkcs12.profile": [
-          96,
-          43
-        ],
-        "spec.literalSubject": [
-          97,
-          44
-        ],
-        "spec.nameConstraints": [
-          98,
+        "spec.additionalOutputFormats": [
+          85,
           46
         ],
-        "spec.nameConstraints.excluded": [
-          99,
-          100
+        "spec.additionalOutputFormats.type": [
+          86,
+          87
         ],
-        "spec.nameConstraints.excluded.ipRanges": [
-          101,
-          102
+        "spec.commonName": [
+          88,
+          47
         ],
-        "spec.nameConstraints.permitted.ipRanges": [
-          101,
-          102
+        "spec.duration": [
+          89,
+          49
         ],
-        "spec.otherNames": [
-          103,
-          104
+        "spec.encodeUsagesInRequest": [
+          90,
+          51
         ],
-        "spec.otherNames.oid": [
+        "spec.isCA": [
+          91,
+          53
+        ],
+        "spec.issuerRef": [
+          92,
+          55
+        ],
+        "spec.keystores.jks": [
+          93,
+          94
+        ],
+        "spec.keystores.jks.alias": [
+          null,
+          95
+        ],
+        "spec.keystores.jks.create": [
+          96,
+          36
+        ],
+        "spec.keystores.jks.passwordSecretRef": [
+          97,
+          39
+        ],
+        "spec.keystores.jks.passwordSecretRef.key": [
+          98,
+          99
+        ],
+        "spec.keystores.jks.passwordSecretRef.name": [
+          100,
+          101
+        ],
+        "spec.keystores.pkcs12": [
+          102,
+          103
+        ],
+        "spec.keystores.pkcs12.create": [
+          104,
+          41
+        ],
+        "spec.keystores.pkcs12.passwordSecretRef": [
           105,
-          106
+          44
         ],
-        "spec.otherNames.utf8Value": [
+        "spec.keystores.pkcs12.passwordSecretRef.key": [
+          98,
+          99
+        ],
+        "spec.keystores.pkcs12.passwordSecretRef.name": [
+          100,
+          101
+        ],
+        "spec.keystores.pkcs12.profile": [
+          106,
+          57
+        ],
+        "spec.literalSubject": [
           107,
-          108
+          58
         ],
-        "spec.privateKey": [
+        "spec.nameConstraints": [
+          108,
+          60
+        ],
+        "spec.nameConstraints.excluded": [
           109,
           110
         ],
-        "spec.privateKey.algorithm": [
+        "spec.nameConstraints.excluded.ipRanges": [
           111,
-          48
+          112
         ],
-        "spec.privateKey.encoding": [
-          112,
-          50
+        "spec.nameConstraints.permitted.ipRanges": [
+          111,
+          112
         ],
-        "spec.privateKey.rotationPolicy": [
+        "spec.otherNames": [
           113,
-          52
+          114
         ],
-        "spec.privateKey.size": [
-          114,
-          53
-        ],
-        "spec.renewBefore": [
+        "spec.otherNames.oid": [
           115,
-          55
+          116
         ],
-        "spec.revisionHistoryLimit": [
-          116,
-          58
-        ],
-        "spec.secretName": [
+        "spec.otherNames.utf8Value": [
           117,
           118
         ],
-        "spec.secretTemplate": [
+        "spec.privateKey": [
           119,
           120
         ],
-        "spec.subject": [
+        "spec.privateKey.algorithm": [
           121,
-          59
+          62
         ],
-        "spec.usages": [
+        "spec.privateKey.encoding": [
           122,
-          61
+          63
         ],
-        "status": [
+        "spec.privateKey.rotationPolicy": [
           123,
-          124
+          64
         ],
-        "status.conditions": [
+        "spec.privateKey.size": [
+          124,
+          65
+        ],
+        "spec.renewBefore": [
           125,
-          126
+          66
         ],
-        "status.conditions.lastTransitionTime": [
+        "spec.revisionHistoryLimit": [
+          126,
+          69
+        ],
+        "spec.secretName": [
           127,
           128
         ],
-        "status.conditions.message": [
+        "spec.secretTemplate": [
           129,
           130
         ],
-        "status.conditions.observedGeneration": [
+        "spec.subject": [
           131,
-          132
+          70
         ],
-        "status.conditions.reason": [
+        "spec.usages": [
+          132,
+          72
+        ],
+        "status": [
           133,
           134
         ],
-        "status.failedIssuanceAttempts": [
+        "status.conditions": [
           135,
           136
         ],
-        "status.lastFailureTime": [
+        "status.conditions.lastTransitionTime": [
           137,
-          63
+          138
+        ],
+        "status.conditions.message": [
+          139,
+          140
+        ],
+        "status.conditions.observedGeneration": [
+          141,
+          142
+        ],
+        "status.conditions.reason": [
+          143,
+          144
+        ],
+        "status.failedIssuanceAttempts": [
+          145,
+          146
+        ],
+        "status.lastFailureTime": [
+          147,
+          73
         ],
         "status.nextPrivateKeySecretName": [
-          138,
-          139
+          148,
+          149
         ],
         "status.notAfter": [
-          140,
-          141
+          150,
+          151
         ],
         "status.notBefore": [
-          142,
-          143
+          152,
+          153
         ],
         "status.renewalTime": [
-          144,
-          145
+          154,
+          155
         ],
         "status.revision": [
-          146,
-          65
+          156,
+          75
         ],
         "": [
-          147,
-          67
+          157,
+          77
         ]
       }
     },
@@ -562,15 +614,15 @@
       "descriptions": {
         "spec.keystores.pkcs12.profile": [
           null,
-          96
+          106
         ],
         "spec.nameConstraints": [
           null,
-          98
+          108
         ],
         "spec.otherNames": [
           null,
-          103
+          113
         ]
       }
     },
@@ -633,208 +685,208 @@
       "description": true,
       "descriptions": {
         "apiVersion": [
-          70,
-          69
-        ],
-        "kind": [
-          72,
-          71
-        ],
-        "spec": [
-          148,
-          73
-        ],
-        "spec.additionalOutputFormats": [
-          149,
-          75
-        ],
-        "spec.additionalOutputFormats.type": [
-          77,
-          76
-        ],
-        "spec.commonName": [
-          150,
-          78
-        ],
-        "spec.dnsNames": [
-          151,
-          152
-        ],
-        "spec.duration": [
-          153,
+          80,
           79
         ],
-        "spec.emailAddresses": [
-          154,
-          155
-        ],
-        "spec.encodeUsagesInRequest": [
-          156,
-          80
-        ],
-        "spec.ipAddresses": [
-          157,
-          158
-        ],
-        "spec.isCA": [
-          159,
+        "kind": [
+          82,
           81
         ],
-        "spec.issuerRef": [
-          160,
-          82
-        ],
-        "spec.keystores": [
-          161,
-          162
-        ],
-        "spec.keystores.jks": [
-          84,
+        "spec": [
+          158,
           83
         ],
-        "spec.keystores.jks.create": [
-          22,
+        "spec.additionalOutputFormats": [
+          159,
+          85
+        ],
+        "spec.additionalOutputFormats.type": [
+          87,
           86
         ],
-        "spec.keystores.jks.passwordSecretRef": [
-          25,
-          87
-        ],
-        "spec.keystores.jks.passwordSecretRef.key": [
-          89,
+        "spec.commonName": [
+          160,
           88
         ],
-        "spec.keystores.jks.passwordSecretRef.name": [
-          91,
+        "spec.dnsNames": [
+          161,
+          0
+        ],
+        "spec.duration": [
+          162,
+          89
+        ],
+        "spec.emailAddresses": [
+          163,
+          164
+        ],
+        "spec.encodeUsagesInRequest": [
+          165,
           90
         ],
-        "spec.keystores.pkcs12": [
-          93,
+        "spec.ipAddresses": [
+          166,
+          2
+        ],
+        "spec.isCA": [
+          167,
+          91
+        ],
+        "spec.issuerRef": [
+          168,
           92
         ],
-        "spec.keystores.pkcs12.create": [
-          27,
-          94
+        "spec.keystores": [
+          169,
+          170
         ],
-        "spec.keystores.pkcs12.passwordSecretRef": [
-          30,
-          95
+        "spec.keystores.jks": [
+          94,
+          93
         ],
-        "spec.keystores.pkcs12.passwordSecretRef.key": [
-          89,
-          88
+        "spec.keystores.jks.create": [
+          36,
+          96
         ],
-        "spec.keystores.pkcs12.passwordSecretRef.name": [
-          91,
-          90
-        ],
-        "spec.literalSubject": [
-          163,
+        "spec.keystores.jks.passwordSecretRef": [
+          39,
           97
         ],
-        "spec.privateKey": [
-          164,
-          109
+        "spec.keystores.jks.passwordSecretRef.key": [
+          99,
+          98
         ],
-        "spec.privateKey.algorithm": [
-          165,
-          111
+        "spec.keystores.jks.passwordSecretRef.name": [
+          101,
+          100
         ],
-        "spec.privateKey.encoding": [
-          166,
-          112
+        "spec.keystores.pkcs12": [
+          103,
+          102
         ],
-        "spec.privateKey.rotationPolicy": [
-          167,
-          113
+        "spec.keystores.pkcs12.create": [
+          41,
+          104
         ],
-        "spec.privateKey.size": [
-          168,
-          114
+        "spec.keystores.pkcs12.passwordSecretRef": [
+          44,
+          105
         ],
-        "spec.renewBefore": [
-          169,
-          115
+        "spec.keystores.pkcs12.passwordSecretRef.key": [
+          99,
+          98
         ],
-        "spec.revisionHistoryLimit": [
-          170,
-          116
+        "spec.keystores.pkcs12.passwordSecretRef.name": [
+          101,
+          100
         ],
-        "spec.secretName": [
+        "spec.literalSubject": [
           171,
-          117
+          107
         ],
-        "spec.secretTemplate": [
+        "spec.privateKey": [
           172,
           119
         ],
-        "spec.subject": [
+        "spec.privateKey.algorithm": [
           173,
           121
         ],
-        "spec.uris": [
+        "spec.privateKey.encoding": [
           174,
-          175
-        ],
-        "spec.usages": [
-          176,
           122
         ],
-        "status": [
-          177,
+        "spec.privateKey.rotationPolicy": [
+          175,
           123
         ],
-        "status.conditions": [
-          126,
+        "spec.privateKey.size": [
+          176,
+          124
+        ],
+        "spec.renewBefore": [
+          177,
           125
         ],
-        "status.conditions.lastTransitionTime": [
-          128,
+        "spec.revisionHistoryLimit": [
+          178,
+          126
+        ],
+        "spec.secretName": [
+          179,
           127
         ],
-        "status.conditions.message": [
-          130,
+        "spec.secretTemplate": [
+          180,
           129
         ],
-        "status.conditions.observedGeneration": [
-          132,
+        "spec.subject": [
+          181,
           131
         ],
-        "status.conditions.reason": [
-          134,
+        "spec.uris": [
+          182,
+          183
+        ],
+        "spec.usages": [
+          184,
+          132
+        ],
+        "status": [
+          185,
           133
         ],
-        "status.failedIssuanceAttempts": [
+        "status.conditions": [
           136,
           135
         ],
-        "status.lastFailureTime": [
-          63,
+        "status.conditions.lastTransitionTime": [
+          138,
           137
         ],
+        "status.conditions.message": [
+          140,
+          139
+        ],
+        "status.conditions.observedGeneration": [
+          142,
+          141
+        ],
+        "status.conditions.reason": [
+          144,
+          143
+        ],
+        "status.failedIssuanceAttempts": [
+          146,
+          145
+        ],
+        "status.lastFailureTime": [
+          73,
+          147
+        ],
         "status.nextPrivateKeySecretName": [
-          139,
-          138
+          149,
+          148
         ],
         "status.notAfter": [
-          141,
-          140
+          151,
+          150
         ],
         "status.notBefore": [
-          178,
-          142
+          186,
+          152
         ],
         "status.renewalTime": [
-          145,
-          144
+          155,
+          154
         ],
         "status.revision": [
-          66,
-          146
+          76,
+          156
         ],
         "": [
-          179,
-          147
+          187,
+          157
         ]
       }
     },
@@ -886,176 +938,176 @@
       "description": true,
       "descriptions": {
         "apiVersion": [
-          69,
-          70
+          79,
+          80
         ],
         "kind": [
-          71,
-          72
+          81,
+          82
         ],
         "spec.additionalOutputFormats": [
-          180,
-          149
-        ],
-        "spec.additionalOutputFormats.type": [
-          76,
-          77
-        ],
-        "spec.commonName": [
-          181,
-          150
-        ],
-        "spec.duration": [
-          182,
-          153
-        ],
-        "spec.encodeUsagesInRequest": [
-          183,
-          156
-        ],
-        "spec.isCA": [
-          184,
+          188,
           159
         ],
-        "spec.issuerRef": [
-          185,
+        "spec.additionalOutputFormats.type": [
+          86,
+          87
+        ],
+        "spec.commonName": [
+          189,
           160
         ],
-        "spec.keystores": [
-          186,
-          161
+        "spec.duration": [
+          190,
+          162
         ],
-        "spec.keystores.jks": [
-          83,
-          84
-        ],
-        "spec.keystores.jks.create": [
-          86,
-          22
-        ],
-        "spec.keystores.jks.passwordSecretRef": [
-          87,
-          25
-        ],
-        "spec.keystores.jks.passwordSecretRef.key": [
-          88,
-          89
-        ],
-        "spec.keystores.jks.passwordSecretRef.name": [
-          90,
-          91
-        ],
-        "spec.keystores.pkcs12": [
-          92,
-          93
-        ],
-        "spec.keystores.pkcs12.create": [
-          94,
-          27
-        ],
-        "spec.keystores.pkcs12.passwordSecretRef": [
-          95,
-          30
-        ],
-        "spec.keystores.pkcs12.passwordSecretRef.key": [
-          88,
-          89
-        ],
-        "spec.keystores.pkcs12.passwordSecretRef.name": [
-          90,
-          91
-        ],
-        "spec.literalSubject": [
-          187,
-          163
-        ],
-        "spec.privateKey.algorithm": [
-          188,
+        "spec.encodeUsagesInRequest": [
+          191,
           165
         ],
-        "spec.privateKey.encoding": [
-          189,
-          166
-        ],
-        "spec.privateKey.rotationPolicy": [
-          190,
+        "spec.isCA": [
+          192,
           167
         ],
-        "spec.privateKey.size": [
-          191,
+        "spec.issuerRef": [
+          193,
           168
         ],
-        "spec.renewBefore": [
-          192,
+        "spec.keystores": [
+          194,
           169
         ],
-        "spec.revisionHistoryLimit": [
-          193,
-          170
+        "spec.keystores.jks": [
+          93,
+          94
         ],
-        "spec.secretName": [
-          194,
+        "spec.keystores.jks.create": [
+          96,
+          36
+        ],
+        "spec.keystores.jks.passwordSecretRef": [
+          97,
+          39
+        ],
+        "spec.keystores.jks.passwordSecretRef.key": [
+          98,
+          99
+        ],
+        "spec.keystores.jks.passwordSecretRef.name": [
+          100,
+          101
+        ],
+        "spec.keystores.pkcs12": [
+          102,
+          103
+        ],
+        "spec.keystores.pkcs12.create": [
+          104,
+          41
+        ],
+        "spec.keystores.pkcs12.passwordSecretRef": [
+          105,
+          44
+        ],
+        "spec.keystores.pkcs12.passwordSecretRef.key": [
+          98,
+          99
+        ],
+        "spec.keystores.pkcs12.passwordSecretRef.name": [
+          100,
+          101
+        ],
+        "spec.literalSubject": [
+          195,
           171
         ],
-        "spec.secretTemplate": [
-          195,
-          172
-        ],
-        "spec.usages": [
+        "spec.privateKey.algorithm": [
           196,
+          173
+        ],
+        "spec.privateKey.encoding": [
+          197,
+          174
+        ],
+        "spec.privateKey.rotationPolicy": [
+          198,
+          175
+        ],
+        "spec.privateKey.size": [
+          199,
           176
         ],
+        "spec.renewBefore": [
+          200,
+          177
+        ],
+        "spec.revisionHistoryLimit": [
+          201,
+          178
+        ],
+        "spec.secretName": [
+          202,
+          179
+        ],
+        "spec.secretTemplate": [
+          203,
+          180
+        ],
+        "spec.usages": [
+          204,
+          184
+        ],
         "status.conditions": [
-          125,
-          126
-        ],
-        "status.conditions.lastTransitionTime": [
-          127,
-          128
-        ],
-        "status.conditions.message": [
-          129,
-          130
-        ],
-        "status.conditions.observedGeneration": [
-          131,
-          132
-        ],
-        "status.conditions.reason": [
-          133,
-          134
-        ],
-        "status.failedIssuanceAttempts": [
           135,
           136
         ],
-        "status.lastFailureTime": [
+        "status.conditions.lastTransitionTime": [
           137,
-          63
+          138
+        ],
+        "status.conditions.message": [
+          139,
+          140
+        ],
+        "status.conditions.observedGeneration": [
+          141,
+          142
+        ],
+        "status.conditions.reason": [
+          143,
+          144
+        ],
+        "status.failedIssuanceAttempts": [
+          145,
+          146
+        ],
+        "status.lastFailureTime": [
+          147,
+          73
         ],
         "status.nextPrivateKeySecretName": [
-          138,
-          139
+          148,
+          149
         ],
         "status.notAfter": [
-          140,
-          141
+          150,
+          151
         ],
         "status.notBefore": [
-          197,
-          178
+          205,
+          186
         ],
         "status.renewalTime": [
-          144,
-          145
+          154,
+          155
         ],
         "status.revision": [
-          146,
-          66
+          156,
+          76
         ],
         "": [
-          198,
-          179
+          206,
+          187
         ]
       }
     },
@@ -1067,16 +1119,16 @@
       ],
       "descriptions": {
         "spec.keystores.jks.create": [
-          199,
-          86
+          207,
+          96
         ],
         "spec.keystores.pkcs12.create": [
-          200,
-          94
+          208,
+          104
         ],
         "status.lastFailureTime": [
-          201,
-          137
+          209,
+          147
         ]
       }
     },
@@ -1087,12 +1139,12 @@
       ],
       "descriptions": {
         "spec.keystores.jks.create": [
-          202,
-          199
+          210,
+          207
         ],
         "spec.keystores.pkcs12.create": [
-          203,
-          200
+          211,
+          208
         ]
       }
     },
@@ -1103,7 +1155,7 @@
       "descriptions": {
         "spec.literalSubject": [
           null,
-          187
+          195
         ]
       }
     },
@@ -1114,7 +1166,7 @@
       "descriptions": {
         "status.failedIssuanceAttempts": [
           null,
-          135
+          145
         ]
       }
     },
@@ -1124,8 +1176,8 @@
       ],
       "descriptions": {
         "spec.additionalOutputFormats": [
-          204,
-          180
+          212,
+          188
         ]
       }
     },
@@ -1139,11 +1191,11 @@
       "descriptions": {
         "spec.additionalOutputFormats": [
           null,
-          204
+          212
         ],
         "spec.secretTemplate": [
-          205,
-          195
+          213,
+          203
         ]
       }
     },
@@ -1157,16 +1209,16 @@
       },
       "descriptions": {
         "spec.privateKey.algorithm": [
-          206,
-          188
+          214,
+          196
         ],
         "spec.privateKey.size": [
-          207,
-          191
+          215,
+          199
         ],
         "spec.secretTemplate": [
           null,
-          205
+          213
         ]
       }
     },
@@ -1177,12 +1229,12 @@
       ],
       "descriptions": {
         "spec.duration": [
-          208,
-          182
+          216,
+          190
         ],
         "spec.renewBefore": [
-          209,
-          192
+          217,
+          200
         ]
       }
     },
@@ -1197,20 +1249,20 @@
       },
       "descriptions": {
         "spec.duration": [
-          210,
-          208
+          218,
+          216
         ],
         "spec.renewBefore": [
-          211,
-          209
+          219,
+          217
         ],
         "spec.revisionHistoryLimit": [
           null,
-          193
+          201
         ],
         "status.conditions.observedGeneration": [
           null,
-          131
+          141
         ]
       }
     },
@@ -1226,32 +1278,32 @@
       ],
       "descriptions": {
         "spec.issuerRef": [
-          212,
-          185
+          220,
+          193
         ],
         "spec.keystores.jks.create": [
-          213,
-          202
+          221,
+          210
         ],
         "spec.keystores.pkcs12.create": [
-          214,
-          203
+          222,
+          211
         ],
         "spec.privateKey.algorithm": [
-          215,
-          206
+          223,
+          214
         ],
         "spec.privateKey.encoding": [
-          216,
-          189
+          224,
+          197
         ],
         "status.conditions.status": [
-          217,
-          218
+          225,
+          226
         ],
         "status.conditions.type": [
-          219,
-          220
+          227,
+          228
         ]
       }
     },
@@ -1262,12 +1314,27 @@
       "descriptions": {
         "spec.encodeUsagesInRequest": [
           null,
-          183
+          191
         ]
       }
     }
   },
   "texts": [
+    "Requested DNS subject alternative names.",
+    "Requested DNS subject alternative names.\nValues must be unique.",
+    "Requested IP address subject alternative names.",
+    "Requested IP address subject alternative names.\nValues must be unique. Addresses are compared by parsed value, so\nequivalent spellings of one address count as duplicates.",
+    "Algorithm is the private key algorithm of the corresponding private key\nfor this certificate.\n\nIf provided, allowed values are either `RSA`, `ECDSA` or `Ed25519`.\nIf `algorithm` is specified and `size` is not provided,\nkey size of 2048 will be used for `RSA` key algorithm and\nkey size of 256 will be used for `ECDSA` key algorithm.\nkey size is ignored when using the `Ed25519` key algorithm.",
+    "Algorithm is the private key algorithm of the corresponding private key\nfor this certificate.\n\nIf provided, allowed values are either `RSA`, `ECDSA`, `Ed25519` or\n`MLDSA`. `MLDSA` requires the `MLDSAPrivateKeys` feature gate.\nIf `algorithm` is specified and `size` is not provided,\nkey size of 2048 will be used for `RSA` key algorithm and\nkey size of 384 will be used for `ECDSA` key algorithm.\nkey size is ignored when using the `Ed25519` key algorithm.\nIf `algorithm` is `MLDSA` and `size` is not provided, the ML-DSA-44\nparameter set will be used.",
+    "The private key cryptography standards (PKCS) encoding for this\ncertificate's private key to be encoded in.\n\nIf provided, allowed values are `PKCS1` and `PKCS8` standing for PKCS#1\nand PKCS#8, respectively.\nDefaults to `PKCS1` if not specified.",
+    "The private key cryptography standards (PKCS) encoding for this\ncertificate's private key to be encoded in.\n\nIf provided, allowed values are `PKCS1` and `PKCS8` standing for PKCS#1\nand PKCS#8, respectively.\nDefaults to `PKCS1` if not specified.\n`MLDSA` keys are always encoded as PKCS#8, whatever this field says.",
+    "Size is the key bit size of the corresponding private key for this certificate.\n\nIf `algorithm` is set to `RSA`, valid values are between `2048` and `8192`,\nfor example `2048`, `3072` or `4096`,\nand will default to `2048` if not specified.\nIf `algorithm` is set to `ECDSA`, valid values are `256`, `384` or `521`,\nand will default to `256` if not specified.\nIf `algorithm` is set to `Ed25519`, Size is ignored.\nNo other values are allowed.",
+    "Size is the key bit size of the corresponding private key for this certificate,\nor the parameter set for the `MLDSA` key algorithm.\n\nIf `algorithm` is set to `RSA`, valid values are between `2048` and `8192`,\nfor example `2048`, `3072` or `4096`,\nand will default to `2048` if not specified.\nIf `algorithm` is set to `ECDSA`, valid values are `256`, `384` or `521`,\nand will default to `384` if not specified.\nIf `algorithm` is set to `Ed25519`, Size is ignored.\nIf `algorithm` is set to `MLDSA`, valid values are `44`, `65` or `87`,\nselecting the ML-DSA-44, ML-DSA-65 or ML-DSA-87 parameter set, and will\ndefault to `44` if not specified.\nNo other values are allowed.\n\nDefault sizes are subject to change. An existing key on an old default\nis kept, so upgrading cert-manager does not re-issue the Certificate:\nthe new default applies when it is next issued. Set `size` to opt out.",
+    "Signature algorithm to use.\nAllowed values for RSA keys: SHA256WithRSA, SHA384WithRSA, SHA512WithRSA.\nAllowed values for ECDSA keys: ECDSAWithSHA256, ECDSAWithSHA384, ECDSAWithSHA512.\nAllowed values for Ed25519 keys: PureEd25519.",
+    "Signature algorithm to use.\nAllowed values for RSA keys: SHA256WithRSA, SHA384WithRSA, SHA512WithRSA.\nAllowed values for ECDSA keys: ECDSAWithSHA256, ECDSAWithSHA384, ECDSAWithSHA512.\nAllowed values for Ed25519 keys: PureEd25519.\nMust be unset for MLDSA keys: the signature algorithm follows from the\nkey's parameter set.",
+    "Requested key usages and extended key usages.\nThese usages are used to set the `usages` field on the created CertificateRequest\nresources. If `encodeUsagesInRequest` is unset or set to `true`, the usages\nwill additionally be encoded in the `request` field which contains the CSR blob.\n\nIf unset, defaults to `digital signature` and `key encipherment`.",
+    "Requested key usages and extended key usages.\nThese usages are used to set the `usages` field on the created CertificateRequest\nresources. If `encodeUsagesInRequest` is unset or set to `true`, the usages\nwill additionally be encoded in the `request` field which contains the CSR blob.\n\nIf unset, defaults to `digital signature` and `key encipherment`, or to\n`digital signature` alone for the `ECDSA`, `Ed25519` and `MLDSA` key\nalgorithms.",
+    "Size is the key bit size of the corresponding private key for this certificate.\n\nIf `algorithm` is set to `RSA`, valid values are `2048`, `4096` or `8192`,\nand will default to `2048` if not specified.\nIf `algorithm` is set to `ECDSA`, valid values are `256`, `384` or `521`,\nand will default to `256` if not specified.\nIf `algorithm` is set to `Ed25519`, Size is ignored.\nNo other values are allowed.",
     "CertID is the ARI CertID (RFC 9773) of the certificate this renewal information was\nfetched for. This is used to determine if we need to re-fetch the renewal information\nas changed cert id means that ARI fetched before is stale.",
     "Profile specifies the key and certificate encryption algorithms and the HMAC algorithm\nused to create the PKCS12 keystore. Default value is `LegacyRC2` for backward compatibility.\n\nIf provided, allowed values are:\n`LegacyRC2`: Deprecated. Not supported by default in OpenSSL 3 or Java 20.\n`LegacyDES`: Less secure algorithm. Use this option for maximal compatibility.\n`Modern2023`: Secure algorithm. Use this option in case you have to always use secure algorithms\n(e.g., because of company policy). Please note that the security of the algorithm is not that important\nin reality, because the unencrypted certificate and private key are also stored in the Secret.",
     "Profile specifies the key and certificate encryption algorithms and the HMAC algorithm\nused to create the PKCS12 keystore. Default value is `LegacyRC2` for backward compatibility.\n\nIf provided, allowed values are:\n`LegacyRC2`: Deprecated. Not supported by default in OpenSSL 3 or Java 20.\n`LegacyDES`: Less secure algorithm. Use this option for maximal compatibility.\n`Modern2023`: Secure algorithm. Use this option in case you have to always use secure algorithms\n(e.g., because of company policy). Please note that the security of the algorithm is not that important\nin reality, because the unencrypted certificate and private key are also stored in the Secret.\n`Modern2026`: Encodes PKCS#12 files using algorithms that are considered modern as of 2026.\nPrivate keys and certificates are encrypted using PBES2 with PBKDF2-HMAC-SHA-256 and AES-256-CBC.\nThe MAC algorithm is PBMAC1 with PBKDF2-HMAC-SHA-256 and HMAC-SHA256.\nFiles produced with this profile can be read by OpenSSL 3.4.0 and higher, Java 26 and higher,\nor with Java using compatible versions of Bouncy Castle. Meets FIPS 140-3 requirements.",
@@ -1289,7 +1356,6 @@
     "RotationPolicy controls how private keys should be regenerated when a\nre-issuance is being processed.\n\nIf set to `Never`, a private key will only be generated if one does not\nalready exist in the target `spec.secretName`. If one does exist but it\ndoes not have the correct algorithm or size, a warning will be raised\nto await user intervention.\nIf set to `Always`, a private key matching the specified requirements\nwill be generated whenever a re-issuance occurs.\nDefault is `Never` for backward compatibility.",
     "The maximum number of CertificateRequest revisions that are maintained in\nthe Certificate's history. Each revision represents a single `CertificateRequest`\ncreated by this Certificate, either when it was created, renewed, or Spec\nwas changed. Revisions will be removed by oldest first if the number of\nrevisions exceeds this number.\n\nIf set, revisionHistoryLimit must be a value of `1` or greater.\nIf unset (`nil`), revisions will not be garbage collected.\nDefault value is `nil`.",
     "The maximum number of CertificateRequest revisions that are maintained in\nthe Certificate's history. Each revision represents a single `CertificateRequest`\ncreated by this Certificate, either when it was created, renewed, or Spec\nwas changed. Revisions will be removed by oldest first if the number of\nrevisions exceeds this number.\n\nIf set, revisionHistoryLimit must be a value of `1` or greater.\nDefault value is `1`.",
-    "Signature algorithm to use.\nAllowed values for RSA keys: SHA256WithRSA, SHA384WithRSA, SHA512WithRSA.\nAllowed values for ECDSA keys: ECDSAWithSHA256, ECDSAWithSHA384, ECDSAWithSHA512.\nAllowed values for Ed25519 keys: PureEd25519.",
     "Create enables JKS keystore creation for the Certificate.\nIf true, a file named `keystore.jks` will be created in the target\nSecret resource, encrypted using the password stored in\n`passwordSecretRef`.\nThe keystore file will be updated immediately.\nIf the issuer provided a CA certificate, a file named `truststore.jks`\nwill also be created in the target Secret resource, encrypted using the\npassword stored in `passwordSecretRef`\ncontaining the issuing Certificate Authority",
     "Create enables JKS keystore creation for the Certificate.\nIf true, a file named `keystore.jks` will be created in the target\nSecret resource, encrypted using the password stored in\n`passwordSecretRef` or `password`.\nThe keystore file will be updated immediately.\nIf the issuer provided a CA certificate, a file named `truststore.jks`\nwill also be created in the target Secret resource, encrypted using the\npassword stored in `passwordSecretRef`\ncontaining the issuing Certificate Authority",
     "Password provides a literal password used to encrypt the JKS keystore.\nMutually exclusive with passwordSecretRef.\nOne of password or passwordSecretRef must provide a password with a non-zero length.",
@@ -1317,12 +1383,9 @@
     "x.509 certificate NameConstraint extension which MUST NOT be used in a non-CA certificate.\nMore Info: https://datatracker.ietf.org/doc/html/rfc5280#section-4.2.1.10\n\n\nThis is an Alpha Feature and is only enabled with the\n`--feature-gates=NameConstraints=true` option set on both\nthe controller and webhook components.",
     "x.509 certificate NameConstraint extension which MUST NOT be used in a non-CA certificate.\nMore Info: https://datatracker.ietf.org/doc/html/rfc5280#section-4.2.1.10\n\nThis is an Alpha Feature and is only enabled with the\n`--feature-gates=NameConstraints=true` option set on both\nthe controller and webhook components.",
     "Algorithm is the private key algorithm of the corresponding private key\nfor this certificate.\n\n\nIf provided, allowed values are either `RSA`, `ECDSA` or `Ed25519`.\nIf `algorithm` is specified and `size` is not provided,\nkey size of 2048 will be used for `RSA` key algorithm and\nkey size of 256 will be used for `ECDSA` key algorithm.\nkey size is ignored when using the `Ed25519` key algorithm.",
-    "Algorithm is the private key algorithm of the corresponding private key\nfor this certificate.\n\nIf provided, allowed values are either `RSA`, `ECDSA` or `Ed25519`.\nIf `algorithm` is specified and `size` is not provided,\nkey size of 2048 will be used for `RSA` key algorithm and\nkey size of 256 will be used for `ECDSA` key algorithm.\nkey size is ignored when using the `Ed25519` key algorithm.",
     "The private key cryptography standards (PKCS) encoding for this\ncertificate's private key to be encoded in.\n\n\nIf provided, allowed values are `PKCS1` and `PKCS8` standing for PKCS#1\nand PKCS#8, respectively.\nDefaults to `PKCS1` if not specified.",
-    "The private key cryptography standards (PKCS) encoding for this\ncertificate's private key to be encoded in.\n\nIf provided, allowed values are `PKCS1` and `PKCS8` standing for PKCS#1\nand PKCS#8, respectively.\nDefaults to `PKCS1` if not specified.",
     "RotationPolicy controls how private keys should be regenerated when a\nre-issuance is being processed.\n\n\nIf set to `Never`, a private key will only be generated if one does not\nalready exist in the target `spec.secretName`. If one does exists but it\ndoes not have the correct algorithm or size, a warning will be raised\nto await user intervention.\nIf set to `Always`, a private key matching the specified requirements\nwill be generated whenever a re-issuance occurs.\nDefault is `Never` for backward compatibility.",
     "Size is the key bit size of the corresponding private key for this certificate.\n\n\nIf `algorithm` is set to `RSA`, valid values are `2048`, `4096` or `8192`,\nand will default to `2048` if not specified.\nIf `algorithm` is set to `ECDSA`, valid values are `256`, `384` or `521`,\nand will default to `256` if not specified.\nIf `algorithm` is set to `Ed25519`, Size is ignored.\nNo other values are allowed.",
-    "Size is the key bit size of the corresponding private key for this certificate.\n\nIf `algorithm` is set to `RSA`, valid values are `2048`, `4096` or `8192`,\nand will default to `2048` if not specified.\nIf `algorithm` is set to `ECDSA`, valid values are `256`, `384` or `521`,\nand will default to `256` if not specified.\nIf `algorithm` is set to `Ed25519`, Size is ignored.\nNo other values are allowed.",
     "How long before the currently issued certificate's expiry cert-manager should\nrenew the certificate. For example, if a certificate is valid for 60 minutes,\nand `renewBefore=10m`, cert-manager will begin to attempt to renew the certificate\n50 minutes after it was issued (i.e. when there are 10 minutes remaining until\nthe certificate is no longer valid).\n\n\nNOTE: The actual lifetime of the issued certificate is used to determine the\nrenewal time. If an issuer returns a certificate with a different lifetime than\nthe one requested, cert-manager will use the lifetime of the issued certificate.\n\n\nIf unset, this defaults to 1/3 of the issued certificate's lifetime.\nMinimum accepted value is 5 minutes.\nValue must be in units accepted by Go time.ParseDuration https://golang.org/pkg/time/#ParseDuration.",
     "How long before the currently issued certificate's expiry cert-manager should\nrenew the certificate. For example, if a certificate is valid for 60 minutes,\nand `renewBefore=10m`, cert-manager will begin to attempt to renew the certificate\n50 minutes after it was issued (i.e. when there are 10 minutes remaining until\nthe certificate is no longer valid).\n\nNOTE: The actual lifetime of the issued certificate is used to determine the\nrenewal time. If an issuer returns a certificate with a different lifetime than\nthe one requested, cert-manager will use the lifetime of the issued certificate.\n\nIf unset, this defaults to 1/3 of the issued certificate's lifetime.\nMinimum accepted value is 5 minutes.\nValue must be in units accepted by Go time.ParseDuration https://golang.org/pkg/time/#ParseDuration.\nCannot be set if the `renewBeforePercentage` field is set.",
     "`renewBeforePercentage` is like `renewBefore`, except it is a relative percentage\nrather than an absolute duration. For example, if a certificate is valid for 60\nminutes, and  `renewBeforePercentage=25`, cert-manager will begin to attempt to\nrenew the certificate 45 minutes after it was issued (i.e. when there are 15\nminutes (25%) remaining until the certificate is no longer valid).\n\nNOTE: The actual lifetime of the issued certificate is used to determine the\nrenewal time. If an issuer returns a certificate with a different lifetime than\nthe one requested, cert-manager will use the lifetime of the issued certificate.\n\nValue must be an integer in the range (0,100). The minimum effective\n`renewBefore` derived from the `renewBeforePercentage` and `duration` fields is 5\nminutes.\nCannot be set if the `renewBefore` field is set.",
@@ -1330,7 +1393,6 @@
     "Requested set of X509 certificate subject attributes.\nMore info: https://datatracker.ietf.org/doc/html/rfc5280#section-4.1.2.6\n\n\nThe common name attribute is specified separately in the `commonName` field.\nCannot be set if the `literalSubject` field is set.",
     "Requested set of X509 certificate subject attributes.\nMore info: https://datatracker.ietf.org/doc/html/rfc5280#section-4.1.2.6\n\nThe common name attribute is specified separately in the `commonName` field.\nCannot be set if the `literalSubject` field is set.",
     "Requested key usages and extended key usages.\nThese usages are used to set the `usages` field on the created CertificateRequest\nresources. If `encodeUsagesInRequest` is unset or set to `true`, the usages\nwill additionally be encoded in the `request` field which contains the CSR blob.\n\n\nIf unset, defaults to `digital signature` and `key encipherment`.",
-    "Requested key usages and extended key usages.\nThese usages are used to set the `usages` field on the created CertificateRequest\nresources. If `encodeUsagesInRequest` is unset or set to `true`, the usages\nwill additionally be encoded in the `request` field which contains the CSR blob.\n\nIf unset, defaults to `digital signature` and `key encipherment`.",
     "LastFailureTime is set only if the lastest issuance for this\nCertificate failed and contains the time of the failure. If an\nissuance has failed, the delay till the next issuance will be\ncalculated using formula time.Hour * 2 ^ (failedIssuanceAttempts -\n1). If the latest issuance has succeeded this field will be unset.",
     "LastFailureTime is set only if the latest issuance for this\nCertificate failed and contains the time of the failure. If an\nissuance has failed, the delay till the next issuance will be\ncalculated using formula time.Hour * 2 ^ (failedIssuanceAttempts -\n1). If the latest issuance has succeeded this field will be unset.",
     "The current 'revision' of the certificate as issued.\n\n\nWhen a CertificateRequest resource is created, it will have the\n`cert-manager.io/certificate-revision` set to one greater than the\ncurrent value of this field.\n\n\nUpon issuance, this field will be set to the value of the annotation\non the CertificateRequest resource used to issue the certificate.\n\n\nPersisting the value on the CertificateRequest resource allows the\ncertificates controller to know whether a request is part of an old\nissuance or if it is part of the ongoing revision's issuance by\nchecking if the revision value in the annotation is greater than this\nfield.",
@@ -1420,13 +1482,11 @@
     "AdditionalOutputFormats defines extra output formats of the private key\nand signed certificate chain to be written to this Certificate's target\nSecret. This is an Alpha Feature and is only enabled with the\n`--feature-gates=AdditionalCertificateOutputFormats=true` option on both\nthe controller and webhook components.",
     "CommonName is a common name to be used on the Certificate.\nThe CommonName should have a length of 64 characters or fewer to avoid\ngenerating invalid CSRs.\nThis value is ignored by TLS clients when any subject alt name is set.\nThis is x509 behaviour: https://tools.ietf.org/html/rfc6125#section-6.4.4",
     "DNSNames is a list of DNS subjectAltNames to be set on the Certificate.",
-    "Requested DNS subject alternative names.",
     "The requested 'duration' (i.e. lifetime) of the Certificate. This option\nmay be ignored/overridden by some issuer types. If unset this defaults to\n90 days. Certificate will be renewed either 2/3 through its duration or\n`renewBefore` period before its expiry, whichever is later. Minimum\naccepted duration is 1 hour. Value must be in units accepted by Go\ntime.ParseDuration https://golang.org/pkg/time/#ParseDuration",
     "EmailAddresses is a list of email subjectAltNames to be set on the Certificate.",
     "Requested email subject alternative names.",
     "EncodeUsagesInRequest controls whether key usages should be present\nin the CertificateRequest",
     "IPAddresses is a list of IP address subjectAltNames to be set on the Certificate.",
-    "Requested IP address subject alternative names.",
     "IsCA will mark this Certificate as valid for certificate signing.\nThis will automatically add the `cert sign` usage to the list of `usages`.",
     "IssuerRef is a reference to the issuer for this certificate.\nIf the `kind` field is not set, or set to `Issuer`, an Issuer resource\nwith the given name in the same namespace as the Certificate will be used.\nIf the `kind` field is set to `ClusterIssuer`, a ClusterIssuer with the\nprovided name will be used.\nThe `name` field in this stanza is required at all times.",
     "Keystores configures additional keystore output formats stored in the\n`secretName` Secret resource.",

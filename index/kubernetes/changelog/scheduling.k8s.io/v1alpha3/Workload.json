@@ -1,0 +1,88 @@
+{
+  "versions": {
+    "v1.38.0": {
+      "descriptionChanged": [
+        "spec.compositePodGroupTemplates",
+        "spec.compositePodGroupTemplates.podGroupTemplates.preemptionPolicy",
+        "spec.compositePodGroupTemplates.podGroupTemplates.schedulingConstraints.topology.key",
+        "spec.compositePodGroupTemplates.preemptionPolicy",
+        "spec.compositePodGroupTemplates.priority",
+        "spec.compositePodGroupTemplates.priorityClassName",
+        "spec.compositePodGroupTemplates.schedulingConstraints.topology.key",
+        "spec.compositePodGroupTemplates.schedulingPolicy.basic",
+        "spec.compositePodGroupTemplates.schedulingPolicy.gang",
+        "spec.compositePodGroupTemplates.schedulingPolicy.gang.minGroupCount",
+        "spec.podGroupTemplates.preemptionPolicy",
+        "spec.podGroupTemplates.schedulingConstraints.topology.key"
+      ],
+      "descriptions": {
+        "spec.compositePodGroupTemplates": [
+          0,
+          1
+        ],
+        "spec.compositePodGroupTemplates.podGroupTemplates.preemptionPolicy": [
+          2,
+          3
+        ],
+        "spec.compositePodGroupTemplates.podGroupTemplates.schedulingConstraints.topology.key": [
+          4,
+          5
+        ],
+        "spec.compositePodGroupTemplates.preemptionPolicy": [
+          2,
+          3
+        ],
+        "spec.compositePodGroupTemplates.priority": [
+          6,
+          7
+        ],
+        "spec.compositePodGroupTemplates.priorityClassName": [
+          8,
+          9
+        ],
+        "spec.compositePodGroupTemplates.schedulingConstraints.topology.key": [
+          4,
+          5
+        ],
+        "spec.compositePodGroupTemplates.schedulingPolicy.basic": [
+          10,
+          11
+        ],
+        "spec.compositePodGroupTemplates.schedulingPolicy.gang": [
+          12,
+          13
+        ],
+        "spec.compositePodGroupTemplates.schedulingPolicy.gang.minGroupCount": [
+          14,
+          15
+        ],
+        "spec.podGroupTemplates.preemptionPolicy": [
+          2,
+          3
+        ],
+        "spec.podGroupTemplates.schedulingConstraints.topology.key": [
+          4,
+          5
+        ]
+      }
+    }
+  },
+  "texts": [
+    "compositePodGroupTemplates is the list of CompositePodGroup templates that make up the Workload. The maximum number of templates is 8. This field is immutable. Exactly one of CompositePodGroupTemplates and PodGroupTemplates must be set.\n\nThis field is used only when the CompositePodGroup feature gate is enabled.",
+    "compositePodGroupTemplates is the list of CompositePodGroup templates that make up the Workload. The maximum number of templates is 8. Templates cannot be added or removed after the workload is created. Existing templates may still be updated where their individual fields allow it. Exactly one of CompositePodGroupTemplates and PodGroupTemplates must be set.\n\nThis field is used only when the CompositePodGroup feature gate is enabled.",
+    "preemptionPolicy is the Policy for preempting pods/podgroups with lower priority. One of Never, PreemptLowerPriority. This field is immutable. This field is available only when the PodGroupPreemptionPolicy feature gate is enabled.",
+    "preemptionPolicy is the Policy for preempting pods/podgroups with lower priority. One of Never, PreemptLowerPriority. This field is immutable.",
+    "key specifies the key of the node label representing the topology domain. All pods within the PodGroup must be colocated within the same domain instance. Different PodGroups can land on different domain instances even if they derive from the same PodGroupTemplate. Examples: \"topology.kubernetes.io/rack\"",
+    "key specifies the key of the node label representing the topology domain. All pods within the PodGroup must be colocated within the same domain instance. Different PodGroups can land on different domain instances even if they derive from the same PodGroupTemplate. Nodes where this label is missing or has an empty value do not belong to any domain instance, so pods within the PodGroup cannot be scheduled onto them. Examples: \"topology.kubernetes.io/rack\"",
+    "priority is the value of priority of composite pod groups created from this template. Various system components use this field to find the priority of the composite pod group. When Priority Admission Controller is enabled, it prevents users from setting this field. The admission controller populates this field from PriorityClassName. The higher the value, the higher the priority. This field is immutable.",
+    "priority is the value of priority of composite pod groups created from this template. Various system components use this field to find the priority of the composite pod group. The higher the value, the higher the priority. This field is immutable.",
+    "priorityClassName indicates the priority that should be considered when scheduling a composite pod group created from this template. If no priority class is specified, admission control can set this to the global default priority class if it exists. Otherwise, composite pod groups created from this template will have the priority set to zero. This field is immutable.",
+    "priorityClassName indicates the priority that should be considered when scheduling a composite pod group created from this template. This field is immutable.",
+    "basic specifies that the groups of this composite group should be scheduled independently. This field is immutable.",
+    "basic specifies that the groups of this composite group should be scheduled independently. Setting this field at group creation time opts this group to basic scheduling; this field cannot be changed afterward.",
+    "gang specifies that the groups of this composite group should be scheduled using all-or-nothing semantics.",
+    "gang specifies that the groups of this composite group should be scheduled using all-or-nothing semantics. Setting this field at group creation time opts this group to gang scheduling; this field cannot be set or unset afterward. The minGroupCount field within Gang scheduling policy remains mutable after group creation.",
+    "minGroupCount is the minimum number of child groups that must be schedulable or scheduled at the same time for the scheduler to admit the entire group. It must be a positive integer.",
+    "minGroupCount is the minimum number of child groups that must be schedulable or scheduled at the same time for the scheduler to admit the entire group. It must be a positive integer. This field is mutable to support workload scaling.\n\nNote that the scheduler operates on an eventually consistent model. Updates to minGroupCount may not be immediately reflected in scheduling decisions due to propagation delays. If minGroupCount is updated while a scheduling cycle is in progress for that group, the new value may not take effect until the next cycle. Moreover, minGroupCount is only enforced during scheduling, meaning that modifications to this field do not affect already-scheduled pods, applying only to those evaluated in future cycles."
+  ]
+}
