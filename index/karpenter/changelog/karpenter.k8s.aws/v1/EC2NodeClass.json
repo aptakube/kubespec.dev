@@ -1,5 +1,38 @@
 {
   "versions": {
+    "v1.16.0": {
+      "added": {
+        "spec.amiDriftAction": "string",
+        "status.amis.inPlaceUpgrade": "object"
+      },
+      "descriptionChanged": [
+        "spec.blockDeviceMappings.ebs.iops",
+        "spec.blockDeviceMappings.ebs.throughput",
+        "spec.blockDeviceMappings.ebs.volumeSize"
+      ],
+      "descriptions": {
+        "spec.amiDriftAction": [
+          null,
+          0
+        ],
+        "spec.blockDeviceMappings.ebs.iops": [
+          1,
+          2
+        ],
+        "spec.blockDeviceMappings.ebs.throughput": [
+          3,
+          4
+        ],
+        "spec.blockDeviceMappings.ebs.volumeSize": [
+          5,
+          6
+        ],
+        "status.amis.inPlaceUpgrade": [
+          null,
+          7
+        ]
+      }
+    },
     "v1.15.0": {
       "added": {
         "spec.enclaveOptions": "object"
@@ -30,58 +63,58 @@
       "descriptions": {
         "spec.enclaveOptions": [
           null,
-          0
+          8
         ],
         "spec.kubelet": [
-          1,
-          2
+          9,
+          10
         ],
         "spec.kubelet.clusterDNS": [
-          3,
-          null
-        ],
-        "spec.kubelet.cpuCFSQuota": [
-          4,
-          null
-        ],
-        "spec.kubelet.evictionHard": [
-          5,
-          null
-        ],
-        "spec.kubelet.evictionMaxPodGracePeriod": [
-          6,
-          null
-        ],
-        "spec.kubelet.evictionSoft": [
-          7,
-          null
-        ],
-        "spec.kubelet.evictionSoftGracePeriod": [
-          8,
-          null
-        ],
-        "spec.kubelet.imageGCHighThresholdPercent": [
-          9,
-          null
-        ],
-        "spec.kubelet.imageGCLowThresholdPercent": [
-          10,
-          null
-        ],
-        "spec.kubelet.kubeReserved": [
           11,
           null
         ],
-        "spec.kubelet.maxPods": [
+        "spec.kubelet.cpuCFSQuota": [
           12,
           null
         ],
-        "spec.kubelet.podsPerCore": [
+        "spec.kubelet.evictionHard": [
           13,
           null
         ],
-        "spec.kubelet.systemReserved": [
+        "spec.kubelet.evictionMaxPodGracePeriod": [
           14,
+          null
+        ],
+        "spec.kubelet.evictionSoft": [
+          15,
+          null
+        ],
+        "spec.kubelet.evictionSoftGracePeriod": [
+          16,
+          null
+        ],
+        "spec.kubelet.imageGCHighThresholdPercent": [
+          17,
+          null
+        ],
+        "spec.kubelet.imageGCLowThresholdPercent": [
+          18,
+          null
+        ],
+        "spec.kubelet.kubeReserved": [
+          19,
+          null
+        ],
+        "spec.kubelet.maxPods": [
+          20,
+          null
+        ],
+        "spec.kubelet.podsPerCore": [
+          21,
+          null
+        ],
+        "spec.kubelet.systemReserved": [
+          22,
           null
         ]
       }
@@ -94,11 +127,11 @@
       "descriptions": {
         "spec.connectionTracking": [
           null,
-          15
+          23
         ],
         "spec.cpuOptions": [
           null,
-          16
+          24
         ]
       }
     },
@@ -110,11 +143,11 @@
       "descriptions": {
         "spec.networkInterfaces": [
           null,
-          17
+          25
         ],
         "spec.placementGroupSelector": [
           null,
-          18
+          26
         ]
       }
     },
@@ -125,7 +158,7 @@
       "descriptions": {
         "status.capacityReservations.interruptible": [
           null,
-          19
+          27
         ]
       }
     },
@@ -135,8 +168,8 @@
       ],
       "descriptions": {
         "spec.amiSelectorTerms.alias": [
-          20,
-          21
+          28,
+          29
         ]
       }
     },
@@ -148,11 +181,11 @@
       "descriptions": {
         "spec.capacityReservationSelectorTerms.instanceMatchCriteria": [
           null,
-          22
+          30
         ],
         "spec.ipPrefixCount": [
           null,
-          23
+          31
         ]
       }
     },
@@ -162,8 +195,8 @@
       ],
       "descriptions": {
         "spec.role": [
-          24,
-          25
+          32,
+          33
         ]
       }
     },
@@ -175,11 +208,11 @@
       "descriptions": {
         "status.capacityReservations.reservationType": [
           null,
-          26
+          34
         ],
         "status.capacityReservations.state": [
           null,
-          27
+          35
         ]
       }
     },
@@ -190,7 +223,7 @@
       "descriptions": {
         "spec.blockDeviceMappings.ebs.volumeInitializationRate": [
           null,
-          28
+          36
         ]
       }
     },
@@ -204,11 +237,11 @@
       "descriptions": {
         "spec.amiSelectorTerms.ssmParameter": [
           null,
-          29
+          37
         ],
         "spec.blockDeviceMappings.ebs.kmsKeyID": [
-          30,
-          31
+          38,
+          39
         ]
       }
     },
@@ -224,19 +257,19 @@
       "descriptions": {
         "spec.capacityReservationSelectorTerms": [
           null,
-          32
+          40
         ],
         "spec.securityGroupSelectorTerms": [
-          33,
-          34
+          41,
+          42
         ],
         "spec.subnetSelectorTerms": [
-          35,
-          36
+          43,
+          44
         ],
         "status.capacityReservations": [
           null,
-          37
+          45
         ]
       }
     },
@@ -252,24 +285,24 @@
       },
       "descriptions": {
         "spec.amiSelectorTerms.tags": [
-          38,
-          39
+          46,
+          47
         ],
         "spec.securityGroupSelectorTerms.tags": [
-          38,
-          40
+          46,
+          48
         ],
         "status.amis.deprecated": [
           null,
-          41
+          49
         ],
         "status.securityGroups": [
-          42,
-          43
+          50,
+          51
         ],
         "status.subnets": [
-          44,
-          45
+          52,
+          53
         ]
       }
     },
@@ -284,28 +317,28 @@
       ],
       "descriptions": {
         "spec.blockDeviceMappings.ebs.iops": [
-          46,
-          47
+          54,
+          1
         ],
         "spec.blockDeviceMappings.ebs.volumeSize": [
-          48,
-          49
+          55,
+          5
         ],
         "spec.metadataOptions": [
-          50,
-          51
-        ],
-        "spec.metadataOptions.httpEndpoint": [
-          52,
-          53
-        ],
-        "spec.metadataOptions.httpTokens": [
-          54,
-          55
-        ],
-        "status.conditions.type": [
           56,
           57
+        ],
+        "spec.metadataOptions.httpEndpoint": [
+          58,
+          59
+        ],
+        "spec.metadataOptions.httpTokens": [
+          60,
+          61
+        ],
+        "status.conditions.type": [
+          62,
+          63
         ]
       }
     },
@@ -320,28 +353,28 @@
       ],
       "descriptions": {
         "spec.blockDeviceMappings.ebs.iops": [
-          47,
-          46
-        ],
-        "spec.blockDeviceMappings.ebs.volumeSize": [
-          49,
-          48
-        ],
-        "spec.metadataOptions": [
-          51,
-          50
-        ],
-        "spec.metadataOptions.httpEndpoint": [
-          53,
-          52
-        ],
-        "spec.metadataOptions.httpTokens": [
-          55,
+          1,
           54
         ],
-        "status.conditions.type": [
+        "spec.blockDeviceMappings.ebs.volumeSize": [
+          5,
+          55
+        ],
+        "spec.metadataOptions": [
           57,
           56
+        ],
+        "spec.metadataOptions.httpEndpoint": [
+          59,
+          58
+        ],
+        "spec.metadataOptions.httpTokens": [
+          61,
+          60
+        ],
+        "status.conditions.type": [
+          63,
+          62
         ]
       }
     },
@@ -356,28 +389,28 @@
       ],
       "descriptions": {
         "spec.blockDeviceMappings.ebs.iops": [
-          46,
-          47
+          54,
+          1
         ],
         "spec.blockDeviceMappings.ebs.volumeSize": [
-          48,
-          49
+          55,
+          5
         ],
         "spec.metadataOptions": [
-          50,
-          51
-        ],
-        "spec.metadataOptions.httpEndpoint": [
-          52,
-          53
-        ],
-        "spec.metadataOptions.httpTokens": [
-          54,
-          55
-        ],
-        "status.conditions.type": [
           56,
           57
+        ],
+        "spec.metadataOptions.httpEndpoint": [
+          58,
+          59
+        ],
+        "spec.metadataOptions.httpTokens": [
+          60,
+          61
+        ],
+        "status.conditions.type": [
+          62,
+          63
         ]
       }
     },
@@ -392,28 +425,28 @@
       ],
       "descriptions": {
         "spec.blockDeviceMappings.ebs.iops": [
-          46,
-          47
+          54,
+          1
         ],
         "spec.blockDeviceMappings.ebs.volumeSize": [
-          48,
-          49
+          55,
+          5
         ],
         "spec.metadataOptions": [
-          50,
-          51
-        ],
-        "spec.metadataOptions.httpEndpoint": [
-          52,
-          53
-        ],
-        "spec.metadataOptions.httpTokens": [
-          54,
-          55
-        ],
-        "status.conditions.type": [
           56,
           57
+        ],
+        "spec.metadataOptions.httpEndpoint": [
+          58,
+          59
+        ],
+        "spec.metadataOptions.httpTokens": [
+          60,
+          61
+        ],
+        "status.conditions.type": [
+          62,
+          63
         ]
       }
     },
@@ -428,28 +461,28 @@
       ],
       "descriptions": {
         "spec.blockDeviceMappings.ebs.iops": [
-          46,
-          47
+          54,
+          1
         ],
         "spec.blockDeviceMappings.ebs.volumeSize": [
-          48,
-          49
+          55,
+          5
         ],
         "spec.metadataOptions": [
-          50,
-          51
-        ],
-        "spec.metadataOptions.httpEndpoint": [
-          52,
-          53
-        ],
-        "spec.metadataOptions.httpTokens": [
-          54,
-          55
-        ],
-        "status.conditions.type": [
           56,
           57
+        ],
+        "spec.metadataOptions.httpEndpoint": [
+          58,
+          59
+        ],
+        "spec.metadataOptions.httpTokens": [
+          60,
+          61
+        ],
+        "status.conditions.type": [
+          62,
+          63
         ]
       }
     },
@@ -464,28 +497,28 @@
       ],
       "descriptions": {
         "spec.blockDeviceMappings.ebs.iops": [
-          46,
-          47
+          54,
+          1
         ],
         "spec.blockDeviceMappings.ebs.volumeSize": [
-          48,
-          49
+          55,
+          5
         ],
         "spec.metadataOptions": [
-          50,
-          51
-        ],
-        "spec.metadataOptions.httpEndpoint": [
-          52,
-          53
-        ],
-        "spec.metadataOptions.httpTokens": [
-          54,
-          55
-        ],
-        "status.conditions.type": [
           56,
           57
+        ],
+        "spec.metadataOptions.httpEndpoint": [
+          58,
+          59
+        ],
+        "spec.metadataOptions.httpTokens": [
+          60,
+          61
+        ],
+        "status.conditions.type": [
+          62,
+          63
         ]
       }
     },
@@ -500,33 +533,41 @@
       ],
       "descriptions": {
         "spec.blockDeviceMappings.ebs.iops": [
-          46,
-          47
+          54,
+          1
         ],
         "spec.blockDeviceMappings.ebs.volumeSize": [
-          48,
-          49
+          55,
+          5
         ],
         "spec.metadataOptions": [
-          50,
-          51
-        ],
-        "spec.metadataOptions.httpEndpoint": [
-          52,
-          53
-        ],
-        "spec.metadataOptions.httpTokens": [
-          54,
-          55
-        ],
-        "status.conditions.type": [
           56,
           57
+        ],
+        "spec.metadataOptions.httpEndpoint": [
+          58,
+          59
+        ],
+        "spec.metadataOptions.httpTokens": [
+          60,
+          61
+        ],
+        "status.conditions.type": [
+          62,
+          63
         ]
       }
     }
   },
   "texts": [
+    "AMIDriftAction controls how Karpenter resolves AMI drift. ReplaceNode, the default, replaces the node.\nReplaceRootVolume replaces the instance's root volume from the new AMI in place, when AMI drift is the\nonly drift and every in-place check passes; otherwise the node is replaced.",
+    "IOPS is the number of I/O operations per second (IOPS). For gp3, io1, and io2 volumes,\nthis represents the number of IOPS that are provisioned for the volume. For\ngp2 volumes, this represents the baseline performance of the volume and the\nrate at which the volume accumulates I/O credits for bursting.\n\nThe following are the supported values for each volume type:\n\n   * gp3: 3,000-16,000 IOPS\n\n   * io1: 100-64,000 IOPS\n\n   * io2: 100-64,000 IOPS\n\nFor io1 and io2 volumes, we guarantee 64,000 IOPS only for Instances built\non the Nitro System (https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-types.html#ec2-nitro-instances).\nOther instance families guarantee performance up to 32,000 IOPS.\n\nThis parameter is supported for io1, io2, and gp3 volumes only. This parameter\nis not supported for gp2, st1, sc1, or standard volumes.",
+    "IOPS is the number of I/O operations per second (IOPS). For gp3, gp3a, io1, io2, and io2a volumes,\nthis represents the number of IOPS that are provisioned for the volume. For\ngp2 volumes, this represents the baseline performance of the volume and the\nrate at which the volume accumulates I/O credits for bursting.\n\nThe following are the supported values for each volume type:\n\n   * gp3: 3,000-80,000 IOPS\n\n   * gp3a: 1,000-80,000 IOPS\n\n   * io1: 100-64,000 IOPS\n\n   * io2: 100-256,000 IOPS\n\n   * io2a: 100-256,000 IOPS\n\nFor io1 volumes, we guarantee 64,000 IOPS and for io2 and io2a volumes 256,000 IOPS only\nfor Instances built on the Nitro System (https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-types.html#ec2-nitro-instances).\nOther instance families guarantee performance up to 32,000 IOPS.\n\nThis parameter is supported for io1, io2, io2a, gp3, and gp3a volumes only. This parameter\nis not supported for gp2, st1, sc1, or standard volumes.",
+    "Throughput to provision for a gp3 volume, with a maximum of 1,000 MiB/s.\nValid Range: Minimum value of 125. Maximum value of 1000.",
+    "Throughput to provision for a gp3 or gp3a volume, with a maximum of 2,000 MiB/s.\nValid Range: Minimum value of 125. Maximum value of 2000.",
+    "VolumeSize in `Gi`, `G`, `Ti`, or `T`. You must specify either a snapshot ID or\na volume size. The following are the supported volumes sizes for each volume\ntype:\n\n   * gp2 and gp3: 1-16,384\n\n   * io1 and io2: 4-16,384\n\n   * st1 and sc1: 125-16,384\n\n   * standard: 1-1,024",
+    "VolumeSize is a quantity in `Gi`, `G`, `Ti`, or `T`, or a CEL expression evaluated per instance type\nto compute the volume size. Expressions may reference instance_type, vcpus, memory_mib, default_enis,\nips_per_eni, and max_pods, and require the NodeClassCEL feature gate. Numeric expression results are\ninterpreted as GiB, truncated to a whole number, and must be between 1 and 59000. You must specify\neither a snapshot ID or a volume size. The following are the supported volume sizes for each volume\ntype:\n\n   * gp2: 1-16,384\n\n   * gp3: 1-65,536\n\n   * gp3a: 1-65,536\n\n   * io1: 4-16,384\n\n   * io2: 4-65,536\n\n   * io2a: 4-65,536\n\n   * st1 and sc1: 125-16,384\n\n   * standard: 1-1,024",
+    "InPlaceUpgrade reports whether nodes can move to this AMI by replacing their root volume in place.\nSet only when amiDriftAction is ReplaceRootVolume.",
     "EnclaveOptions specifies whether the instance is enabled for Amazon Web Services Nitro Enclaves.\nWhen enabled, instance types are restricted to those that support Nitro Enclaves.\nWhen enclaveOptions is omitted or enabled is false, Nitro Enclaves are disabled.\nWhen enclaveOptions is specified, enabled is required.",
     "Kubelet defines args to be used when configuring kubelet on provisioned nodes.\nThey are a subset of the upstream types, recognizing not all options may be supported.\nWherever possible, the types and names should reflect the upstream kubelet types.",
     "Kubelet configures the kubelet on provisioned nodes. Any field of the upstream\nKubeletConfiguration for the Kubernetes version Karpenter was built against may be set;\nsee the k8s.io/kubelet version in go.mod for the exact set.\nKarpenter reads the fields relevant to scheduling (maxPods, podsPerCore, kubeReserved,\nsystemReserved, evictionHard) and passes all others through to UserData unchanged.\nField names and types are validated by Karpenter, which reports a rejected configuration\non status.conditions as ValidationSucceeded=False rather than failing the apply.",
@@ -574,9 +615,7 @@
     "Subnets contains the current Subnet values that are available to the\ncluster under the subnet selectors.",
     "Subnets contains the current subnet values that are available to the\ncluster under the subnet selectors.",
     "IOPS is the number of I/O operations per second (IOPS). For gp3, io1, and io2 volumes,\nthis represents the number of IOPS that are provisioned for the volume. For\ngp2 volumes, this represents the baseline performance of the volume and the\nrate at which the volume accumulates I/O credits for bursting.\n\n\nThe following are the supported values for each volume type:\n\n\n   * gp3: 3,000-16,000 IOPS\n\n\n   * io1: 100-64,000 IOPS\n\n\n   * io2: 100-64,000 IOPS\n\n\nFor io1 and io2 volumes, we guarantee 64,000 IOPS only for Instances built\non the Nitro System (https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-types.html#ec2-nitro-instances).\nOther instance families guarantee performance up to 32,000 IOPS.\n\n\nThis parameter is supported for io1, io2, and gp3 volumes only. This parameter\nis not supported for gp2, st1, sc1, or standard volumes.",
-    "IOPS is the number of I/O operations per second (IOPS). For gp3, io1, and io2 volumes,\nthis represents the number of IOPS that are provisioned for the volume. For\ngp2 volumes, this represents the baseline performance of the volume and the\nrate at which the volume accumulates I/O credits for bursting.\n\nThe following are the supported values for each volume type:\n\n   * gp3: 3,000-16,000 IOPS\n\n   * io1: 100-64,000 IOPS\n\n   * io2: 100-64,000 IOPS\n\nFor io1 and io2 volumes, we guarantee 64,000 IOPS only for Instances built\non the Nitro System (https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-types.html#ec2-nitro-instances).\nOther instance families guarantee performance up to 32,000 IOPS.\n\nThis parameter is supported for io1, io2, and gp3 volumes only. This parameter\nis not supported for gp2, st1, sc1, or standard volumes.",
     "VolumeSize in `Gi`, `G`, `Ti`, or `T`. You must specify either a snapshot ID or\na volume size. The following are the supported volumes sizes for each volume\ntype:\n\n\n   * gp2 and gp3: 1-16,384\n\n\n   * io1 and io2: 4-16,384\n\n\n   * st1 and sc1: 125-16,384\n\n\n   * standard: 1-1,024",
-    "VolumeSize in `Gi`, `G`, `Ti`, or `T`. You must specify either a snapshot ID or\na volume size. The following are the supported volumes sizes for each volume\ntype:\n\n   * gp2 and gp3: 1-16,384\n\n   * io1 and io2: 4-16,384\n\n   * st1 and sc1: 125-16,384\n\n   * standard: 1-1,024",
     "MetadataOptions for the generated launch template of provisioned nodes.\n\n\nThis specifies the exposure of the Instance Metadata Service to\nprovisioned EC2 nodes. For more information,\nsee Instance Metadata and User Data\n(https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-metadata.html)\nin the Amazon Elastic Compute Cloud User Guide.\n\n\nRefer to recommended, security best practices\n(https://aws.github.io/aws-eks-best-practices/security/docs/iam/#restrict-access-to-the-instance-profile-assigned-to-the-worker-node)\nfor limiting exposure of Instance Metadata and User Data to pods.\nIf omitted, defaults to httpEndpoint enabled, with httpProtocolIPv6\ndisabled, with httpPutResponseLimit of 1, and with httpTokens\nrequired.",
     "MetadataOptions for the generated launch template of provisioned nodes.\n\nThis specifies the exposure of the Instance Metadata Service to\nprovisioned EC2 nodes. For more information,\nsee Instance Metadata and User Data\n(https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-metadata.html)\nin the Amazon Elastic Compute Cloud User Guide.\n\nRefer to recommended, security best practices\n(https://aws.github.io/aws-eks-best-practices/security/docs/iam/#restrict-access-to-the-instance-profile-assigned-to-the-worker-node)\nfor limiting exposure of Instance Metadata and User Data to pods.\nIf omitted, defaults to httpEndpoint enabled, with httpProtocolIPv6\ndisabled, with httpPutResponseLimit of 1, and with httpTokens\nrequired.",
     "HTTPEndpoint enables or disables the HTTP metadata endpoint on provisioned\nnodes. If metadata options is non-nil, but this parameter is not specified,\nthe default state is \"enabled\".\n\n\nIf you specify a value of \"disabled\", instance metadata will not be accessible\non the node.",
