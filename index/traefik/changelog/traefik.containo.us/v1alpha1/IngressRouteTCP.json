@@ -1,0 +1,297 @@
+{
+  "versions": {
+    "v2.11.0": {
+      "descriptionChanged": [
+        "apiVersion",
+        "kind",
+        "spec.entryPoints",
+        "spec.routes.match",
+        "spec.routes.priority",
+        "spec.routes.services.nativeLB",
+        "spec.routes.services.port",
+        "spec.routes.services.proxyProtocol",
+        "spec.routes.services.terminationDelay",
+        "spec.tls",
+        "spec.tls.certResolver",
+        "spec.tls.domains",
+        "spec.tls.options",
+        "spec.tls.store"
+      ],
+      "descriptions": {
+        "apiVersion": [
+          0,
+          1
+        ],
+        "kind": [
+          2,
+          3
+        ],
+        "spec.entryPoints": [
+          4,
+          5
+        ],
+        "spec.routes.match": [
+          6,
+          7
+        ],
+        "spec.routes.priority": [
+          8,
+          9
+        ],
+        "spec.routes.services.nativeLB": [
+          10,
+          11
+        ],
+        "spec.routes.services.port": [
+          12,
+          13
+        ],
+        "spec.routes.services.proxyProtocol": [
+          14,
+          15
+        ],
+        "spec.routes.services.terminationDelay": [
+          16,
+          17
+        ],
+        "spec.tls": [
+          18,
+          19
+        ],
+        "spec.tls.certResolver": [
+          20,
+          21
+        ],
+        "spec.tls.domains": [
+          22,
+          23
+        ],
+        "spec.tls.options": [
+          24,
+          25
+        ],
+        "spec.tls.store": [
+          26,
+          27
+        ]
+      }
+    },
+    "v2.10.0": {
+      "descriptionChanged": [
+        "spec.entryPoints",
+        "spec.routes.match",
+        "spec.routes.priority",
+        "spec.routes.services.proxyProtocol",
+        "spec.tls",
+        "spec.tls.certResolver",
+        "spec.tls.domains",
+        "spec.tls.options"
+      ],
+      "added": {
+        "spec.routes.services.nativeLB": "boolean"
+      },
+      "descriptions": {
+        "spec.entryPoints": [
+          28,
+          4
+        ],
+        "spec.routes.match": [
+          29,
+          6
+        ],
+        "spec.routes.priority": [
+          30,
+          8
+        ],
+        "spec.routes.services.nativeLB": [
+          null,
+          10
+        ],
+        "spec.routes.services.proxyProtocol": [
+          31,
+          14
+        ],
+        "spec.tls": [
+          32,
+          18
+        ],
+        "spec.tls.certResolver": [
+          33,
+          20
+        ],
+        "spec.tls.domains": [
+          34,
+          22
+        ],
+        "spec.tls.options": [
+          35,
+          24
+        ]
+      }
+    },
+    "v2.9.1": {
+      "descriptionChanged": [
+        "spec.entryPoints",
+        "spec.routes.match",
+        "spec.routes.priority",
+        "spec.routes.services.proxyProtocol",
+        "spec.tls",
+        "spec.tls.certResolver",
+        "spec.tls.domains",
+        "spec.tls.options"
+      ],
+      "descriptions": {
+        "spec.entryPoints": [
+          36,
+          28
+        ],
+        "spec.routes.match": [
+          37,
+          29
+        ],
+        "spec.routes.priority": [
+          38,
+          30
+        ],
+        "spec.routes.services.proxyProtocol": [
+          39,
+          31
+        ],
+        "spec.tls": [
+          40,
+          32
+        ],
+        "spec.tls.certResolver": [
+          41,
+          33
+        ],
+        "spec.tls.domains": [
+          42,
+          34
+        ],
+        "spec.tls.options": [
+          43,
+          35
+        ]
+      }
+    },
+    "v2.8.0": {
+      "descriptionChanged": [
+        "spec.entryPoints",
+        "spec.routes.match",
+        "spec.routes.priority",
+        "spec.routes.services.proxyProtocol",
+        "spec.tls",
+        "spec.tls.certResolver",
+        "spec.tls.domains",
+        "spec.tls.options"
+      ],
+      "descriptions": {
+        "spec.entryPoints": [
+          44,
+          36
+        ],
+        "spec.routes.match": [
+          45,
+          37
+        ],
+        "spec.routes.priority": [
+          46,
+          38
+        ],
+        "spec.routes.services.proxyProtocol": [
+          47,
+          39
+        ],
+        "spec.tls": [
+          48,
+          40
+        ],
+        "spec.tls.certResolver": [
+          49,
+          41
+        ],
+        "spec.tls.domains": [
+          50,
+          42
+        ],
+        "spec.tls.options": [
+          51,
+          43
+        ]
+      }
+    },
+    "v2.7.3": {
+      "descriptionChanged": [
+        "spec.tls.domains.main",
+        "spec.tls.domains.sans"
+      ],
+      "descriptions": {
+        "spec.tls.domains.main": [
+          null,
+          52
+        ],
+        "spec.tls.domains.sans": [
+          null,
+          53
+        ]
+      }
+    }
+  },
+  "texts": [
+    "APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "APIVersion defines the versioned schema of this representation of an object.\nServers should convert recognized schemas to the latest internal value, and\nmay reject unrecognized values.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "Kind is a string value representing the REST resource this object represents.\nServers may infer this from the endpoint the client submits requests to.\nCannot be updated.\nIn CamelCase.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "EntryPoints defines the list of entry point names to bind to. Entry points have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.10/routing/entrypoints/ Default: all.",
+    "EntryPoints defines the list of entry point names to bind to.\nEntry points have to be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/entrypoints/\nDefault: all.",
+    "Match defines the router's rule. More info: https://doc.traefik.io/traefik/v2.10/routing/routers/#rule_1",
+    "Match defines the router's rule.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/routers/#rule_1",
+    "Priority defines the router's priority. More info: https://doc.traefik.io/traefik/v2.10/routing/routers/#priority_1",
+    "Priority defines the router's priority.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/routers/#priority_1",
+    "NativeLB controls, when creating the load-balancer, whether the LB's children are directly the pods IPs or if the only child is the Kubernetes Service clusterIP. The Kubernetes Service itself does load-balance to the pods. By default, NativeLB is false.",
+    "NativeLB controls, when creating the load-balancer,\nwhether the LB's children are directly the pods IPs or if the only child is the Kubernetes Service clusterIP.\nThe Kubernetes Service itself does load-balance to the pods.\nBy default, NativeLB is false.",
+    "Port defines the port of a Kubernetes Service. This can be a reference to a named port.",
+    "Port defines the port of a Kubernetes Service.\nThis can be a reference to a named port.",
+    "ProxyProtocol defines the PROXY protocol configuration. More info: https://doc.traefik.io/traefik/v2.10/routing/services/#proxy-protocol",
+    "ProxyProtocol defines the PROXY protocol configuration.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/services/#proxy-protocol",
+    "TerminationDelay defines the deadline that the proxy sets, after one of its connected peers indicates it has closed the writing capability of its connection, to close the reading capability as well, hence fully terminating the connection. It is a duration in milliseconds, defaulting to 100. A negative value means an infinite deadline (i.e. the reading capability is never closed).",
+    "TerminationDelay defines the deadline that the proxy sets, after one of its connected peers indicates\nit has closed the writing capability of its connection, to close the reading capability as well,\nhence fully terminating the connection.\nIt is a duration in milliseconds, defaulting to 100.\nA negative value means an infinite deadline (i.e. the reading capability is never closed).",
+    "TLS defines the TLS configuration on a layer 4 / TCP Route. More info: https://doc.traefik.io/traefik/v2.10/routing/routers/#tls_1",
+    "TLS defines the TLS configuration on a layer 4 / TCP Route.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/routers/#tls_1",
+    "CertResolver defines the name of the certificate resolver to use. Cert resolvers have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.10/https/acme/#certificate-resolvers",
+    "CertResolver defines the name of the certificate resolver to use.\nCert resolvers have to be configured in the static configuration.\nMore info: https://doc.traefik.io/traefik/v2.11/https/acme/#certificate-resolvers",
+    "Domains defines the list of domains that will be used to issue certificates. More info: https://doc.traefik.io/traefik/v2.10/routing/routers/#domains",
+    "Domains defines the list of domains that will be used to issue certificates.\nMore info: https://doc.traefik.io/traefik/v2.11/routing/routers/#domains",
+    "Options defines the reference to a TLSOption, that specifies the parameters of the TLS connection. If not defined, the `default` TLSOption is used. More info: https://doc.traefik.io/traefik/v2.10/https/tls/#tls-options",
+    "Options defines the reference to a TLSOption, that specifies the parameters of the TLS connection.\nIf not defined, the `default` TLSOption is used.\nMore info: https://doc.traefik.io/traefik/v2.11/https/tls/#tls-options",
+    "Store defines the reference to the TLSStore, that will be used to store certificates. Please note that only `default` TLSStore can be used.",
+    "Store defines the reference to the TLSStore, that will be used to store certificates.\nPlease note that only `default` TLSStore can be used.",
+    "EntryPoints defines the list of entry point names to bind to. Entry points have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.9/routing/entrypoints/ Default: all.",
+    "Match defines the router's rule. More info: https://doc.traefik.io/traefik/v2.9/routing/routers/#rule_1",
+    "Priority defines the router's priority. More info: https://doc.traefik.io/traefik/v2.9/routing/routers/#priority_1",
+    "ProxyProtocol defines the PROXY protocol configuration. More info: https://doc.traefik.io/traefik/v2.9/routing/services/#proxy-protocol",
+    "TLS defines the TLS configuration on a layer 4 / TCP Route. More info: https://doc.traefik.io/traefik/v2.9/routing/routers/#tls_1",
+    "CertResolver defines the name of the certificate resolver to use. Cert resolvers have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.9/https/acme/#certificate-resolvers",
+    "Domains defines the list of domains that will be used to issue certificates. More info: https://doc.traefik.io/traefik/v2.9/routing/routers/#domains",
+    "Options defines the reference to a TLSOption, that specifies the parameters of the TLS connection. If not defined, the `default` TLSOption is used. More info: https://doc.traefik.io/traefik/v2.9/https/tls/#tls-options",
+    "EntryPoints defines the list of entry point names to bind to. Entry points have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.8/routing/entrypoints/ Default: all.",
+    "Match defines the router's rule. More info: https://doc.traefik.io/traefik/v2.8/routing/routers/#rule_1",
+    "Priority defines the router's priority. More info: https://doc.traefik.io/traefik/v2.8/routing/routers/#priority_1",
+    "ProxyProtocol defines the PROXY protocol configuration. More info: https://doc.traefik.io/traefik/v2.8/routing/services/#proxy-protocol",
+    "TLS defines the TLS configuration on a layer 4 / TCP Route. More info: https://doc.traefik.io/traefik/v2.8/routing/routers/#tls_1",
+    "CertResolver defines the name of the certificate resolver to use. Cert resolvers have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.8/https/acme/#certificate-resolvers",
+    "Domains defines the list of domains that will be used to issue certificates. More info: https://doc.traefik.io/traefik/v2.8/routing/routers/#domains",
+    "Options defines the reference to a TLSOption, that specifies the parameters of the TLS connection. If not defined, the `default` TLSOption is used. More info: https://doc.traefik.io/traefik/v2.8/https/tls/#tls-options",
+    "EntryPoints defines the list of entry point names to bind to. Entry points have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.7/routing/entrypoints/ Default: all.",
+    "Match defines the router's rule. More info: https://doc.traefik.io/traefik/v2.7/routing/routers/#rule_1",
+    "Priority defines the router's priority. More info: https://doc.traefik.io/traefik/v2.7/routing/routers/#priority_1",
+    "ProxyProtocol defines the PROXY protocol configuration. More info: https://doc.traefik.io/traefik/v2.7/routing/services/#proxy-protocol",
+    "TLS defines the TLS configuration on a layer 4 / TCP Route. More info: https://doc.traefik.io/traefik/v2.7/routing/routers/#tls_1",
+    "CertResolver defines the name of the certificate resolver to use. Cert resolvers have to be configured in the static configuration. More info: https://doc.traefik.io/traefik/v2.7/https/acme/#certificate-resolvers",
+    "Domains defines the list of domains that will be used to issue certificates. More info: https://doc.traefik.io/traefik/v2.7/routing/routers/#domains",
+    "Options defines the reference to a TLSOption, that specifies the parameters of the TLS connection. If not defined, the `default` TLSOption is used. More info: https://doc.traefik.io/traefik/v2.7/https/tls/#tls-options",
+    "Main defines the main domain name.",
+    "SANs defines the subject alternative domain names."
+  ]
+}

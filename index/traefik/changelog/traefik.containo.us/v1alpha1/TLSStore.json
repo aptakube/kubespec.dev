@@ -1,0 +1,87 @@
+{
+  "versions": {
+    "v2.11.0": {
+      "descriptionChanged": [
+        "apiVersion",
+        "kind"
+      ],
+      "description": true,
+      "descriptions": {
+        "apiVersion": [
+          0,
+          1
+        ],
+        "kind": [
+          2,
+          3
+        ],
+        "": [
+          4,
+          5
+        ]
+      }
+    },
+    "v2.10.0": {
+      "description": true,
+      "descriptions": {
+        "": [
+          6,
+          4
+        ]
+      }
+    },
+    "v2.9.1": {
+      "added": {
+        "spec.defaultGeneratedCert": "object"
+      },
+      "description": true,
+      "descriptions": {
+        "spec.defaultGeneratedCert": [
+          null,
+          7
+        ],
+        "": [
+          8,
+          6
+        ]
+      }
+    },
+    "v2.8.0": {
+      "added": {
+        "spec.certificates": "object[]"
+      },
+      "optional": [
+        "spec.defaultCertificate"
+      ],
+      "description": true,
+      "descriptions": {
+        "spec.certificates": [
+          null,
+          9
+        ],
+        "spec.defaultCertificate": [
+          null,
+          10
+        ],
+        "": [
+          11,
+          8
+        ]
+      }
+    }
+  },
+  "texts": [
+    "APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "APIVersion defines the versioned schema of this representation of an object.\nServers should convert recognized schemas to the latest internal value, and\nmay reject unrecognized values.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources",
+    "Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "Kind is a string value representing the REST resource this object represents.\nServers may infer this from the endpoint the client submits requests to.\nCannot be updated.\nIn CamelCase.\nMore info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds",
+    "TLSStore is the CRD implementation of a Traefik TLS Store. For the time being, only the TLSStore named default is supported. This means that you cannot have two stores that are named default in different Kubernetes namespaces. More info: https://doc.traefik.io/traefik/v2.10/https/tls/#certificates-stores",
+    "TLSStore is the CRD implementation of a Traefik TLS Store.\nFor the time being, only the TLSStore named default is supported.\nThis means that you cannot have two stores that are named default in different Kubernetes namespaces.\nMore info: https://doc.traefik.io/traefik/v2.11/https/tls/#certificates-stores",
+    "TLSStore is the CRD implementation of a Traefik TLS Store. For the time being, only the TLSStore named default is supported. This means that you cannot have two stores that are named default in different Kubernetes namespaces. More info: https://doc.traefik.io/traefik/v2.9/https/tls/#certificates-stores",
+    "DefaultGeneratedCert defines the default generated certificate configuration.",
+    "TLSStore is the CRD implementation of a Traefik TLS Store. For the time being, only the TLSStore named default is supported. This means that you cannot have two stores that are named default in different Kubernetes namespaces. More info: https://doc.traefik.io/traefik/v2.8/https/tls/#certificates-stores",
+    "Certificates is a list of secret names, each secret holding a key/certificate pair to add to the store.",
+    "DefaultCertificate defines the default certificate configuration.",
+    "TLSStore is the CRD implementation of a Traefik TLS Store. For the time being, only the TLSStore named default is supported. This means that you cannot have two stores that are named default in different Kubernetes namespaces. More info: https://doc.traefik.io/traefik/v2.7/https/tls/#certificates-stores"
+  ]
+}
